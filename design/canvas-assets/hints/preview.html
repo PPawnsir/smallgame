@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hints 路径/粒子时间轴离线 preview</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; padding: 18px;
+    font: 14px/1.6 "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #eef3ec; color: #2f3d35;
+  }
+  header h1 { font-size: 18px; margin: 0 0 4px; }
+  header p { margin: 0 0 14px; color: #62705f; font-size: 12px; }
+  .lab { display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap; }
+  .stage { background: #f7faf5; border: 1px solid #c5d3c2; border-radius: 10px; padding: 10px; }
+  canvas { display: block; background: #f2f6f0; border-radius: 6px; }
+  .panel { display: flex; flex-direction: column; gap: 10px; min-width: 300px; }
+  fieldset { border: 1px solid #c5d3c2; border-radius: 8px; margin: 0; }
+  legend { font-size: 12px; color: #4d5e50; padding: 0 6px; }
+  .scenario-buttons { display: flex; flex-direction: column; gap: 6px; }
+  .scenario-buttons button {
+    text-align: left; padding: 7px 10px; border-radius: 6px; border: 1px solid #b7c6b2;
+    background: #fff; cursor: pointer; font-size: 13px;
+  }
+  .scenario-buttons button.active { background: #dcf0dd; border-color: #6f9a6a; font-weight: 600; }
+  .scenario-buttons button .sub { display: block; font-size: 11px; color: #62705f; font-weight: 400; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .controls label { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; }
+  .controls input[type="range"] { width: 220px; }
+  .tlabel { font-variant-numeric: tabular-nums; font-size: 12px; color: #4d5e50; }
+  .status {
+    font-size: 12px; color: #4d5e50; min-height: 18px;
+    font-variant-numeric: tabular-nums;
+  }
+  .note { font-size: 11px; color: #7a8779; }
+  button#play { padding: 4px 14px; border-radius: 6px; border: 1px solid #b7c6b2; background: #fff; cursor: pointer; }
+  button#play.playing { background: #dcf0dd; }
+</style>
+</head>
+<body>
+<header>
+  <h1>棋盘提示 · 路径/粒子时间轴离线 preview</h1>
+  <p>path-motion.js 固定种子纯函数驱动：贝塞尔藤蔓 reveal、沿线粒子、方向脚印、精准双环。
+  藤蔓/连接/粒子运动不序列帧化（图集只承载叶印/脚印/箭头/双环/翼弧静态语义帧）。</p>
+</header>
+<div class="lab">
+  <div class="stage">
+    <canvas id="board" width="392" height="390" aria-label="hints 演出预览画布"></canvas>
+    <p class="status" id="status">—</p>
+    <p class="note">灰卡=棋盘卡；红虚线=卡心留空区（藤蔓/粒子/叶印不得侵入）；路径点/粒子可开关。</p>
+  </div>
+  <div class="panel">
+    <fieldset>
+      <legend>场景（显式输入）</legend>
+      <div class="scenario-buttons" id="scenario-buttons"></div>
+    </fieldset>
+    <fieldset>
+      <legend>时间轴 · casting 260ms → active 800ms → resolve 140ms（共 1200ms）</legend>
+      <div class="controls">
+        <button id="play" type="button">▶ 播放</button>
+        <input id="scrub" type="range" min="0" max="1200" step="10" value="0"
+               aria-label="时间拖动（毫秒）">
+        <span class="tlabel" id="tlabel">0ms</span>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>显示对照</legend>
+      <div class="controls">
+        <label><input type="checkbox" id="show-path" checked> 路径点</label>
+        <label><input type="checkbox" id="show-particles" checked> 粒子</label>
+        <label><input type="checkbox" id="reduced-motion"> 减少动态（静态终态）</label>
+      </div>
+      <p class="note">勾选「减少动态」直接绘制终态静态语义帧（叶印/八向箭头+脚印/双环连接）。</p>
+    </fieldset>
+  </div>
+</div>
+<script src="path-motion.js"></script>
+<script src="preview-data.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

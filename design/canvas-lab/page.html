@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- LAB ONLY：三主题一级 Tab；真实 runtime + 原始生成器，不写回小程序。 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src data:; style-src 'self'; script-src 'self'; connect-src 'self'">
+<title>记忆翻牌 · Canvas Lab · 三主题实验室</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body data-shell="canvas-lab" data-mode="free" data-scene="floating-island" data-primary-tab="game">
+<a class="skip-link" href="#primary-tabs">跳到主题 Tab</a>
+<div id="app-status" class="app-status" hidden role="status" aria-live="polite"></div>
+<header class="workbench-topbar topbar" id="workbench-topbar" aria-label="实验室全局控制栏">
+  <div class="workbench-brand"><strong>记忆翻牌 · Canvas Lab</strong><span id="workbench-mode-label">自由演示</span></div>
+  <div class="topbar-controls">
+    <label>视口<select id="viewport-select" aria-label="视口"><option value="1440x900">1440×900</option><option value="1280x800">1280×800</option><option value="390x844">390×844</option><option value="320x568">320×568</option></select></label>
+    <label>DPR<select id="dpr-select" aria-label="DPR"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
+    <button id="button-reduced-motion" type="button" aria-pressed="false">减少动态</button>
+  </div>
+</header>
+<nav id="primary-tabs" class="primary-tabs" role="tablist" aria-label="实验室主题">
+  <button id="tab-game" type="button" role="tab" aria-selected="true" aria-controls="panel-game" tabindex="0" data-primary-tab="game"><span>01</span>关卡实装<small>真实规则与共鸣</small></button>
+  <button id="tab-details" type="button" role="tab" aria-selected="false" aria-controls="panel-details" tabindex="-1" data-primary-tab="details"><span>02</span>演出细节<small>大预览与逐帧</small></button>
+  <button id="tab-background" type="button" role="tab" aria-selected="false" aria-controls="panel-background" tabindex="-1" data-primary-tab="background"><span>03</span>动态背景<small>三场景与环境动效</small></button>
+</nav>
+<main class="workbench-layout lab-panels" id="workbench-layout" data-layout="three-tabs">
+<section id="panel-game" class="lab-panel game-panel" role="tabpanel" aria-labelledby="tab-game" tabindex="0">
+  <div class="game-layout">
+    <aside class="workbench-sidebar workbench-left left-sidebar" id="left-sidebar" aria-label="宠物与关卡">
+      <section class="side-section" id="pet-switcher-section">
+        <h2>宠物</h2><p id="pet-mode-hint" class="side-hint">自由演示：三宠随时切换，换宠开启新局。</p>
+        <div id="pet-switcher" class="choice-grid" role="group" aria-label="自由宠物切换">
+          <button id="pet-choice-pu-tong" type="button" data-pet-id="pu-tong" aria-pressed="true">蒲瞳<small>候选区域</small></button>
+          <button id="pet-choice-dou-hao-wei" type="button" data-pet-id="dou-hao-wei" aria-pressed="false">逗号尾<small>方向脚印</small></button>
+          <button id="pet-choice-tuan-yi-zai" type="button" data-pet-id="tuan-yi-zai" aria-pressed="false">团翼仔<small>精准照亮</small></button>
+        </div>
+      </section>
+      <section class="side-section" id="level-rail-section">
+        <h2>关卡</h2><p id="level-rail-progress" class="side-hint"></p>
+        <label class="side-field">模式<select id="mode-select" aria-label="模式"><option value="free" selected>自由演示</option><option value="real">真实关卡</option></select></label>
+        <div id="level-rail-list" class="level-rail" role="group" aria-label="关卡快捷入口">
+          <button id="level-choice-1" type="button" data-level="1">L1</button><button id="level-choice-2" type="button" data-level="2">L2</button><button id="level-choice-3" type="button" data-level="3">L3</button><button id="level-choice-4" type="button" data-level="4">L4</button><button id="level-choice-5" type="button" data-level="5">L5</button><button id="level-choice-6" type="button" data-level="6">L6</button><button id="level-choice-7" type="button" data-level="7">L7</button><button id="level-choice-8" type="button" data-level="8">L8</button><button id="level-choice-9" type="button" data-level="9">L9</button><button id="level-choice-10" type="button" data-level="10">L10</button>
+        </div><button id="button-level-select" type="button">选关 / 解锁详情</button>
+      </section>
+      <section class="side-section asset-entries" id="asset-entries-section">
+        <h2>主题快捷入口</h2><p class="side-hint">离开本页会冻结关卡回调；返回后按原状态对表恢复。</p>
+        <button id="asset-entry-pet-rig" type="button" data-asset-domain="pet-rig">PetRig 大预览</button>
+        <button id="asset-entry-cards" type="button" data-asset-domain="cards">卡片翻面细节</button>
+        <button id="asset-entry-hints" type="button" data-asset-domain="hints">棋盘提示细节</button>
+        <button id="asset-entry-background" type="button" data-asset-domain="background">动态背景三场景</button>
+      </section>
+    </aside>
+    <section class="workbench-stage central-stage" id="workbench-stage" data-region="canvas" aria-label="中央 Canvas 舞台">
+      <header class="hud" id="hud" aria-label="关卡状态">
+        <div class="hud-left"><span id="hud-level-label" class="chip">L1</span><span id="hud-island" class="chip chip-island">初芽岛</span></div>
+        <div class="hud-stats"><div class="stat"><small>时间</small><strong id="hud-time">00:00</strong></div><div class="stat"><small>步数</small><strong id="hud-moves">0 / 0</strong></div><div class="stat"><small>积分</small><strong id="hud-score">0</strong></div><div class="stat"><small>连击</small><strong id="hud-streak">×0</strong></div><div class="stat"><small>共鸣</small><strong id="hud-progress">0 / 0 对共鸣</strong></div></div>
+      </header>
+      <div class="stage-shell"><div class="stage-wrap" id="stage-wrap" data-scene="floating-island">
+        <canvas id="stage-canvas" class="stage-canvas" width="390" height="844" aria-label="记忆翻牌棋盘" aria-describedby="stage-description"></canvas>
+        <div id="preview-banner" class="preview-banner" hidden><span>预览倒计时</span><strong id="preview-seconds">0</strong><span>秒</span></div>
+      </div><p id="stage-description" class="sr-only" role="status" aria-live="polite"></p>
+      <p id="motion-status" class="motion-status" role="status" aria-live="polite">动画已开启 · 520ms</p>
+      <p id="direction-lab-banner" class="direction-lab-banner" role="status" aria-live="polite" hidden></p>
+      <section class="companion" id="companion"><img id="companion-image" class="companion-image" alt="" hidden><div class="companion-text"><strong id="companion-name">暂无伙伴</strong><p id="companion-guide"></p></div></section></div>
+    </section>
+    <aside class="workbench-sidebar workbench-right right-sidebar" id="right-sidebar" aria-label="技能、翻牌、音频、回放与诊断">
+      <section class="side-section actions" id="skill-actions-section"><h2>技能 / 对局</h2><button id="button-skill" class="primary" type="button">暂无伙伴</button><span id="skill-caption" class="skill-caption"></span><p id="skill-phase-status" class="phase-live" role="status" aria-live="polite">技能相位：idle</p><div class="inline-actions"><button id="button-restart" type="button">重开本关</button><button id="button-restart-top" type="button">重开</button></div><button id="button-pet-collection" type="button">宠物图鉴 / 营地</button><button id="button-camp" type="button">进入营地</button></section>
+      <section class="side-section resonance-section" id="resonance-demo-section"><h2>共鸣慢放演示</h2><p class="side-hint">显式点击后以 0.5× 完成真实首翻 → 消耗能量 → usePetSkill，并逐相位展示。</p><button id="button-resonance-demo" class="primary" type="button">播放共鸣慢放 ×0.5</button><p id="resonance-status" class="phase-live" role="status" aria-live="polite">待演示 · 不预置效果</p><ol id="resonance-phase-track" class="phase-track" aria-label="共鸣相位进度"><li data-phase="casting">casting 蓄力</li><li data-phase="active">active 生效</li><li data-phase="resolve">resolve 收尾</li></ol></section>
+      <section class="side-section flip-actions" id="flip-actions-section"><h2>真实翻牌</h2><button id="button-first-flip" type="button">首翻一张</button><button id="button-mismatch-demo" type="button">失配演示（真实两翻）</button><button id="button-slow-flip-demo" type="button" aria-pressed="false">慢放翻牌演示 ×0.5</button><output id="flip-status" class="side-hint"></output><div class="inline-actions"><button id="button-playback-toggle" type="button" data-action="play-pause" aria-label="播放暂停" aria-pressed="false">暂停</button><button id="button-speed" type="button" data-action="speed" aria-label="速度">速度 ×1</button></div></section>
+      <section class="side-section" id="quick-settings-section"><h2>音频</h2><button id="button-audio-settings" type="button">音频设置</button><p id="audio-summary" class="side-hint"></p></section>
+      <section class="side-section" id="recording-section"><h2>录制 / 回放</h2><div class="inline-actions"><button id="button-record" type="button" aria-pressed="false">开始录制</button><button id="button-replay" type="button">回放校验</button></div><button id="button-export-recording" type="button">导出录制</button><pre id="replay-status" class="diagnostic-log" aria-live="polite">尚未录制</pre></section>
+      <section class="side-section diagnostics-section" id="diagnostics-section"><h2>实时诊断</h2><div class="diagnostic-grid"><output id="diag-mode">模式：—</output><output id="diag-scene">场景：—</output><output id="diag-phase">阶段：—</output><output id="diag-epoch">epoch：—</output><output id="diag-raf">activeRAF：—</output><output id="diag-frame">帧耗时：—</output><output id="diag-audio">音频实例：—</output><output id="diag-resources">资源失败：—</output></div><pre id="diag-events" class="diagnostic-log" aria-live="polite"></pre><div id="lab-controls" class="lab-mount" data-optional="lab-controls"></div></section>
+    </aside>
+  </div>
+</section>
+<section id="panel-details" class="lab-panel details-panel" role="tabpanel" aria-labelledby="tab-details" tabindex="0" hidden>
+  <header class="panel-intro"><div><p class="eyebrow">PERFORMANCE INSPECTOR</p><h1>演出细节，不再挤在侧栏</h1><p>直接操作真实生成器 preview；部件图集、卡面与提示路径都可放大、慢放和逐帧检查。</p></div><output id="detail-status" role="status" aria-live="polite">选择细节主题后加载</output></header>
+  <nav id="detail-tabs" class="secondary-tabs" role="tablist" aria-label="演出细节类型">
+    <button id="detail-tab-pet-rig" type="button" role="tab" aria-selected="true" aria-controls="detail-preview-panel" tabindex="0" data-detail-domain="pet-rig">宠物 PetRig<small>36 部件 · 四相位</small></button>
+    <button id="detail-tab-cards" type="button" role="tab" aria-selected="false" aria-controls="detail-preview-panel" tabindex="-1" data-detail-domain="cards">卡片翻面<small>520ms · 中点换面</small></button>
+    <button id="detail-tab-hints" type="button" role="tab" aria-selected="false" aria-controls="detail-preview-panel" tabindex="-1" data-detail-domain="hints">棋盘提示<small>三宠联动预览</small></button>
+  </nav>
+  <section class="detail-toolbar" aria-label="演出时间轴控制">
+    <button id="detail-play" class="primary" type="button" aria-pressed="true">暂停</button>
+    <button id="detail-speed" type="button" aria-label="演出速度">速度 ×1</button>
+    <button id="detail-step" type="button" aria-label="前进一帧">逐帧 +16ms</button>
+    <label class="detail-scrub" for="detail-time">时间拖动<input id="detail-time" type="range" min="0" max="120000" step="1" value="0" aria-label="演出时间（毫秒）"></label>
+    <output id="detail-time-output" for="detail-time">0ms</output>
+    <button id="detail-zoom" type="button" aria-label="放大真实资产">资产缩放 ×1</button>
+  </section>
+  <div class="detail-phase-copy"><strong id="detail-phase">idle · 呼吸漂浮</strong><p id="detail-motion">reducedMotion=false · 播放状态会与全局减少动态同步</p></div>
+  <section id="detail-preview-panel" class="detail-preview-panel" role="tabpanel" aria-labelledby="detail-tab-pet-rig" tabindex="0">
+    <div id="detail-preview" class="detail-preview" data-domain="pet-rig" data-zoom="1">
+      <iframe id="detail-frame" title="宠物 PetRig 原始生成器大预览" data-domain="pet-rig"></iframe>
+      <!-- 舞台为主：三宠切换/相位/适应窗口常显于舞台上方工具栏；效果参数与安全区折叠置下。 -->
+      <div id="hint-choreography" class="hint-choreography" data-stage="big" hidden>
+        <div class="hint-chore-toolbar">
+          <div id="hint-pet-switcher" class="hint-pet-switcher" role="group" aria-label="联动宠物切换（左右方向键可切换）">
+            <button id="hint-pet-pu-tong" type="button" data-hint-pet="pu-tong" aria-pressed="true" tabindex="0">蒲瞳<small>候选藤蔓扫描</small></button>
+            <button id="hint-pet-dou-hao-wei" type="button" data-hint-pet="dou-hao-wei" aria-pressed="false" tabindex="-1">逗号尾<small>真假足迹罗盘</small></button>
+            <button id="hint-pet-tuan-yi-zai" type="button" data-hint-pet="tuan-yi-zai" aria-pressed="false" tabindex="-1">团翼仔<small>双翼精准照亮</small></button>
+          </div>
+          <output id="hint-chore-phase" class="hint-phase" role="status" aria-live="polite">—</output>
+          <button id="hint-chore-fit" type="button" aria-pressed="false" title="在默认大舞台（约 286×620 起）与随窗口适应高度之间切换">适应窗口</button>
+        </div>
+        <div class="hint-chore-stage">
+          <div class="hint-chore-canvas-wrap">
+            <canvas id="hint-chore-canvas" width="390" height="844" aria-label="三宠棋盘提示联动大舞台：宠物本体与棋盘同帧，默认约 280×600 可放大" aria-describedby="hint-chore-description"></canvas>
+          </div>
+        </div>
+        <details id="hint-chore-details" class="hint-chore-side" open>
+          <summary>效果参数与安全区（真实 fixture · 置于舞台下方，可折叠）</summary>
+          <div class="hint-chore-facts">
+            <dl class="hint-facts">
+              <div><dt>效果参数（真实 fixture）</dt><dd id="hint-chore-params">—</dd></div>
+              <div><dt>真假足迹（direction-lab）</dt><dd id="hint-chore-direction">—</dd></div>
+              <div><dt>安全区</dt><dd id="hint-chore-safe">—</dd></div>
+            </dl>
+            <p class="hint-note">显式 LAB fixture 驱动真实编译 SkillRenderer / SceneFrame / PetRig；渲染器只读 effect，不改 GameState 与技能规则。工具栏「适应窗口」在默认大舞台与随窗口高度之间切换；共享「资产缩放」可将画布放大 ×1.5/×2 逐格检查卡片路径。</p>
+          </div>
+        </details>
+        <p id="hint-chore-description" class="sr-only" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+  <p class="panel-footnote">原始 srcdoc 按需挂载；离开本 Tab 会 suspend 并卸载 iframe，旧回调不得进入新主题。棋盘提示为舞台为主的三宠联动大预览（LabClock + 显式 fixture）：默认大舞台约 286×620 起，三宠切换/相位/适应窗口常显于舞台上方，效果参数与安全区折叠置下；切宠/切域即清旧 RAF。</p>
+  <div id="asset-preview" hidden aria-hidden="true"></div>
+
+</section>
+<section id="panel-background" class="lab-panel background-panel" role="tabpanel" aria-labelledby="tab-background" tabindex="0" hidden>
+  <header class="panel-intro"><div><p class="eyebrow">SCENE COMPOSITOR</p><h1>三种场景，同一真实 SceneFrame</h1><p>场景 ID、ambientMotion 与 reducedMotion 全部进入 frameForState；这里不是换标题或静态贴图。</p></div><output id="scene-status" role="status" aria-live="polite">浮岛晨光</output></header>
+  <div class="background-toolbar">
+    <div id="scene-switcher" class="scene-switcher" role="group" aria-label="主关卡场景切换">
+      <button id="scene-choice-floating-island" type="button" data-scene="floating-island" aria-pressed="true">浮岛晨光</button>
+      <button id="scene-choice-mint-forest" type="button" data-scene="mint-forest" aria-pressed="false">薄荷林地</button>
+      <button id="scene-choice-starry-camp" type="button" data-scene="starry-camp" aria-pressed="false">星夜营地</button>
+    </div>
+    <button id="button-ambient-motion" type="button" aria-pressed="false">环境动效 · 关</button>
+    <label class="check-row"><input id="background-safe-area" type="checkbox" checked> 显示棋盘 / 文字安全区</label>
+    <output id="background-motion-status" role="status" aria-live="polite">ambientMotion=false · 三场景静态</output>
+  </div>
+  <div class="scene-grid" id="scene-grid">
+    <article class="scene-card" data-scene-card="floating-island"><header><div><span>SCENE 01</span><h2>浮岛晨光</h2></div><output id="scene-frame-floating-island">floating-island</output></header><div class="scene-canvas-wrap"><canvas id="scene-canvas-floating-island" width="390" height="620" aria-label="浮岛晨光动态大预览"></canvas><div class="scene-safe-overlay" aria-hidden="true"><i class="safe-board">BOARD</i><i class="safe-text">TEXT</i></div></div><div class="scene-card-copy"><p><strong>分层</strong>晨空 / 远岛 / 云叶</p><p><strong>路径与环境</strong>远岛静止，四朵云叶沿水平正弦漂移。</p><div class="scene-static-compare"><canvas id="scene-static-floating-island" width="390" height="620" aria-label="浮岛晨光 reducedMotion 静态对照"></canvas><span>reducedMotion<br>静态终态</span></div></div></article>
+    <article class="scene-card" data-scene-card="mint-forest"><header><div><span>SCENE 02</span><h2>薄荷林地</h2></div><output id="scene-frame-mint-forest">mint-forest</output></header><div class="scene-canvas-wrap"><canvas id="scene-canvas-mint-forest" width="390" height="620" aria-label="薄荷林地动态大预览"></canvas><div class="scene-safe-overlay" aria-hidden="true"><i class="safe-board">BOARD</i><i class="safe-text">TEXT</i></div></div><div class="scene-card-copy"><p><strong>分层</strong>薄荷天空 / 双树林 / 柔光</p><p><strong>路径与环境</strong>林冠轻摆，五片林叶沿独立正弦路径飘落。</p><div class="scene-static-compare"><canvas id="scene-static-mint-forest" width="390" height="620" aria-label="薄荷林地 reducedMotion 静态对照"></canvas><span>reducedMotion<br>静态终态</span></div></div></article>
+    <article class="scene-card" data-scene-card="starry-camp"><header><div><span>SCENE 03</span><h2>星夜营地</h2></div><output id="scene-frame-starry-camp">starry-camp</output></header><div class="scene-canvas-wrap"><canvas id="scene-canvas-starry-camp" width="390" height="620" aria-label="星夜营地动态大预览"></canvas><div class="scene-safe-overlay" aria-hidden="true"><i class="safe-board">BOARD</i><i class="safe-text">TEXT</i></div></div><div class="scene-card-copy"><p><strong>分层</strong>深紫夜空 / 星点 / 营地光晕</p><p><strong>路径与环境</strong>24 星点呼吸明暗，三层营火光晕脉动。</p><div class="scene-static-compare"><canvas id="scene-static-starry-camp" width="390" height="620" aria-label="星夜营地 reducedMotion 静态对照"></canvas><span>reducedMotion<br>静态终态</span></div></div></article>
+  </div>
+  <p class="panel-footnote">每张大图由真实 Canvas2DRenderer 绘制；右下小图是 reducedMotion 静态对照。切到别的 Tab 后六组 Host 全部停表，返回恢复各自场景与开关。</p>
+</section>
+</main>
+<div id="result-overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-label="本局结算"><div class="panel" tabindex="-1"><p class="overlay-eyebrow">ROUND RESULT</p><h2 id="result-title"></h2><p id="result-subtitle" class="overlay-subtitle"></p><p id="result-stars" class="result-stars" aria-hidden="true"></p><p class="result-score"><small>最终星光</small><strong id="result-final-score">0</strong></p><dl id="result-stats" class="result-stats"></dl><div class="overlay-actions"><button id="button-result-retry" type="button">重开本关</button><button id="button-result-camp" type="button">进入营地</button><button id="button-result-next" class="primary" type="button">下一关</button></div><p class="panel-footnote">Escape 关闭并返回棋盘</p></div></div>
+<div id="level-select-overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-label="选关"><div class="panel panel-wide" tabindex="-1"><p class="overlay-eyebrow">LEVEL SELECT</p><h2>浮岛选关</h2><p id="level-select-progress" class="overlay-subtitle"></p><ol id="level-select-list" class="level-list"></ol><div class="overlay-actions"><button id="button-level-select-close" type="button">返回</button></div></div></div>
+<div id="pet-collection-overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-label="宠物营地与图鉴"><div class="panel panel-wide" tabindex="-1"><p class="overlay-eyebrow" id="pet-collection-eyebrow">MEMORY PETS</p><h2 id="pet-collection-title">宠物图鉴</h2><p id="pet-camp-reward" class="overlay-subtitle camp-reward" hidden></p><p id="pet-readonly-hint" class="overlay-subtitle" hidden>对局进行中 · 结识与携带通关后开放</p><p class="pet-fragments"><small>记忆碎片</small><strong id="pet-fragments">0</strong></p><ul id="pet-collection-list" class="pet-list"></ul><div class="overlay-actions"><button id="button-pet-camp-next" class="primary" type="button" hidden>继续下一关</button><button id="button-pet-collection-close" type="button">关闭</button></div></div></div>
+<div id="audio-settings-overlay" class="overlay" hidden role="dialog" aria-modal="true" aria-label="音频设置"><div class="panel" tabindex="-1"><p class="overlay-eyebrow">AUDIO</p><h2>音频设置</h2><fieldset><legend>音乐</legend><label class="check-row"><input type="checkbox" id="audio-music-enabled"> 开启背景音乐</label><label class="range-row">音量 <input type="range" id="audio-music-volume" min="0" max="1" step="0.05"><output id="audio-music-volume-text" for="audio-music-volume"></output></label></fieldset><fieldset><legend>音效</legend><label class="check-row"><input type="checkbox" id="audio-sfx-enabled"> 开启音效</label><label class="range-row">音量 <input type="range" id="audio-sfx-volume" min="0" max="1" step="0.05"><output id="audio-sfx-volume-text" for="audio-sfx-volume"></output></label></fieldset><div class="overlay-actions"><button id="button-audio-settings-close" type="button">关闭</button></div></div></div>
+<footer class="lab-footer">LAB ONLY · 一级 Tab：关卡实装 / 演出细节 / 动态背景 · 真实编译 runtime 与生成器资产 · 不写回小程序</footer>
+<script src="./runtime.js"></script>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>

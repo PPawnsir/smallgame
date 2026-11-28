@@ -1,0 +1,226 @@
+{
+  "schema": "memory-match.hints.atlas.v1",
+  "dir": "apps/memory-match/design/canvas-assets/hints",
+  "source_policy": "程序化原创矢量几何（固定种子确定性生成）；复用 motion-assets/putong 的 leaf-print 几何与卡心留空比例；零外部素材、零网络下载；SVG 与 PNG 出自同一几何模型",
+  "motion_policy": "藤蔓生长、双环连接、粒子运动一律由 path-motion.js 固定种子纯函数在 Canvas 上程序化驱动，不序列帧化；图集只承载静态语义帧（叶印/脚印/箭头/双环/翼弧）",
+  "input_policy": "只消费显式 candidateIds / direction+footprintCount / revealedIds；不推导答案、不接游戏规则；输入缺失一律抛错",
+  "generator": "generate.mjs",
+  "generator_sha256": "c051acea9f25cfffc788555363a6b36bbfecaa632a904ddeefa820e07e130a9c",
+  "render": {
+    "rasterizer": "pure-node scanline fill + 4x supersampling (premultiplied alpha)",
+    "png": "RGBA8 / zlib deflate / filter 0",
+    "supersample": 4
+  },
+  "atlas": {
+    "file": "sprites.png",
+    "svg": "sprites.svg",
+    "width": 384,
+    "height": 288,
+    "margin": 8,
+    "sprites": {
+      "leaf-print": {
+        "cell": {
+          "x": 0,
+          "y": 0,
+          "w": 240,
+          "h": 288
+        },
+        "src": {
+          "x": 8,
+          "y": 8,
+          "w": 224,
+          "h": 272
+        },
+        "geomOffset": {
+          "x": 16,
+          "y": 12
+        },
+        "anchor": {
+          "x": 120,
+          "y": 148
+        },
+        "role": "candidate-final",
+        "note": "候选终态叶印：复用 putong leaf-print 几何（含卡缘出血），锚点=卡中心，卡心留空",
+        "shape_count": 48
+      },
+      "paw-print": {
+        "cell": {
+          "x": 240,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        "src": {
+          "x": 248,
+          "y": 8,
+          "w": 48,
+          "h": 48
+        },
+        "geomOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "anchor": {
+          "x": 272,
+          "y": 32
+        },
+        "role": "direction-footprint",
+        "note": "逗号尾脚印：逗号主肉垫+三趾垫，指向 +x，用时按方向角旋转",
+        "shape_count": 18
+      },
+      "arrow": {
+        "cell": {
+          "x": 240,
+          "y": 72,
+          "w": 48,
+          "h": 48
+        },
+        "src": {
+          "x": 248,
+          "y": 80,
+          "w": 32,
+          "h": 32
+        },
+        "geomOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "anchor": {
+          "x": 264,
+          "y": 96
+        },
+        "role": "direction-arrow",
+        "note": "八向箭头：指向 +x，八方向旋转后使用",
+        "shape_count": 3
+      },
+      "ring-pair": {
+        "cell": {
+          "x": 304,
+          "y": 0,
+          "w": 80,
+          "h": 80
+        },
+        "src": {
+          "x": 312,
+          "y": 8,
+          "w": 64,
+          "h": 64
+        },
+        "geomOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "anchor": {
+          "x": 344,
+          "y": 40
+        },
+        "role": "reveal-ring",
+        "note": "团翼仔精准双环光环：内外双环，圈住目标卡边缘",
+        "shape_count": 2
+      },
+      "wing-arc": {
+        "cell": {
+          "x": 304,
+          "y": 88,
+          "w": 80,
+          "h": 48
+        },
+        "src": {
+          "x": 312,
+          "y": 96,
+          "w": 64,
+          "h": 32
+        },
+        "geomOffset": {
+          "x": 0,
+          "y": 0
+        },
+        "anchor": {
+          "x": 344,
+          "y": 112
+        },
+        "role": "reveal-wing",
+        "note": "团翼仔翼弧：一对翼形弧光，置于连接两端",
+        "shape_count": 4
+      }
+    }
+  },
+  "timeline": {
+    "module": "path-motion.js",
+    "duration_ms": 1200,
+    "casting_ms": 260,
+    "active_ms": 800,
+    "resolve_ms": 140,
+    "phases": [
+      "casting",
+      "active",
+      "resolve"
+    ],
+    "easing": "casting=easeInOutQuad, active/resolve=easeOutCubic"
+  },
+  "terminal_semantics": {
+    "candidates": {
+      "sprite": "leaf-print",
+      "note": "候选终态保留叶印（putong 几何）；casting 蓄力 → active 藤蔓 reveal+沿线粒子 → resolve 退去留叶印；卡心留空"
+    },
+    "direction": {
+      "sprites": [
+        "arrow",
+        "paw-print"
+      ],
+      "note": "方向终态保留八向箭头与指定数量脚印（footprintCount 枚，恰为显式输入）；casting 不泄露脚印；不寻找 partner"
+    },
+    "reveal": {
+      "sprites": [
+        "ring-pair",
+        "wing-arc"
+      ],
+      "note": "精准终态只在两个 revealedIds 上保留双环光环/连接/翼弧；恰好两张，不推导配对"
+    },
+    "reduced_motion": "reducedMotion=true 直接绘制上述静态语义帧（等价 t=duration 终态）"
+  },
+  "proof": {
+    "file": "proof.svg",
+    "note": "三类终态与卡心留空的静态证明大图"
+  },
+  "sources": {
+    "path-motion.js": {
+      "sha256": "4674889d62b26e93c693fe547467c86fcd5eaf32c104d2336aac8d8f5d0d9d3d"
+    },
+    "preview.html": {
+      "sha256": "a67c13cd377a3c544719f2f38ad0cc6b8d972dd0ba0f2b37856d582b1e43cb62"
+    },
+    "preview.js": {
+      "sha256": "7b6aeace0f90955aaa7baa2d4d939e92cdd8b5d7506e173079a2d20cfdab84b1"
+    },
+    "preview-data.js": {
+      "sha256": "89a16d439dd081c59c36445dda333dc65890e059825a723813c3e4d6e678bc66"
+    },
+    "hints.test.mjs": {
+      "sha256": "94c0a9663a580606727bc888bf6289c18eff4d64577922881d59b23dd8fd3f55"
+    },
+    "README.md": {
+      "sha256": "e2bbc1b73d338fe2b89bd2f3f6d0f2b22e844215bf8ea5191148aa49a1ccaee7"
+    }
+  },
+  "assets": {
+    "sprites.png": {
+      "bytes": 8896,
+      "sha256": "b731292aaeb76e7f17ac1eb58c700edcda9d1e25fafeba0e4d75618dbb7609bd",
+      "kind": "png",
+      "role": "atlas"
+    },
+    "sprites.svg": {
+      "bytes": 20332,
+      "sha256": "9bd388e70d680814210c57b82344579382fc9dc845439c550fce70315745cdbb",
+      "kind": "svg",
+      "role": "atlas"
+    },
+    "proof.svg": {
+      "bytes": 38203,
+      "sha256": "f6e02327914ca273ddf0c1b23eb53c8d408899dfb6187c3b3685e3f176f68d40",
+      "kind": "svg",
+      "role": "proof"
+    }
+  }
+}

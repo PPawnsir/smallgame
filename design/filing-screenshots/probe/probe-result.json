@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-11-24T11:52:48.774Z",
+  "wsEndpoint": "ws://127.0.0.1:9420",
+  "steps": [
+    {
+      "step": "connect",
+      "status": "ok",
+      "detail": "automator.connect 成功"
+    },
+    {
+      "step": "systemInfo",
+      "status": "error",
+      "detail": "timeout waiting for automator response"
+    },
+    {
+      "step": "screenshot",
+      "status": "error",
+      "detail": "timeout waiting for automator response"
+    }
+  ],
+  "channel": "unavailable"
+}

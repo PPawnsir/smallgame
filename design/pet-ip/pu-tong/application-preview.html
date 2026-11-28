@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>蒲瞳 · 表情动作与缩略应用基准</title>
+  <style>
+    :root{color-scheme:light;--ink:#304752;--muted:#776f87;--mint:#b9e9d2;--mint-deep:#55b698;--mist:#b8a9d6;--mist-deep:#81739f;--line:#dcd6e7}
+    *{box-sizing:border-box}html{background:#eef6f3}body{margin:0;color:var(--ink);font-family:Arial,"Microsoft YaHei",sans-serif;background:linear-gradient(145deg,#f8f3ff 0%,#f0f3ff 48%,#eaf7f2 100%)}
+    .shell{width:100%;max-width:1600px;margin:0 auto;padding:42px 48px 36px}.masthead{position:relative;padding:22px 0 30px;border-bottom:1px solid rgba(129,115,159,.2)}
+    .eyebrow{display:flex;align-items:center;gap:14px;color:var(--mist-deep);font-size:13px;font-weight:700;letter-spacing:4px}.eyebrow:before{content:"";width:30px;height:3px;border-radius:3px;background:var(--mint-deep)}
+    h1{margin:15px 0 8px;font-size:40px;line-height:1.2;letter-spacing:1px}.lead{margin:0;max-width:1040px;color:var(--muted);font-size:17px;line-height:1.7}.master-tag{position:absolute;right:0;top:28px;padding:11px 16px;border:1px solid #86c7b0;border-radius:14px;background:rgba(255,255,255,.72);color:#397b67;font-size:13px;font-weight:700;letter-spacing:2px}
+    .meta{display:flex;gap:26px;margin-top:20px;color:#5f6475;font-size:14px}.meta strong{color:var(--ink)}.swatches{display:flex;gap:8px;margin-top:18px}.swatch{width:42px;height:8px;border-radius:8px}.swatch:nth-child(1){background:#ddf7ea}.swatch:nth-child(2){background:#b9e9d2}.swatch:nth-child(3){background:#55b698}.swatch:nth-child(4){background:#b8a9d6}.swatch:nth-child(5){background:#81739f}
+    .sheet{margin-top:28px;overflow:hidden;border:1px solid rgba(169,158,188,.35);border-radius:22px;background:rgba(255,255,255,.84);box-shadow:0 16px 44px rgba(76,62,105,.07)}
+    .sheet-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:23px 28px 18px}.sheet-title{display:flex;align-items:center;gap:15px}.number{display:grid;place-items:center;width:38px;height:38px;flex:0 0 auto;border-radius:12px;background:#e4f5ed;color:#3c806b;font-size:14px;font-weight:700}.sheet h2{margin:0;font-size:23px}.sheet-head p{margin:0;max-width:540px;color:var(--muted);font-size:14px;line-height:1.6;text-align:right}
+    .art{display:block;width:100%;height:auto;border-top:1px solid #ebe6f1;border-bottom:1px solid #ebe6f1;background:#faf8ff}.pixel-art{width:1440px;max-width:100%;margin:0 auto}.sheet-foot{display:flex;justify-content:space-between;gap:24px;padding:15px 28px 18px;color:var(--muted);font-size:13px;line-height:1.6}.sheet-foot strong{color:#4c5f65}.lock{display:inline-block;white-space:nowrap;padding:3px 9px;border-radius:7px;background:#eee8f6;color:#74628f;font-weight:700}
+    .footer{display:flex;justify-content:space-between;gap:30px;padding:26px 4px 0;color:var(--muted);font-size:13px;line-height:1.7}.footer strong{color:var(--ink)}
+    @media(max-width:760px){.shell{padding:26px 16px}.master-tag{position:static;display:inline-block;margin-top:16px}h1{font-size:30px}.meta{flex-wrap:wrap;gap:10px 18px}.sheet-head{display:block;padding:18px}.sheet-head p{margin-top:10px;text-align:left}.sheet-foot{display:block;padding:14px 18px}.sheet-foot span{display:block}.footer{display:block}}
+    @media print{body{background:#fff}.shell{max-width:none;padding:0}.sheet{break-inside:avoid;box-shadow:none}.masthead{padding-top:0}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="eyebrow">ORIGINAL PET IP / APPLICATION 02</div>
+      <h1>蒲瞳 · 应用视觉基准</h1>
+      <p class="lead">在同一展叶斜豆母版上展开表情、待机和区域凝视；用真实像素档位检查小程序缩略场景，沉淀后续拾忆灵可复用的规范。</p>
+      <div class="master-tag">严格继承母版 02 / 展叶</div>
+      <div class="meta"><span><strong>表情</strong>　6 种实质差异</span><span><strong>动作</strong>　3 待机 + 3 凝视</span><span><strong>缩略</strong>　24 / 32 / 48 / 64 px</span><span><strong>展示</strong>　完全离线</span></div>
+      <div class="swatches" aria-label="薄荷绿与雾紫配色"><i class="swatch"></i><i class="swatch"></i><i class="swatch"></i><i class="swatch"></i><i class="swatch"></i></div>
+    </header>
+    <section class="sheet" aria-labelledby="expressions-title">
+      <div class="sheet-head"><div class="sheet-title"><span class="number">01</span><h2 id="expressions-title">六种表情 · 积极且不责备</h2></div><p>眼形、眉口、叶耳与头部姿态共同变化；身体主轮廓与母版一致。开心、惊喜、好奇、鼓励与休息都保留角色识别。</p></div>
+      <img class="art" src="./expressions.svg" width="1600" height="1180" alt="蒲瞳安然微笑、发现惊喜、共鸣开心、好奇倾听、温柔鼓励和放松小憩六种表情">
+      <div class="sheet-foot"><span><strong>表情决策</strong>　鼓励不皱眉加压，休息不带失败暗示；每只可见眼保留一圆一逗号双高光。</span><span class="lock">6 组独立眼口路径</span></div>
+    </section>
+    <section class="sheet" aria-labelledby="actions-title">
+      <div class="sheet-head"><div class="sheet-title"><span class="number">02</span><h2 id="actions-title">待机呼吸 · 区域凝视</h2></div><p>三帧短距漂浮待机形成循环；原创「双芽括域」分别表现 2、3、4 个抽象记忆候选范围，不表示牌面或答案。</p></div>
+      <img class="art" src="./skill-actions.svg" width="1600" height="1180" alt="蒲瞳三帧待机以及两个、三个、四个候选范围的区域凝视关键动作">
+      <div class="sheet-foot"><span><strong>动作边界</strong>　只交付关键姿态与视觉符号，不实现候选计算、提示消耗、配对或积分逻辑。</span><span class="lock">idle / regional-gaze</span></div>
+    </section>
+    <section class="sheet" aria-labelledby="thumbnails-title">
+      <div class="sheet-head"><div class="sheet-title"><span class="number">03</span><h2 id="thumbnails-title">真实缩略 · 原生大小与放大检查</h2></div><p>每档上方以 SVG 单位一一对应 CSS px，并置于深浅底；下方统一放大到 192，核查双眼高光、双生纹与叶片耳。</p></div>
+      <img class="art pixel-art" src="./thumbnail-readability.svg" width="1440" height="980" alt="蒲瞳24、32、48、64像素在深浅底上的原生大小和放大可读性对比">
+      <div class="sheet-foot"><span><strong>缩略结论</strong>　32px 为推荐下限；24px 仅作极限状态点。小尺寸采用同一母版胸像裁切，不另造角色。</span><span class="lock">4 档 / 双底色</span></div>
+    </section>
+    <section class="sheet" aria-labelledby="spec-title">
+      <div class="sheet-head"><div class="sheet-title"><span class="number">04</span><h2 id="spec-title">拾忆灵共用视觉规范</h2></div><p>以真实图例固定双生纹成对、一圆一逗号高光、线宽、配色、光影和缩略减法；允许后续角色改变具体造型。</p></div>
+      <img class="art" src="../shared/ip-visual-spec.svg" width="1600" height="1180" alt="拾忆灵双生纹、眼部高光、线宽、配色、光影和缩略简化规范真实图例">
+      <div class="sheet-foot"><span><strong>复用规则</strong>　固定成对与双高光语言，不垄断豆形、叶片等通用自然元素；角色轮廓必须手工绘制。</span><span class="lock">shared / 6 组规范图例</span></div>
+    </section>
+    <footer class="footer"><span><strong>原创与边界</strong>　所有角色造型均为手工分层 SVG；区域凝视仅作视觉符号演示，不含游戏逻辑。</span><span>「蒲瞳」为工作名，未做正式商标清查。<br>应用基准日期：2026-11-19</span></footer>
+  </main>
+</body>
+</html>

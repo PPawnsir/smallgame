@@ -1,0 +1,5688 @@
+{
+  "schema": "memory-match.skill-lab.chrome-audit.v1",
+  "labOnly": true,
+  "productionWriteback": false,
+  "fileUrl": "file:///D:/smallprocess/apps/memory-match/design/skill-lab/index.html",
+  "checks": [
+    {
+      "name": "页面加载后零音频播放：无 Audio 元素、无自动播放、等待用户手势",
+      "ok": true
+    },
+    {
+      "name": "file:// 直接打开、classic runtime、10关与目录宠物内嵌 PNG",
+      "ok": true
+    },
+    {
+      "name": "浏览器演出 VM 与生产 SKILL_PRESENTATION_REGISTRY 一致：casting 只动作、active 开主题、idle/resolve 收回",
+      "ok": true,
+      "pets": 3
+    },
+    {
+      "name": "确定性棋盘与重开复位",
+      "ok": true,
+      "seed": 20261120,
+      "cards": 20
+    },
+    {
+      "name": "宠物 tabs、companion 与首翻水果均内嵌 data URI 且 naturalWidth>0",
+      "ok": true,
+      "petTabs": 3,
+      "companion": 1,
+      "flippedFruits": 1
+    },
+    {
+      "name": "宠物真实技能/锁/耗能/收尾/重开：pu-tong",
+      "ok": true,
+      "kind": "candidates",
+      "anchorId": "card-0"
+    },
+    {
+      "name": "宠物真实技能/锁/耗能/收尾/重开：dou-hao-wei",
+      "ok": true,
+      "kind": "direction",
+      "anchorId": "card-0"
+    },
+    {
+      "name": "宠物真实技能/锁/耗能/收尾/重开：tuan-yi-zai",
+      "ok": true,
+      "kind": "reveal",
+      "anchorId": "card-0"
+    },
+    {
+      "name": "真实指针施放 casting/active 演出：pu-tong",
+      "ok": true,
+      "petMotion": "leaf-gaze",
+      "boardTheme": "leaf-scan",
+      "kind": "candidates"
+    },
+    {
+      "name": "真实指针施放 casting/active 演出：dou-hao-wei",
+      "ok": true,
+      "petMotion": "trail-leap",
+      "boardTheme": "footprint-compass",
+      "kind": "direction"
+    },
+    {
+      "name": "真实指针施放 casting/active 演出：tuan-yi-zai",
+      "ok": true,
+      "petMotion": "wing-pulse",
+      "boardTheme": "wing-link",
+      "kind": "reveal"
+    },
+    {
+      "name": "三宠 casting 动作动画家族/companion 结构/棋盘主题 token 两两不同",
+      "ok": true,
+      "pets": 3
+    },
+    {
+      "name": "运动差分与节点复用：pu-tong",
+      "ok": true,
+      "kind": "candidates",
+      "castingDelta": 0.0978487,
+      "activeDelta": 2.138875,
+      "changedContentCards": 4
+    },
+    {
+      "name": "运动差分与节点复用：dou-hao-wei",
+      "ok": true,
+      "kind": "direction",
+      "castingDelta": 0.220474,
+      "activeDelta": 0.2236100000000001,
+      "changedContentCards": 0
+    },
+    {
+      "name": "运动差分与节点复用：tuan-yi-zai",
+      "ok": true,
+      "kind": "reveal",
+      "castingDelta": 0.0493026,
+      "activeDelta": 2.000603,
+      "changedContentCards": 2
+    },
+    {
+      "name": "三宠运动差分（casting/active 双采样矩阵变化）与 will-change 生命周期（演出期提升、resolve/重开撤回）",
+      "ok": true,
+      "pets": 3
+    },
+    {
+      "name": "LAB 候选 4→2：真实基线保留、partner 不泄露且仍在候选中",
+      "ok": true,
+      "baseline": 4,
+      "effective": 2
+    },
+    {
+      "name": "LAB 效果时长 300ms：定时调用真实 resolvePetSkill",
+      "ok": true
+    },
+    {
+      "name": "L1 候选 4 几何不可行：明确提示而非伪造效果",
+      "ok": true,
+      "hidden": 3,
+      "requested": 4,
+      "energy": 1
+    },
+    {
+      "name": "300ms 总时长实际时序：casting 75ms → active 225ms → 300ms 准时真实 resolve",
+      "ok": true,
+      "activeGapMs": 76,
+      "resolveGapMs": 301,
+      "observedPhases": [
+        "casting",
+        "active",
+        "idle"
+      ]
+    },
+    {
+      "name": "重开与换宠后演出 DOM/两类 timer/相位无残留",
+      "ok": true,
+      "restart": true,
+      "petSwitch": "dou-hao-wei"
+    },
+    {
+      "name": "1200/3000/6000 慢放预设真实生效（状态/aria/输入框互斥高亮）",
+      "ok": true,
+      "presets": [
+        1200,
+        6000,
+        3000
+      ]
+    },
+    {
+      "name": "1200/6000 预设作用于真实施放：LAB 定时器准时真实 resolve 且无残留",
+      "ok": true,
+      "timed": [
+        {
+          "presetMs": 1200,
+          "requestedDurationMs": 1200,
+          "resolveGapMs": 1206,
+          "resolveTrigger": "LAB_ONLY.timer"
+        },
+        {
+          "presetMs": 6000,
+          "requestedDurationMs": 6000,
+          "resolveGapMs": 6005,
+          "resolveTrigger": "LAB_ONLY.timer"
+        }
+      ]
+    },
+    {
+      "name": "真实「重播演出」：同 pet/level/seed/首卡确定性、调用轨迹新增 selectCard/canUsePetSkill/usePetSkill、能量与真实 effect 一致、自动+手动清理",
+      "ok": true,
+      "petId": "pu-tong",
+      "firstCardId": "card-0"
+    },
+    {
+      "name": "八方向全部由真实 direction effect 验证；缺组合时明确提示",
+      "ok": true,
+      "trials": [
+        {
+          "direction": "up",
+          "seed": 20261120,
+          "anchorId": "card-1",
+          "rowDelta": -1,
+          "columnDelta": 0,
+          "footprintCount": 1,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-1",
+            "direction": "up",
+            "directionLabel": "上方",
+            "arrow": "↑",
+            "rowDelta": -1,
+            "columnDelta": 0,
+            "footprintCount": 1
+          }
+        },
+        {
+          "direction": "up-right",
+          "seed": 20261120,
+          "anchorId": "card-12",
+          "rowDelta": -1,
+          "columnDelta": 1,
+          "footprintCount": 2,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-12",
+            "direction": "up-right",
+            "directionLabel": "右上方",
+            "arrow": "↗",
+            "rowDelta": -1,
+            "columnDelta": 1,
+            "footprintCount": 2
+          }
+        },
+        {
+          "direction": "right",
+          "seed": 20261120,
+          "anchorId": "card-3",
+          "rowDelta": 0,
+          "columnDelta": 3,
+          "footprintCount": 3,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-3",
+            "direction": "right",
+            "directionLabel": "右方",
+            "arrow": "→",
+            "rowDelta": 0,
+            "columnDelta": 3,
+            "footprintCount": 3
+          }
+        },
+        {
+          "direction": "down-right",
+          "seed": 20261120,
+          "anchorId": "card-16",
+          "rowDelta": 2,
+          "columnDelta": 2,
+          "footprintCount": 4,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-16",
+            "direction": "down-right",
+            "directionLabel": "右下方",
+            "arrow": "↘",
+            "rowDelta": 2,
+            "columnDelta": 2,
+            "footprintCount": 4
+          }
+        },
+        {
+          "direction": "down",
+          "seed": 20261120,
+          "anchorId": "card-0",
+          "rowDelta": 1,
+          "columnDelta": 0,
+          "footprintCount": 1,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-0",
+            "direction": "down",
+            "directionLabel": "下方",
+            "arrow": "↓",
+            "rowDelta": 1,
+            "columnDelta": 0,
+            "footprintCount": 1
+          }
+        },
+        {
+          "direction": "down-left",
+          "seed": 20261120,
+          "anchorId": "card-13",
+          "rowDelta": 1,
+          "columnDelta": -1,
+          "footprintCount": 2,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-13",
+            "direction": "down-left",
+            "directionLabel": "左下方",
+            "arrow": "↙",
+            "rowDelta": 1,
+            "columnDelta": -1,
+            "footprintCount": 2
+          }
+        },
+        {
+          "direction": "left",
+          "seed": 20261120,
+          "anchorId": "card-2",
+          "rowDelta": 0,
+          "columnDelta": -3,
+          "footprintCount": 3,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-2",
+            "direction": "left",
+            "directionLabel": "左方",
+            "arrow": "←",
+            "rowDelta": 0,
+            "columnDelta": -3,
+            "footprintCount": 3
+          }
+        },
+        {
+          "direction": "up-left",
+          "seed": 20261120,
+          "anchorId": "card-17",
+          "rowDelta": -2,
+          "columnDelta": -2,
+          "footprintCount": 4,
+          "partnerStayedDown": true,
+          "effect": {
+            "petId": "dou-hao-wei",
+            "kind": "direction",
+            "anchorId": "card-17",
+            "direction": "up-left",
+            "directionLabel": "左上方",
+            "arrow": "↖",
+            "rowDelta": -2,
+            "columnDelta": -2,
+            "footprintCount": 4
+          }
+        }
+      ],
+      "unavailableNotice": "当前确定性棋盘没有可产生 上方 ↑ 的首卡。请换种子/关卡；不会伪造方向。"
+    },
+    {
+      "name": "JSON 真实下载：状态/参数/基线/shared VM/调用轨迹与写回标识完整",
+      "ok": true,
+      "fileName": "skill-lab-L6-seed-20261120.json"
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：bgm-floating-morning",
+      "ok": true,
+      "group": "bgm",
+      "duration": 24,
+      "advanced": 0.02
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：bgm-forest-memory",
+      "ok": true,
+      "group": "bgm",
+      "duration": 25.001315,
+      "advanced": 0.046
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：bgm-starlit-echo",
+      "ok": true,
+      "group": "bgm",
+      "duration": 24,
+      "advanced": 0.067
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：ui-tap",
+      "ok": true,
+      "group": "sfx-basic",
+      "duration": 0.14,
+      "advanced": 0.045
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：card-flip",
+      "ok": true,
+      "group": "sfx-basic",
+      "duration": 0.341723,
+      "advanced": 0.063
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：match",
+      "ok": true,
+      "group": "sfx-basic",
+      "duration": 0.78,
+      "advanced": 0.051
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：mismatch",
+      "ok": true,
+      "group": "sfx-basic",
+      "duration": 0.58,
+      "advanced": 0.05
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：win",
+      "ok": true,
+      "group": "sfx-basic",
+      "duration": 2.1,
+      "advanced": 0.051
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：redeem",
+      "ok": true,
+      "group": "sfx-basic",
+      "duration": 2.450023,
+      "advanced": 0.054
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：putong-cast",
+      "ok": true,
+      "group": "sfx-pet",
+      "duration": 0.82,
+      "advanced": 0.045
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：putong-active",
+      "ok": true,
+      "group": "sfx-pet",
+      "duration": 1.550023,
+      "advanced": 0.035
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：douhaowei-cast",
+      "ok": true,
+      "group": "sfx-pet",
+      "duration": 0.76,
+      "advanced": 0.047
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：douhaowei-active",
+      "ok": true,
+      "group": "sfx-pet",
+      "duration": 1.649977,
+      "advanced": 0.035
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：tuanyizai-cast",
+      "ok": true,
+      "group": "sfx-pet",
+      "duration": 0.9,
+      "advanced": 0.043
+    },
+    {
+      "name": "音频真实点击播放/前进/暂停稳定/停止归零：tuanyizai-active",
+      "ok": true,
+      "group": "sfx-pet",
+      "duration": 1.849977,
+      "advanced": 0.054
+    },
+    {
+      "name": "BGM 近末尾循环回卷：bgm-floating-morning",
+      "ok": true,
+      "duration": 24,
+      "seekTo": 23.7,
+      "currentTimeAfterWrap": 0
+    },
+    {
+      "name": "15 条独立音量全部生效且切换后保持；全部已停止归零",
+      "ok": true
+    },
+    {
+      "name": "Chrome 音频解码（AudioContext.decodeAudioData）：15 条 MP3 全部可解码且时长与清单一致",
+      "ok": true,
+      "totalDecodeMs": 168.9,
+      "contextSampleRate": 48000
+    },
+    {
+      "name": "setEmulatedMedia reduced-motion：animationName=none，静态高亮与文字全部保留",
+      "ok": true,
+      "pets": 3
+    },
+    {
+      "name": "320×568 与 390×844 无横向溢出",
+      "ok": true
+    },
+    {
+      "name": "真实 Chrome 390×844 PNG 截图（蒲瞳 active：候选卡+叶纹主题已验证）",
+      "ok": true,
+      "bytes": 78988,
+      "phase": "active",
+      "candidateCards": 3,
+      "boardThemeTokens": [
+        "leaf-scan",
+        "leaf-scan-static"
+      ]
+    },
+    {
+      "name": "蒲瞳 active + 三宠 casting + 逗号尾/团翼仔 active 真实 Chrome 390×844 截图",
+      "ok": true,
+      "shots": 6
+    },
+    {
+      "name": "蒲瞳枝桠生长分镜截图（成荫阶段 + rotateY 转身差分 + 候选卡可读 + 枝桠环环绕宠物）",
+      "ok": true,
+      "stageId": "leaf-gaze-stage-3",
+      "bytes": 90430,
+      "turnDelta": 0.19808999999999988,
+      "centerDelta": {
+        "dx": -1.54,
+        "dy": 1
+      },
+      "layerSize": "89.64x89.64",
+      "insidePanel": true
+    },
+    {
+      "name": "蒲瞳藤蔓退去叶印分镜截图（leaf-print 终帧 + 半透明 + 候选可读 + 枝桠环仍环绕宠物）",
+      "ok": true,
+      "stageId": "leaf-print",
+      "bytes": 86676,
+      "leafOpacity": 0.9,
+      "centerDelta": {
+        "dx": -2.45,
+        "dy": 1.82
+      },
+      "layerSize": "90.19x90.19"
+    },
+    {
+      "name": "companion src 只读计数探针：20 次赋值全部为换宠新 URI、零同值重复赋值、行为未改变",
+      "ok": true
+    },
+    {
+      "name": "零 HTTP/HTTPS/其他外部请求与零图片文件路径依赖",
+      "ok": true,
+      "localFileRequests": 1,
+      "fileImageRequests": 0
+    },
+    {
+      "name": "data: 请求仅内嵌 PNG/MP3；file 仅主文档；零页面异常",
+      "ok": true,
+      "dataUriImages": 25,
+      "dataUriAudio": 0
+    }
+  ],
+  "chrome": {
+    "product": "Chrome/157.0.8103.51",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "protocolVersion": "1.3"
+  },
+  "presentation": {
+    "pets": [
+      {
+        "petId": "pu-tong",
+        "kind": "candidates",
+        "registry": {
+          "petMotion": "leaf-gaze",
+          "boardTheme": "leaf-scan",
+          "castingDurationMs": 260,
+          "resolveAfterMs": 1200,
+          "staticPetMotion": "leaf-gaze-static",
+          "staticBoardTheme": "leaf-scan-static"
+        },
+        "views": {
+          "casting": {
+            "petMotion": "leaf-gaze",
+            "boardTheme": "none",
+            "staticPetMotion": "leaf-gaze-static",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "active": {
+            "petMotion": "leaf-gaze",
+            "boardTheme": "leaf-scan",
+            "staticPetMotion": "leaf-gaze-static",
+            "staticBoardTheme": "leaf-scan-static",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "idle": {
+            "petMotion": "idle",
+            "boardTheme": "none",
+            "staticPetMotion": "idle",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "resolve": {
+            "petMotion": "idle",
+            "boardTheme": "none",
+            "staticPetMotion": "idle",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          }
+        }
+      },
+      {
+        "petId": "dou-hao-wei",
+        "kind": "direction",
+        "registry": {
+          "petMotion": "trail-leap",
+          "boardTheme": "footprint-compass",
+          "castingDurationMs": 260,
+          "resolveAfterMs": 1200,
+          "staticPetMotion": "trail-leap-static",
+          "staticBoardTheme": "footprint-compass-static"
+        },
+        "views": {
+          "casting": {
+            "petMotion": "trail-leap",
+            "boardTheme": "none",
+            "staticPetMotion": "trail-leap-static",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "active": {
+            "petMotion": "trail-leap",
+            "boardTheme": "footprint-compass",
+            "staticPetMotion": "trail-leap-static",
+            "staticBoardTheme": "footprint-compass-static",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "idle": {
+            "petMotion": "idle",
+            "boardTheme": "none",
+            "staticPetMotion": "idle",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "resolve": {
+            "petMotion": "idle",
+            "boardTheme": "none",
+            "staticPetMotion": "idle",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          }
+        }
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "registry": {
+          "petMotion": "wing-pulse",
+          "boardTheme": "wing-link",
+          "castingDurationMs": 260,
+          "resolveAfterMs": 1200,
+          "staticPetMotion": "wing-pulse-static",
+          "staticBoardTheme": "wing-link-static"
+        },
+        "views": {
+          "casting": {
+            "petMotion": "wing-pulse",
+            "boardTheme": "none",
+            "staticPetMotion": "wing-pulse-static",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "active": {
+            "petMotion": "wing-pulse",
+            "boardTheme": "wing-link",
+            "staticPetMotion": "wing-pulse-static",
+            "staticBoardTheme": "wing-link-static",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "idle": {
+            "petMotion": "idle",
+            "boardTheme": "none",
+            "staticPetMotion": "idle",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          },
+          "resolve": {
+            "petMotion": "idle",
+            "boardTheme": "none",
+            "staticPetMotion": "idle",
+            "staticBoardTheme": "none",
+            "castingDurationMs": 260,
+            "resolveAfterMs": 1200
+          }
+        }
+      }
+    ],
+    "registryKeys": [
+      "dou-hao-wei",
+      "pu-tong",
+      "tuan-yi-zai"
+    ]
+  },
+  "embeddedImages": {
+    "petTabs": 3,
+    "companion": 1,
+    "flippedFruits": 1,
+    "anchorId": "card-0"
+  },
+  "petTrials": [
+    {
+      "petId": "pu-tong",
+      "kind": "candidates",
+      "anchorId": "card-0",
+      "effect": {
+        "petId": "pu-tong",
+        "kind": "candidates",
+        "anchorId": "card-0",
+        "candidateIds": [
+          "card-16",
+          "card-13",
+          "card-8",
+          "card-1"
+        ]
+      },
+      "energyAfterUse": 0,
+      "rejectedSecondUse": true,
+      "resolved": true,
+      "reset": true
+    },
+    {
+      "petId": "dou-hao-wei",
+      "kind": "direction",
+      "anchorId": "card-0",
+      "effect": {
+        "petId": "dou-hao-wei",
+        "kind": "direction",
+        "anchorId": "card-0",
+        "direction": "down",
+        "directionLabel": "下方",
+        "arrow": "↓",
+        "rowDelta": 1,
+        "columnDelta": 0,
+        "footprintCount": 1
+      },
+      "energyAfterUse": 0,
+      "rejectedSecondUse": true,
+      "resolved": true,
+      "reset": true
+    },
+    {
+      "petId": "tuan-yi-zai",
+      "kind": "reveal",
+      "anchorId": "card-0",
+      "effect": {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "anchorId": "card-0",
+        "partnerId": "card-1",
+        "revealedIds": [
+          "card-0",
+          "card-1"
+        ],
+        "temporaryFlipIds": [
+          "card-1"
+        ]
+      },
+      "energyAfterUse": 0,
+      "rejectedSecondUse": true,
+      "resolved": true,
+      "reset": true
+    }
+  ],
+  "motion": {
+    "pointer": "Input.dispatchMouseEvent（mousePressed/mouseReleased clickCount=1）",
+    "trials": [
+      {
+        "petId": "pu-tong",
+        "kind": "candidates",
+        "pointer": "Input.dispatchMouseEvent",
+        "registry": {
+          "petMotion": "leaf-gaze",
+          "boardTheme": "leaf-scan",
+          "staticBoardTheme": "leaf-scan-static",
+          "castingDurationMs": 260
+        },
+        "casting": {
+          "phase": "casting",
+          "petId": "pu-tong",
+          "timerActive": true,
+          "castingTimerActive": true,
+          "phasePlan": {
+            "labOnly": true,
+            "requestedDurationMs": 10000,
+            "castingMs": 260,
+            "activeMs": 9740,
+            "castingDurationMsToken": 260,
+            "resolveAfterMsToken": 1200
+          },
+          "boardClass": "board board--phase-casting board-theme--none board-theme--none",
+          "boardThemeTokens": [
+            "none"
+          ],
+          "motionClass": "companion-motion companion-motion--leaf-gaze companion-motion--leaf-gaze-static",
+          "motionTokens": [
+            "leaf-gaze",
+            "leaf-gaze-static"
+          ],
+          "motionStructure": [
+            "companion-branch-stage",
+            "companion-gaze-ear companion-gaze-ear--a",
+            "companion-gaze-ear companion-gaze-ear--b",
+            "companion-gaze-ring companion-gaze-ring--inner",
+            "companion-gaze-ring companion-gaze-ring--outer"
+          ],
+          "animatedMotionNodes": [
+            {
+              "node": "companion-branch-stage",
+              "cs": {
+                "animationName": "lab-branch-breathe",
+                "animationPlayState": "running",
+                "animationDuration": "2.8s",
+                "animationDelay": "0s",
+                "transform": "matrix(0.984946, -0.0103147, 0.0103147, 0.984946, 0, 0)",
+                "display": "block",
+                "opacity": "0.92"
+              }
+            },
+            {
+              "node": "companion-gaze-ear companion-gaze-ear--a",
+              "cs": {
+                "animationName": "lab-leaf-ear",
+                "animationPlayState": "running",
+                "animationDuration": "1.4s",
+                "animationDelay": "0s",
+                "transform": "matrix(0.994522, -0.104528, 0.104528, 0.994522, 0, 0)",
+                "display": "block",
+                "opacity": "0.92"
+              }
+            },
+            {
+              "node": "companion-gaze-ear companion-gaze-ear--b",
+              "cs": {
+                "animationName": "lab-leaf-ear",
+                "animationPlayState": "running",
+                "animationDuration": "1.4s",
+                "animationDelay": "0.18s",
+                "transform": "none",
+                "display": "block",
+                "opacity": "0.92"
+              }
+            },
+            {
+              "node": "companion-gaze-ring companion-gaze-ring--inner",
+              "cs": {
+                "animationName": "lab-gaze-ring",
+                "animationPlayState": "running",
+                "animationDuration": "1.5s",
+                "animationDelay": "0s",
+                "transform": "matrix(0.94, 0, 0, 0.94, 0, 0)",
+                "display": "block",
+                "opacity": "0.55"
+              }
+            },
+            {
+              "node": "companion-gaze-ring companion-gaze-ring--outer",
+              "cs": {
+                "animationName": "lab-gaze-ring",
+                "animationPlayState": "running",
+                "animationDuration": "1.5s",
+                "animationDelay": "0.22s",
+                "transform": "none",
+                "display": "block",
+                "opacity": "0.85"
+              }
+            }
+          ],
+          "imageAnimation": "lab-leaf-gaze-body",
+          "imageTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "leaping": false,
+          "themeLayerCount": 0,
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "partnerFaceUp": null,
+          "matchMedia": false
+        },
+        "active": {
+          "phase": "active",
+          "petId": "pu-tong",
+          "kind": "candidates",
+          "boardClass": "board board--phase-active board-theme--leaf-scan board-theme--leaf-scan-static",
+          "candidates": {
+            "count": 4,
+            "tags": [
+              "候选",
+              "候选",
+              "候选",
+              "候选"
+            ],
+            "leafscanDisplay": "block",
+            "veinAnimation": "lab-leafscan-sweep",
+            "veinPlayState": "running",
+            "veinMintTransform": "matrix(1, 0, 0, 1, 0, -19.8013)"
+          },
+          "precise": {
+            "count": 0,
+            "tags": [],
+            "winglinkDisplay": null,
+            "ringAnimation": null,
+            "beamAnimation": null,
+            "ringCount": 0,
+            "wingCount": 0,
+            "wingATransform": null
+          },
+          "compass": null,
+          "bridge": null,
+          "themeLayerCount": 0,
+          "partnerFaceUp": null,
+          "directionResult": "",
+          "matchMedia": false
+        },
+        "residueAfterResolve": {
+          "phase": "idle",
+          "timerActive": false,
+          "castingTimerActive": false,
+          "themeLayerCount": 0,
+          "boardThemeClasses": [],
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "motionClass": "companion-motion",
+          "motionChildCount": 0,
+          "leaping": false,
+          "phaseStateText": "idle · casting 260ms / active 9740ms",
+          "lastCleanup": {
+            "at": "2026-11-20T16:50:04.837Z",
+            "event": "cleanup",
+            "reason": "resolve:manual",
+            "fromPhase": "active",
+            "clearedCastingTimer": false,
+            "clearedResolveTimer": true,
+            "performanceDomRemoved": true
+          }
+        }
+      },
+      {
+        "petId": "dou-hao-wei",
+        "kind": "direction",
+        "pointer": "Input.dispatchMouseEvent",
+        "registry": {
+          "petMotion": "trail-leap",
+          "boardTheme": "footprint-compass",
+          "staticBoardTheme": "footprint-compass-static",
+          "castingDurationMs": 260
+        },
+        "casting": {
+          "phase": "casting",
+          "petId": "dou-hao-wei",
+          "timerActive": true,
+          "castingTimerActive": true,
+          "phasePlan": {
+            "labOnly": true,
+            "requestedDurationMs": 10000,
+            "castingMs": 260,
+            "activeMs": 9740,
+            "castingDurationMsToken": 260,
+            "resolveAfterMsToken": 1200
+          },
+          "boardClass": "board board--phase-casting board-theme--none board-theme--none",
+          "boardThemeTokens": [
+            "none"
+          ],
+          "motionClass": "companion-motion companion-motion--trail-leap companion-motion--trail-leap-static",
+          "motionTokens": [
+            "trail-leap",
+            "trail-leap-static"
+          ],
+          "motionStructure": [
+            "companion-leap-shadow",
+            "companion-trail-steps"
+          ],
+          "animatedMotionNodes": [
+            {
+              "node": "companion-leap-shadow",
+              "cs": {
+                "animationName": "lab-leap-shadow",
+                "animationPlayState": "running",
+                "animationDuration": "1.1s",
+                "animationDelay": "0s",
+                "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                "display": "block",
+                "opacity": "0.28"
+              }
+            },
+            {
+              "node": "companion-trail-step companion-trail-step--1",
+              "cs": {
+                "animationName": "lab-trail-step",
+                "animationPlayState": "running",
+                "animationDuration": "1.1s",
+                "animationDelay": "0s",
+                "transform": "matrix(1, 0, 0, 1, 6, 0)",
+                "display": "block",
+                "opacity": "0"
+              }
+            },
+            {
+              "node": "companion-trail-step companion-trail-step--2",
+              "cs": {
+                "animationName": "lab-trail-step",
+                "animationPlayState": "running",
+                "animationDuration": "1.1s",
+                "animationDelay": "0.16s",
+                "transform": "none",
+                "display": "block",
+                "opacity": "1"
+              }
+            },
+            {
+              "node": "companion-trail-step companion-trail-step--3",
+              "cs": {
+                "animationName": "lab-trail-step",
+                "animationPlayState": "running",
+                "animationDuration": "1.1s",
+                "animationDelay": "0.32s",
+                "transform": "none",
+                "display": "block",
+                "opacity": "1"
+              }
+            }
+          ],
+          "imageAnimation": "lab-trail-leap",
+          "imageTransform": "matrix(1.08, 0, 0, 0.92, 0, 0)",
+          "leaping": true,
+          "themeLayerCount": 0,
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "partnerFaceUp": null,
+          "matchMedia": false
+        },
+        "active": {
+          "phase": "active",
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "boardClass": "board board--phase-active board-theme--footprint-compass board-theme--footprint-compass-static",
+          "candidates": {
+            "count": 0,
+            "tags": [],
+            "leafscanDisplay": null,
+            "veinAnimation": null,
+            "veinPlayState": null,
+            "veinMintTransform": null
+          },
+          "precise": {
+            "count": 0,
+            "tags": [],
+            "winglinkDisplay": null,
+            "ringAnimation": null,
+            "beamAnimation": null,
+            "ringCount": 0,
+            "wingCount": 0,
+            "wingATransform": null
+          },
+          "compass": {
+            "direction": "down",
+            "rowDelta": 1,
+            "columnDelta": 0,
+            "copy": "下方1 步",
+            "ringAnimation": "lab-compass-breath",
+            "ringTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "needleTransform": "matrix(-1, 0, 0, -1, 0, 0)",
+            "footprintCount": 1,
+            "footprintAnimation": "lab-footprint-stamp",
+            "footprintOpacity": "0"
+          },
+          "bridge": null,
+          "themeLayerCount": 1,
+          "partnerFaceUp": null,
+          "directionResult": "下方 ↓ · 1 枚真实脚印",
+          "matchMedia": false
+        },
+        "residueAfterResolve": {
+          "phase": "idle",
+          "timerActive": false,
+          "castingTimerActive": false,
+          "themeLayerCount": 0,
+          "boardThemeClasses": [],
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "motionClass": "companion-motion",
+          "motionChildCount": 0,
+          "leaping": false,
+          "phaseStateText": "idle · casting 260ms / active 9740ms",
+          "lastCleanup": {
+            "at": "2026-11-20T16:50:05.388Z",
+            "event": "cleanup",
+            "reason": "resolve:manual",
+            "fromPhase": "active",
+            "clearedCastingTimer": false,
+            "clearedResolveTimer": true,
+            "performanceDomRemoved": true
+          }
+        }
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "pointer": "Input.dispatchMouseEvent",
+        "registry": {
+          "petMotion": "wing-pulse",
+          "boardTheme": "wing-link",
+          "staticBoardTheme": "wing-link-static",
+          "castingDurationMs": 260
+        },
+        "casting": {
+          "phase": "casting",
+          "petId": "tuan-yi-zai",
+          "timerActive": true,
+          "castingTimerActive": true,
+          "phasePlan": {
+            "labOnly": true,
+            "requestedDurationMs": 10000,
+            "castingMs": 260,
+            "activeMs": 9740,
+            "castingDurationMsToken": 260,
+            "resolveAfterMsToken": 1200
+          },
+          "boardClass": "board board--phase-casting board-theme--none board-theme--none",
+          "boardThemeTokens": [
+            "none"
+          ],
+          "motionClass": "companion-motion companion-motion--wing-pulse companion-motion--wing-pulse-static",
+          "motionTokens": [
+            "wing-pulse",
+            "wing-pulse-static"
+          ],
+          "motionStructure": [
+            "companion-wing companion-wing--left",
+            "companion-wing companion-wing--right",
+            "companion-wing-halo"
+          ],
+          "animatedMotionNodes": [
+            {
+              "node": "companion-wing companion-wing--left",
+              "cs": {
+                "animationName": "lab-wing-close",
+                "animationPlayState": "running",
+                "animationDuration": "1.2s",
+                "animationDelay": "0s",
+                "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                "display": "block",
+                "opacity": "0.9"
+              }
+            },
+            {
+              "node": "companion-wing companion-wing--right",
+              "cs": {
+                "animationName": "lab-wing-close-mirror",
+                "animationPlayState": "running",
+                "animationDuration": "1.2s",
+                "animationDelay": "0s",
+                "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                "display": "block",
+                "opacity": "0.9"
+              }
+            },
+            {
+              "node": "companion-wing-halo",
+              "cs": {
+                "animationName": "lab-wing-halo",
+                "animationPlayState": "running",
+                "animationDuration": "1.2s",
+                "animationDelay": "0s",
+                "transform": "matrix(0.96, 0, 0, 0.96, 0, 0)",
+                "display": "block",
+                "opacity": "0.4"
+              }
+            }
+          ],
+          "imageAnimation": "lab-wing-pulse-body",
+          "imageTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "leaping": false,
+          "themeLayerCount": 0,
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "partnerFaceUp": false,
+          "matchMedia": false
+        },
+        "active": {
+          "phase": "active",
+          "petId": "tuan-yi-zai",
+          "kind": "reveal",
+          "boardClass": "board board--phase-active board-theme--wing-link board-theme--wing-link-static",
+          "candidates": {
+            "count": 0,
+            "tags": [],
+            "leafscanDisplay": null,
+            "veinAnimation": null,
+            "veinPlayState": null,
+            "veinMintTransform": null
+          },
+          "precise": {
+            "count": 2,
+            "tags": [
+              "精准一对",
+              "精准一对"
+            ],
+            "winglinkDisplay": "block",
+            "ringAnimation": "lab-winglink-pulse",
+            "beamAnimation": "lab-winglink-beam",
+            "ringCount": 2,
+            "wingCount": 2,
+            "wingATransform": "matrix(1, 0, 0, 1, 0, 0)"
+          },
+          "compass": null,
+          "bridge": {
+            "style": "left:10.00%;top:12.50%;width:25.00%;transform:rotate(90.00deg)",
+            "animationName": "lab-winglink-beam",
+            "transform": "matrix(0, 1, -1, 0, 0, 0)",
+            "opacity": "0.35"
+          },
+          "themeLayerCount": 1,
+          "partnerFaceUp": true,
+          "directionResult": "",
+          "matchMedia": false
+        },
+        "residueAfterResolve": {
+          "phase": "idle",
+          "timerActive": false,
+          "castingTimerActive": false,
+          "themeLayerCount": 0,
+          "boardThemeClasses": [],
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "motionClass": "companion-motion",
+          "motionChildCount": 0,
+          "leaping": false,
+          "phaseStateText": "idle · casting 260ms / active 9740ms",
+          "lastCleanup": {
+            "at": "2026-11-20T16:50:05.888Z",
+            "event": "cleanup",
+            "reason": "resolve:manual",
+            "fromPhase": "active",
+            "clearedCastingTimer": false,
+            "clearedResolveTimer": true,
+            "performanceDomRemoved": true
+          }
+        }
+      }
+    ],
+    "distinctness": {
+      "petMotionTokens": [
+        "leaf-gaze",
+        "trail-leap",
+        "wing-pulse"
+      ],
+      "boardThemeTokens": [
+        "leaf-scan",
+        "footprint-compass",
+        "wing-link"
+      ],
+      "castingAnimationFamilies": [
+        [
+          "lab-branch-breathe",
+          "lab-leaf-ear",
+          "lab-gaze-ring"
+        ],
+        [
+          "lab-leap-shadow",
+          "lab-trail-step"
+        ],
+        [
+          "lab-wing-close",
+          "lab-wing-close-mirror",
+          "lab-wing-halo"
+        ]
+      ],
+      "castingStructures": [
+        [
+          "companion-branch-stage",
+          "companion-gaze-ear companion-gaze-ear--a",
+          "companion-gaze-ear companion-gaze-ear--b",
+          "companion-gaze-ring companion-gaze-ring--inner",
+          "companion-gaze-ring companion-gaze-ring--outer"
+        ],
+        [
+          "companion-leap-shadow",
+          "companion-trail-steps"
+        ],
+        [
+          "companion-wing companion-wing--left",
+          "companion-wing companion-wing--right",
+          "companion-wing-halo"
+        ]
+      ],
+      "activeStructureKeys": [
+        [
+          "candidates",
+          "precise"
+        ],
+        [
+          "candidates",
+          "compass",
+          "precise"
+        ],
+        [
+          "bridge",
+          "candidates",
+          "precise"
+        ]
+      ]
+    }
+  },
+  "motionEvidence": {
+    "effectDurationMs": 3000,
+    "transformThreshold": 0.0004,
+    "method": "getComputedStyle(#companion-image).transform 双时间点采样 + 数值差分",
+    "trials": [
+      {
+        "petId": "pu-tong",
+        "kind": "candidates",
+        "transform": {
+          "casting": {
+            "samples": [
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1.00122, 0.00127958, -0.0012824, 0.999021, 0.0978487, 0.0489244)"
+            ],
+            "delta": 0.0978487,
+            "at": [
+              2368,
+              2481
+            ]
+          },
+          "active": {
+            "samples": [
+              "matrix(1.01003, 0.0104719, -0.0106635, 0.99188, 0.806515, 0.403258)",
+              "matrix(1.03605, 0.0374102, -0.0399646, 0.969825, 2.94539, 1.47269)"
+            ],
+            "delta": 2.138875,
+            "at": [
+              2635,
+              2879
+            ]
+          },
+          "animationName": "lab-leaf-gaze-body"
+        },
+        "willChange": {
+          "casting": "transform, opacity",
+          "active": "transform, opacity",
+          "afterResolve": "auto",
+          "afterRestart": "auto"
+        },
+        "nodeReuse": {
+          "cardCount": 20,
+          "identity": {
+            "board": true,
+            "companion": true,
+            "motion": true,
+            "allCards": true,
+            "order": true
+          },
+          "identityCheckedBy": "施放前保存 JS 节点引用，casting/active/resolve 三点用 === 与 board.children 位置复核",
+          "contentMutations": {
+            "allowed": [
+              "card-16",
+              "card-13",
+              "card-8",
+              "card-1"
+            ],
+            "changed": {
+              "card-16": {
+                "count": 2,
+                "records": [
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ],
+                    "removed": [
+                      "SPAN.back"
+                    ]
+                  },
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back"
+                    ],
+                    "removed": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ]
+                  }
+                ]
+              },
+              "card-13": {
+                "count": 2,
+                "records": [
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ],
+                    "removed": [
+                      "SPAN.back"
+                    ]
+                  },
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back"
+                    ],
+                    "removed": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ]
+                  }
+                ]
+              },
+              "card-8": {
+                "count": 2,
+                "records": [
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ],
+                    "removed": [
+                      "SPAN.back"
+                    ]
+                  },
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back"
+                    ],
+                    "removed": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ]
+                  }
+                ]
+              },
+              "card-1": {
+                "count": 2,
+                "records": [
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ],
+                    "removed": [
+                      "SPAN.back"
+                    ]
+                  },
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back"
+                    ],
+                    "removed": [
+                      "SPAN.back",
+                      "SPAN.board-leafscan",
+                      "SPAN.tag"
+                    ]
+                  }
+                ]
+              }
+            },
+            "unchangedCards": 16
+          }
+        },
+        "srcAssignmentsDuringPerformance": 0
+      },
+      {
+        "petId": "dou-hao-wei",
+        "kind": "direction",
+        "transform": {
+          "casting": {
+            "samples": [
+              "matrix(1.08, 0, 0, 0.92, 0, 0)",
+              "matrix(1.08441, 0, 0, 0.915591, 0, 0.220474)"
+            ],
+            "delta": 0.220474,
+            "at": [
+              3219,
+              3348
+            ]
+          },
+          "active": {
+            "samples": [
+              "matrix(1.10684, 0, 0, 0.893161, 0, 1.34197)",
+              "matrix(1.11117, -0.00479157, 0.0059844, 0.889685, 0, 1.11836)"
+            ],
+            "delta": 0.2236100000000001,
+            "at": [
+              3486,
+              3741
+            ]
+          },
+          "animationName": "lab-trail-leap"
+        },
+        "willChange": {
+          "casting": "transform, opacity",
+          "active": "transform, opacity",
+          "afterResolve": "auto",
+          "afterRestart": "auto"
+        },
+        "nodeReuse": {
+          "cardCount": 20,
+          "identity": {
+            "board": true,
+            "companion": true,
+            "motion": true,
+            "allCards": true,
+            "order": true
+          },
+          "identityCheckedBy": "施放前保存 JS 节点引用，casting/active/resolve 三点用 === 与 board.children 位置复核",
+          "contentMutations": {
+            "allowed": [],
+            "changed": {},
+            "unchangedCards": 20
+          }
+        },
+        "srcAssignmentsDuringPerformance": 0
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "transform": {
+          "casting": {
+            "samples": [
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1.00031, 0, 0, 0.999877, 0, -0.0493026)"
+            ],
+            "delta": 0.0493026,
+            "at": [
+              4069,
+              4189
+            ]
+          },
+          "active": {
+            "samples": [
+              "matrix(1.00401, 0, 0, 0.998397, 0, -0.641207)",
+              "matrix(1.01651, 0, 0, 0.993395, 0, -2.64181)"
+            ],
+            "delta": 2.000603,
+            "at": [
+              4348,
+              4622
+            ]
+          },
+          "animationName": "lab-wing-pulse-body"
+        },
+        "willChange": {
+          "casting": "transform, opacity",
+          "active": "transform, opacity",
+          "afterResolve": "auto",
+          "afterRestart": "auto"
+        },
+        "nodeReuse": {
+          "cardCount": 20,
+          "identity": {
+            "board": true,
+            "companion": true,
+            "motion": true,
+            "allCards": true,
+            "order": true
+          },
+          "identityCheckedBy": "施放前保存 JS 节点引用，casting/active/resolve 三点用 === 与 board.children 位置复核",
+          "contentMutations": {
+            "allowed": [
+              "card-0",
+              "card-1"
+            ],
+            "changed": {
+              "card-0": {
+                "count": 2,
+                "records": [
+                  {
+                    "type": "childList",
+                    "added": [
+                      "IMG",
+                      "SPAN.board-winglink",
+                      "SPAN.tag"
+                    ],
+                    "removed": [
+                      "IMG"
+                    ]
+                  },
+                  {
+                    "type": "childList",
+                    "added": [
+                      "IMG"
+                    ],
+                    "removed": [
+                      "IMG",
+                      "SPAN.board-winglink",
+                      "SPAN.tag"
+                    ]
+                  }
+                ]
+              },
+              "card-1": {
+                "count": 2,
+                "records": [
+                  {
+                    "type": "childList",
+                    "added": [
+                      "IMG",
+                      "SPAN.board-winglink",
+                      "SPAN.tag"
+                    ],
+                    "removed": [
+                      "SPAN.back"
+                    ]
+                  },
+                  {
+                    "type": "childList",
+                    "added": [
+                      "SPAN.back"
+                    ],
+                    "removed": [
+                      "IMG",
+                      "SPAN.board-winglink",
+                      "SPAN.tag"
+                    ]
+                  }
+                ]
+              }
+            },
+            "unchangedCards": 18
+          }
+        },
+        "srcAssignmentsDuringPerformance": 0
+      }
+    ]
+  },
+  "parameters": {
+    "narrowed": {
+      "production": 4,
+      "lab": 2,
+      "partnerIncluded": true
+    },
+    "timedResolveMs": 300,
+    "impossibleL1": {
+      "requested": 4,
+      "hidden": 3,
+      "energy": 1,
+      "message": "实验参数不可行：L1 当前首翻后只有 3 张背面卡，无法精确给出 4 个候选。未调用 usePetSkill、未耗能；请改为 2–3。"
+    }
+  },
+  "phaseTiming": {
+    "petId": "pu-tong",
+    "requestedDurationMs": 300,
+    "phasePlan": {
+      "labOnly": true,
+      "requestedDurationMs": 300,
+      "castingMs": 75,
+      "activeMs": 225,
+      "castingDurationMsToken": 260,
+      "resolveAfterMsToken": 1200
+    },
+    "measured": {
+      "activeGapMs": 76,
+      "resolveGapMs": 301,
+      "resolveTrigger": "LAB_ONLY.timer"
+    },
+    "observedPhases": [
+      "casting",
+      "active",
+      "idle"
+    ],
+    "samples": [
+      {
+        "t": 5722,
+        "phase": "casting"
+      },
+      {
+        "t": 5723,
+        "phase": "casting"
+      },
+      {
+        "t": 5723,
+        "phase": "casting"
+      },
+      {
+        "t": 5724,
+        "phase": "casting"
+      },
+      {
+        "t": 5725,
+        "phase": "casting"
+      },
+      {
+        "t": 5726,
+        "phase": "casting"
+      },
+      {
+        "t": 5730,
+        "phase": "casting"
+      },
+      {
+        "t": 5731,
+        "phase": "casting"
+      },
+      {
+        "t": 5732,
+        "phase": "casting"
+      },
+      {
+        "t": 5733,
+        "phase": "casting"
+      },
+      {
+        "t": 5733,
+        "phase": "casting"
+      },
+      {
+        "t": 5734,
+        "phase": "casting"
+      },
+      {
+        "t": 5735,
+        "phase": "casting"
+      },
+      {
+        "t": 5736,
+        "phase": "casting"
+      },
+      {
+        "t": 5737,
+        "phase": "casting"
+      },
+      {
+        "t": 5737,
+        "phase": "casting"
+      },
+      {
+        "t": 5738,
+        "phase": "casting"
+      },
+      {
+        "t": 5739,
+        "phase": "casting"
+      },
+      {
+        "t": 5739,
+        "phase": "casting"
+      },
+      {
+        "t": 5740,
+        "phase": "casting"
+      },
+      {
+        "t": 5741,
+        "phase": "casting"
+      },
+      {
+        "t": 5741,
+        "phase": "casting"
+      },
+      {
+        "t": 5742,
+        "phase": "casting"
+      },
+      {
+        "t": 5743,
+        "phase": "casting"
+      },
+      {
+        "t": 5744,
+        "phase": "casting"
+      },
+      {
+        "t": 5745,
+        "phase": "casting"
+      },
+      {
+        "t": 5746,
+        "phase": "casting"
+      },
+      {
+        "t": 5747,
+        "phase": "casting"
+      },
+      {
+        "t": 5748,
+        "phase": "casting"
+      },
+      {
+        "t": 5749,
+        "phase": "casting"
+      },
+      {
+        "t": 5750,
+        "phase": "casting"
+      },
+      {
+        "t": 5750,
+        "phase": "casting"
+      },
+      {
+        "t": 5751,
+        "phase": "casting"
+      },
+      {
+        "t": 5752,
+        "phase": "casting"
+      },
+      {
+        "t": 5753,
+        "phase": "casting"
+      },
+      {
+        "t": 5753,
+        "phase": "casting"
+      },
+      {
+        "t": 5754,
+        "phase": "casting"
+      },
+      {
+        "t": 5755,
+        "phase": "casting"
+      },
+      {
+        "t": 5755,
+        "phase": "casting"
+      },
+      {
+        "t": 5756,
+        "phase": "casting"
+      },
+      {
+        "t": 5757,
+        "phase": "casting"
+      },
+      {
+        "t": 5758,
+        "phase": "casting"
+      },
+      {
+        "t": 5759,
+        "phase": "casting"
+      },
+      {
+        "t": 5760,
+        "phase": "casting"
+      },
+      {
+        "t": 5761,
+        "phase": "casting"
+      },
+      {
+        "t": 5761,
+        "phase": "casting"
+      },
+      {
+        "t": 5762,
+        "phase": "casting"
+      },
+      {
+        "t": 5763,
+        "phase": "casting"
+      },
+      {
+        "t": 5763,
+        "phase": "casting"
+      },
+      {
+        "t": 5764,
+        "phase": "casting"
+      },
+      {
+        "t": 5765,
+        "phase": "casting"
+      },
+      {
+        "t": 5766,
+        "phase": "casting"
+      },
+      {
+        "t": 5766,
+        "phase": "casting"
+      },
+      {
+        "t": 5767,
+        "phase": "casting"
+      },
+      {
+        "t": 5769,
+        "phase": "casting"
+      },
+      {
+        "t": 5770,
+        "phase": "casting"
+      },
+      {
+        "t": 5770,
+        "phase": "casting"
+      },
+      {
+        "t": 5771,
+        "phase": "casting"
+      },
+      {
+        "t": 5772,
+        "phase": "casting"
+      },
+      {
+        "t": 5773,
+        "phase": "casting"
+      },
+      {
+        "t": 5774,
+        "phase": "casting"
+      },
+      {
+        "t": 5774,
+        "phase": "casting"
+      },
+      {
+        "t": 5775,
+        "phase": "casting"
+      },
+      {
+        "t": 5776,
+        "phase": "casting"
+      },
+      {
+        "t": 5779,
+        "phase": "casting"
+      },
+      {
+        "t": 5779,
+        "phase": "casting"
+      },
+      {
+        "t": 5780,
+        "phase": "casting"
+      },
+      {
+        "t": 5781,
+        "phase": "casting"
+      },
+      {
+        "t": 5782,
+        "phase": "casting"
+      },
+      {
+        "t": 5782,
+        "phase": "casting"
+      },
+      {
+        "t": 5783,
+        "phase": "casting"
+      },
+      {
+        "t": 5784,
+        "phase": "casting"
+      },
+      {
+        "t": 5784,
+        "phase": "casting"
+      },
+      {
+        "t": 5785,
+        "phase": "casting"
+      },
+      {
+        "t": 5786,
+        "phase": "casting"
+      },
+      {
+        "t": 5786,
+        "phase": "casting"
+      },
+      {
+        "t": 5787,
+        "phase": "casting"
+      },
+      {
+        "t": 5788,
+        "phase": "casting"
+      },
+      {
+        "t": 5789,
+        "phase": "casting"
+      },
+      {
+        "t": 5790,
+        "phase": "active"
+      },
+      {
+        "t": 5797,
+        "phase": "active"
+      },
+      {
+        "t": 5798,
+        "phase": "active"
+      },
+      {
+        "t": 5799,
+        "phase": "active"
+      },
+      {
+        "t": 5800,
+        "phase": "active"
+      },
+      {
+        "t": 5800,
+        "phase": "active"
+      },
+      {
+        "t": 5801,
+        "phase": "active"
+      },
+      {
+        "t": 5802,
+        "phase": "active"
+      },
+      {
+        "t": 5803,
+        "phase": "active"
+      },
+      {
+        "t": 5804,
+        "phase": "active"
+      },
+      {
+        "t": 5804,
+        "phase": "active"
+      },
+      {
+        "t": 5805,
+        "phase": "active"
+      },
+      {
+        "t": 5806,
+        "phase": "active"
+      },
+      {
+        "t": 5807,
+        "phase": "active"
+      },
+      {
+        "t": 5807,
+        "phase": "active"
+      },
+      {
+        "t": 5808,
+        "phase": "active"
+      },
+      {
+        "t": 5809,
+        "phase": "active"
+      },
+      {
+        "t": 5810,
+        "phase": "active"
+      },
+      {
+        "t": 5811,
+        "phase": "active"
+      },
+      {
+        "t": 5812,
+        "phase": "active"
+      },
+      {
+        "t": 5812,
+        "phase": "active"
+      },
+      {
+        "t": 5813,
+        "phase": "active"
+      },
+      {
+        "t": 5814,
+        "phase": "active"
+      },
+      {
+        "t": 5815,
+        "phase": "active"
+      },
+      {
+        "t": 5815,
+        "phase": "active"
+      },
+      {
+        "t": 5816,
+        "phase": "active"
+      },
+      {
+        "t": 5817,
+        "phase": "active"
+      },
+      {
+        "t": 5817,
+        "phase": "active"
+      },
+      {
+        "t": 5818,
+        "phase": "active"
+      },
+      {
+        "t": 5819,
+        "phase": "active"
+      },
+      {
+        "t": 5820,
+        "phase": "active"
+      },
+      {
+        "t": 5820,
+        "phase": "active"
+      },
+      {
+        "t": 5821,
+        "phase": "active"
+      },
+      {
+        "t": 5822,
+        "phase": "active"
+      },
+      {
+        "t": 5823,
+        "phase": "active"
+      },
+      {
+        "t": 5824,
+        "phase": "active"
+      },
+      {
+        "t": 5825,
+        "phase": "active"
+      },
+      {
+        "t": 5825,
+        "phase": "active"
+      },
+      {
+        "t": 5827,
+        "phase": "active"
+      },
+      {
+        "t": 5828,
+        "phase": "active"
+      },
+      {
+        "t": 5829,
+        "phase": "active"
+      },
+      {
+        "t": 5830,
+        "phase": "active"
+      },
+      {
+        "t": 5830,
+        "phase": "active"
+      },
+      {
+        "t": 5831,
+        "phase": "active"
+      },
+      {
+        "t": 5832,
+        "phase": "active"
+      },
+      {
+        "t": 5833,
+        "phase": "active"
+      },
+      {
+        "t": 5833,
+        "phase": "active"
+      },
+      {
+        "t": 5834,
+        "phase": "active"
+      },
+      {
+        "t": 5835,
+        "phase": "active"
+      },
+      {
+        "t": 5837,
+        "phase": "active"
+      },
+      {
+        "t": 5837,
+        "phase": "active"
+      },
+      {
+        "t": 5838,
+        "phase": "active"
+      },
+      {
+        "t": 5839,
+        "phase": "active"
+      },
+      {
+        "t": 5840,
+        "phase": "active"
+      },
+      {
+        "t": 5841,
+        "phase": "active"
+      },
+      {
+        "t": 5842,
+        "phase": "active"
+      },
+      {
+        "t": 5842,
+        "phase": "active"
+      },
+      {
+        "t": 5843,
+        "phase": "active"
+      },
+      {
+        "t": 5845,
+        "phase": "active"
+      },
+      {
+        "t": 5846,
+        "phase": "active"
+      },
+      {
+        "t": 5847,
+        "phase": "active"
+      },
+      {
+        "t": 5847,
+        "phase": "active"
+      },
+      {
+        "t": 5848,
+        "phase": "active"
+      },
+      {
+        "t": 5849,
+        "phase": "active"
+      },
+      {
+        "t": 5850,
+        "phase": "active"
+      },
+      {
+        "t": 5850,
+        "phase": "active"
+      },
+      {
+        "t": 5851,
+        "phase": "active"
+      },
+      {
+        "t": 5852,
+        "phase": "active"
+      },
+      {
+        "t": 5853,
+        "phase": "active"
+      },
+      {
+        "t": 5854,
+        "phase": "active"
+      },
+      {
+        "t": 5855,
+        "phase": "active"
+      },
+      {
+        "t": 5856,
+        "phase": "active"
+      },
+      {
+        "t": 5856,
+        "phase": "active"
+      },
+      {
+        "t": 5857,
+        "phase": "active"
+      },
+      {
+        "t": 5858,
+        "phase": "active"
+      },
+      {
+        "t": 5859,
+        "phase": "active"
+      },
+      {
+        "t": 5860,
+        "phase": "active"
+      },
+      {
+        "t": 5860,
+        "phase": "active"
+      },
+      {
+        "t": 5861,
+        "phase": "active"
+      },
+      {
+        "t": 5862,
+        "phase": "active"
+      },
+      {
+        "t": 5863,
+        "phase": "active"
+      },
+      {
+        "t": 5863,
+        "phase": "active"
+      },
+      {
+        "t": 5864,
+        "phase": "active"
+      },
+      {
+        "t": 5865,
+        "phase": "active"
+      },
+      {
+        "t": 5866,
+        "phase": "active"
+      },
+      {
+        "t": 5867,
+        "phase": "active"
+      },
+      {
+        "t": 5868,
+        "phase": "active"
+      },
+      {
+        "t": 5868,
+        "phase": "active"
+      },
+      {
+        "t": 5869,
+        "phase": "active"
+      },
+      {
+        "t": 5870,
+        "phase": "active"
+      },
+      {
+        "t": 5871,
+        "phase": "active"
+      },
+      {
+        "t": 5871,
+        "phase": "active"
+      },
+      {
+        "t": 5872,
+        "phase": "active"
+      },
+      {
+        "t": 5873,
+        "phase": "active"
+      },
+      {
+        "t": 5874,
+        "phase": "active"
+      },
+      {
+        "t": 5875,
+        "phase": "active"
+      },
+      {
+        "t": 5875,
+        "phase": "active"
+      },
+      {
+        "t": 5878,
+        "phase": "active"
+      },
+      {
+        "t": 5879,
+        "phase": "active"
+      },
+      {
+        "t": 5880,
+        "phase": "active"
+      },
+      {
+        "t": 5880,
+        "phase": "active"
+      },
+      {
+        "t": 5881,
+        "phase": "active"
+      },
+      {
+        "t": 5882,
+        "phase": "active"
+      },
+      {
+        "t": 5882,
+        "phase": "active"
+      },
+      {
+        "t": 5883,
+        "phase": "active"
+      },
+      {
+        "t": 5884,
+        "phase": "active"
+      },
+      {
+        "t": 5885,
+        "phase": "active"
+      },
+      {
+        "t": 5885,
+        "phase": "active"
+      },
+      {
+        "t": 5886,
+        "phase": "active"
+      },
+      {
+        "t": 5887,
+        "phase": "active"
+      },
+      {
+        "t": 5887,
+        "phase": "active"
+      },
+      {
+        "t": 5888,
+        "phase": "active"
+      },
+      {
+        "t": 5888,
+        "phase": "active"
+      },
+      {
+        "t": 5889,
+        "phase": "active"
+      },
+      {
+        "t": 5890,
+        "phase": "active"
+      },
+      {
+        "t": 5890,
+        "phase": "active"
+      },
+      {
+        "t": 5891,
+        "phase": "active"
+      },
+      {
+        "t": 5892,
+        "phase": "active"
+      },
+      {
+        "t": 5892,
+        "phase": "active"
+      },
+      {
+        "t": 5893,
+        "phase": "active"
+      },
+      {
+        "t": 5894,
+        "phase": "active"
+      },
+      {
+        "t": 5895,
+        "phase": "active"
+      },
+      {
+        "t": 5895,
+        "phase": "active"
+      },
+      {
+        "t": 5896,
+        "phase": "active"
+      },
+      {
+        "t": 5897,
+        "phase": "active"
+      },
+      {
+        "t": 5898,
+        "phase": "active"
+      },
+      {
+        "t": 5899,
+        "phase": "active"
+      },
+      {
+        "t": 5899,
+        "phase": "active"
+      },
+      {
+        "t": 5900,
+        "phase": "active"
+      },
+      {
+        "t": 5901,
+        "phase": "active"
+      },
+      {
+        "t": 5902,
+        "phase": "active"
+      },
+      {
+        "t": 5902,
+        "phase": "active"
+      },
+      {
+        "t": 5903,
+        "phase": "active"
+      },
+      {
+        "t": 5904,
+        "phase": "active"
+      },
+      {
+        "t": 5904,
+        "phase": "active"
+      },
+      {
+        "t": 5905,
+        "phase": "active"
+      },
+      {
+        "t": 5906,
+        "phase": "active"
+      },
+      {
+        "t": 5906,
+        "phase": "active"
+      },
+      {
+        "t": 5907,
+        "phase": "active"
+      },
+      {
+        "t": 5907,
+        "phase": "active"
+      },
+      {
+        "t": 5908,
+        "phase": "active"
+      },
+      {
+        "t": 5909,
+        "phase": "active"
+      },
+      {
+        "t": 5911,
+        "phase": "active"
+      },
+      {
+        "t": 5912,
+        "phase": "active"
+      },
+      {
+        "t": 5913,
+        "phase": "active"
+      },
+      {
+        "t": 5914,
+        "phase": "active"
+      },
+      {
+        "t": 5915,
+        "phase": "active"
+      },
+      {
+        "t": 5915,
+        "phase": "active"
+      },
+      {
+        "t": 5916,
+        "phase": "active"
+      },
+      {
+        "t": 5917,
+        "phase": "active"
+      },
+      {
+        "t": 5917,
+        "phase": "active"
+      },
+      {
+        "t": 5918,
+        "phase": "active"
+      },
+      {
+        "t": 5919,
+        "phase": "active"
+      },
+      {
+        "t": 5920,
+        "phase": "active"
+      },
+      {
+        "t": 5920,
+        "phase": "active"
+      },
+      {
+        "t": 5921,
+        "phase": "active"
+      },
+      {
+        "t": 5922,
+        "phase": "active"
+      },
+      {
+        "t": 5922,
+        "phase": "active"
+      },
+      {
+        "t": 5923,
+        "phase": "active"
+      },
+      {
+        "t": 5924,
+        "phase": "active"
+      },
+      {
+        "t": 5925,
+        "phase": "active"
+      },
+      {
+        "t": 5925,
+        "phase": "active"
+      },
+      {
+        "t": 5926,
+        "phase": "active"
+      },
+      {
+        "t": 5927,
+        "phase": "active"
+      },
+      {
+        "t": 5928,
+        "phase": "active"
+      },
+      {
+        "t": 5929,
+        "phase": "active"
+      },
+      {
+        "t": 5930,
+        "phase": "active"
+      },
+      {
+        "t": 5930,
+        "phase": "active"
+      },
+      {
+        "t": 5931,
+        "phase": "active"
+      },
+      {
+        "t": 5932,
+        "phase": "active"
+      },
+      {
+        "t": 5932,
+        "phase": "active"
+      },
+      {
+        "t": 5933,
+        "phase": "active"
+      },
+      {
+        "t": 5934,
+        "phase": "active"
+      },
+      {
+        "t": 5935,
+        "phase": "active"
+      },
+      {
+        "t": 5935,
+        "phase": "active"
+      },
+      {
+        "t": 5936,
+        "phase": "active"
+      },
+      {
+        "t": 5937,
+        "phase": "active"
+      },
+      {
+        "t": 5937,
+        "phase": "active"
+      },
+      {
+        "t": 5938,
+        "phase": "active"
+      },
+      {
+        "t": 5939,
+        "phase": "active"
+      },
+      {
+        "t": 5939,
+        "phase": "active"
+      },
+      {
+        "t": 5940,
+        "phase": "active"
+      },
+      {
+        "t": 5940,
+        "phase": "active"
+      },
+      {
+        "t": 5941,
+        "phase": "active"
+      },
+      {
+        "t": 5942,
+        "phase": "active"
+      },
+      {
+        "t": 5942,
+        "phase": "active"
+      },
+      {
+        "t": 5943,
+        "phase": "active"
+      },
+      {
+        "t": 5944,
+        "phase": "active"
+      },
+      {
+        "t": 5945,
+        "phase": "active"
+      },
+      {
+        "t": 5946,
+        "phase": "active"
+      },
+      {
+        "t": 5946,
+        "phase": "active"
+      },
+      {
+        "t": 5947,
+        "phase": "active"
+      },
+      {
+        "t": 5948,
+        "phase": "active"
+      },
+      {
+        "t": 5949,
+        "phase": "active"
+      },
+      {
+        "t": 5949,
+        "phase": "active"
+      },
+      {
+        "t": 5950,
+        "phase": "active"
+      },
+      {
+        "t": 5950,
+        "phase": "active"
+      },
+      {
+        "t": 5951,
+        "phase": "active"
+      },
+      {
+        "t": 5952,
+        "phase": "active"
+      },
+      {
+        "t": 5952,
+        "phase": "active"
+      },
+      {
+        "t": 5953,
+        "phase": "active"
+      },
+      {
+        "t": 5954,
+        "phase": "active"
+      },
+      {
+        "t": 5954,
+        "phase": "active"
+      },
+      {
+        "t": 5955,
+        "phase": "active"
+      },
+      {
+        "t": 5956,
+        "phase": "active"
+      },
+      {
+        "t": 5956,
+        "phase": "active"
+      },
+      {
+        "t": 5957,
+        "phase": "active"
+      },
+      {
+        "t": 5958,
+        "phase": "active"
+      },
+      {
+        "t": 5959,
+        "phase": "active"
+      },
+      {
+        "t": 5960,
+        "phase": "active"
+      },
+      {
+        "t": 5961,
+        "phase": "active"
+      },
+      {
+        "t": 5961,
+        "phase": "active"
+      },
+      {
+        "t": 5962,
+        "phase": "active"
+      },
+      {
+        "t": 5963,
+        "phase": "active"
+      },
+      {
+        "t": 5963,
+        "phase": "active"
+      },
+      {
+        "t": 5964,
+        "phase": "active"
+      },
+      {
+        "t": 5964,
+        "phase": "active"
+      },
+      {
+        "t": 5965,
+        "phase": "active"
+      },
+      {
+        "t": 5965,
+        "phase": "active"
+      },
+      {
+        "t": 5966,
+        "phase": "active"
+      },
+      {
+        "t": 5966,
+        "phase": "active"
+      },
+      {
+        "t": 5967,
+        "phase": "active"
+      },
+      {
+        "t": 5968,
+        "phase": "active"
+      },
+      {
+        "t": 5968,
+        "phase": "active"
+      },
+      {
+        "t": 5969,
+        "phase": "active"
+      },
+      {
+        "t": 5970,
+        "phase": "active"
+      },
+      {
+        "t": 5971,
+        "phase": "active"
+      },
+      {
+        "t": 5971,
+        "phase": "active"
+      },
+      {
+        "t": 5972,
+        "phase": "active"
+      },
+      {
+        "t": 5973,
+        "phase": "active"
+      },
+      {
+        "t": 5974,
+        "phase": "active"
+      },
+      {
+        "t": 5974,
+        "phase": "active"
+      },
+      {
+        "t": 5975,
+        "phase": "active"
+      },
+      {
+        "t": 5976,
+        "phase": "active"
+      },
+      {
+        "t": 5976,
+        "phase": "active"
+      },
+      {
+        "t": 5979,
+        "phase": "active"
+      },
+      {
+        "t": 5979,
+        "phase": "active"
+      },
+      {
+        "t": 5980,
+        "phase": "active"
+      },
+      {
+        "t": 5981,
+        "phase": "active"
+      },
+      {
+        "t": 5981,
+        "phase": "active"
+      },
+      {
+        "t": 5982,
+        "phase": "active"
+      },
+      {
+        "t": 5983,
+        "phase": "active"
+      },
+      {
+        "t": 5983,
+        "phase": "active"
+      },
+      {
+        "t": 5984,
+        "phase": "active"
+      },
+      {
+        "t": 5984,
+        "phase": "active"
+      },
+      {
+        "t": 5985,
+        "phase": "active"
+      },
+      {
+        "t": 5985,
+        "phase": "active"
+      },
+      {
+        "t": 5986,
+        "phase": "active"
+      },
+      {
+        "t": 5987,
+        "phase": "active"
+      },
+      {
+        "t": 5988,
+        "phase": "active"
+      },
+      {
+        "t": 5989,
+        "phase": "active"
+      },
+      {
+        "t": 5989,
+        "phase": "active"
+      },
+      {
+        "t": 5990,
+        "phase": "active"
+      },
+      {
+        "t": 5991,
+        "phase": "active"
+      },
+      {
+        "t": 5992,
+        "phase": "active"
+      },
+      {
+        "t": 5992,
+        "phase": "active"
+      },
+      {
+        "t": 5993,
+        "phase": "active"
+      },
+      {
+        "t": 5994,
+        "phase": "active"
+      },
+      {
+        "t": 5995,
+        "phase": "active"
+      },
+      {
+        "t": 5995,
+        "phase": "active"
+      },
+      {
+        "t": 5996,
+        "phase": "active"
+      },
+      {
+        "t": 5996,
+        "phase": "active"
+      },
+      {
+        "t": 5997,
+        "phase": "active"
+      },
+      {
+        "t": 5998,
+        "phase": "active"
+      },
+      {
+        "t": 5998,
+        "phase": "active"
+      },
+      {
+        "t": 5999,
+        "phase": "active"
+      },
+      {
+        "t": 6000,
+        "phase": "active"
+      },
+      {
+        "t": 6001,
+        "phase": "active"
+      },
+      {
+        "t": 6001,
+        "phase": "active"
+      },
+      {
+        "t": 6002,
+        "phase": "active"
+      },
+      {
+        "t": 6003,
+        "phase": "active"
+      },
+      {
+        "t": 6004,
+        "phase": "active"
+      },
+      {
+        "t": 6004,
+        "phase": "active"
+      },
+      {
+        "t": 6005,
+        "phase": "active"
+      },
+      {
+        "t": 6006,
+        "phase": "active"
+      },
+      {
+        "t": 6007,
+        "phase": "active"
+      },
+      {
+        "t": 6008,
+        "phase": "active"
+      },
+      {
+        "t": 6008,
+        "phase": "active"
+      },
+      {
+        "t": 6009,
+        "phase": "active"
+      },
+      {
+        "t": 6010,
+        "phase": "active"
+      },
+      {
+        "t": 6010,
+        "phase": "active"
+      },
+      {
+        "t": 6011,
+        "phase": "active"
+      },
+      {
+        "t": 6012,
+        "phase": "active"
+      },
+      {
+        "t": 6012,
+        "phase": "active"
+      },
+      {
+        "t": 6013,
+        "phase": "active"
+      },
+      {
+        "t": 6014,
+        "phase": "active"
+      },
+      {
+        "t": 6015,
+        "phase": "idle"
+      }
+    ],
+    "residue": {
+      "phase": "idle",
+      "timerActive": false,
+      "castingTimerActive": false,
+      "themeLayerCount": 0,
+      "boardThemeClasses": [],
+      "candidateCards": 0,
+      "preciseCards": 0,
+      "compassCount": 0,
+      "footprintCount": 0,
+      "motionClass": "companion-motion",
+      "motionChildCount": 0,
+      "leaping": false,
+      "phaseStateText": "idle · casting 75ms / active 225ms",
+      "lastCleanup": {
+        "at": "2026-11-20T16:50:09.771Z",
+        "event": "cleanup",
+        "reason": "resolve:auto",
+        "fromPhase": "active",
+        "clearedCastingTimer": false,
+        "clearedResolveTimer": true,
+        "performanceDomRemoved": true
+      }
+    }
+  },
+  "cleanup": {
+    "restart": {
+      "phase": "idle",
+      "timerActive": false,
+      "castingTimerActive": false,
+      "themeLayerCount": 0,
+      "boardThemeClasses": [],
+      "candidateCards": 0,
+      "preciseCards": 0,
+      "compassCount": 0,
+      "footprintCount": 0,
+      "motionClass": "companion-motion",
+      "motionChildCount": 0,
+      "leaping": false,
+      "phaseStateText": "idle",
+      "lastCleanup": {
+        "at": "2026-11-20T16:50:10.221Z",
+        "event": "cleanup",
+        "reason": "restart",
+        "fromPhase": "active",
+        "clearedCastingTimer": false,
+        "clearedResolveTimer": true,
+        "performanceDomRemoved": true
+      }
+    },
+    "petSwitch": {
+      "toPetId": "dou-hao-wei",
+      "residue": {
+        "phase": "idle",
+        "timerActive": false,
+        "castingTimerActive": false,
+        "themeLayerCount": 0,
+        "boardThemeClasses": [],
+        "candidateCards": 0,
+        "preciseCards": 0,
+        "compassCount": 0,
+        "footprintCount": 0,
+        "motionClass": "companion-motion",
+        "motionChildCount": 0,
+        "leaping": false,
+        "phaseStateText": "idle",
+        "lastCleanup": {
+          "at": "2026-11-20T16:50:10.671Z",
+          "event": "cleanup",
+          "reason": "restart",
+          "fromPhase": "active",
+          "clearedCastingTimer": false,
+          "clearedResolveTimer": true,
+          "performanceDomRemoved": true
+        }
+      }
+    }
+  },
+  "replay": {
+    "presets": [
+      {
+        "ms": 1200,
+        "effectDuration": 1200,
+        "ariaPressed": "true",
+        "input": "1200"
+      },
+      {
+        "ms": 6000,
+        "effectDuration": 6000,
+        "ariaPressed": "true",
+        "input": "6000"
+      },
+      {
+        "ms": 3000,
+        "effectDuration": 3000,
+        "ariaPressed": "true",
+        "input": "3000"
+      }
+    ],
+    "timed": [
+      {
+        "presetMs": 1200,
+        "requestedDurationMs": 1200,
+        "resolveGapMs": 1206,
+        "resolveTrigger": "LAB_ONLY.timer"
+      },
+      {
+        "presetMs": 6000,
+        "requestedDurationMs": 6000,
+        "resolveGapMs": 6005,
+        "resolveTrigger": "LAB_ONLY.timer"
+      }
+    ],
+    "defaultEffectDurationMs": 3000,
+    "replay": {
+      "petId": "pu-tong",
+      "level": 6,
+      "seed": 20261120,
+      "firstCardId": "card-0",
+      "fingerprint": "card-0:🍎:true|card-16:🍍:false|card-13:🍇:false|card-8:🍌:false|card-7:🍋:false|card-1:🍎:false|card-12:🍇:false|card-14:🍓:false|card-18:🥝:false|card-6:🍋:false|card-4:🍊:false|card-10:🍉:false|card-19:🥝:false|card-17:🍍:false|card-15:🍓:false|card-3:🍐:false|card-11:🍉:false|card-5:🍊:false|card-2:🍐:false|card-9:🍌:false",
+      "deterministic": true,
+      "effectIdenticalToFirstRun": true,
+      "callTrace": {
+        "selectCard": {
+          "id": "card-0",
+          "changed": true,
+          "selectedIds": [
+            "card-0"
+          ]
+        },
+        "canUsePetSkill": {
+          "petId": "pu-tong",
+          "result": true
+        },
+        "usePetSkill": {
+          "petId": "pu-tong",
+          "changed": true,
+          "energyBefore": 1,
+          "energyAfter": 0,
+          "effectKind": "candidates"
+        },
+        "replayEvents": [
+          "start",
+          "started"
+        ]
+      },
+      "energy": {
+        "before": 1,
+        "after": 0
+      },
+      "cleanup": {
+        "manual": {
+          "reason": "resolve:manual",
+          "clean": true
+        },
+        "automatic": {
+          "trigger": "LAB_ONLY.timer",
+          "clean": true
+        }
+      }
+    }
+  },
+  "directions": {
+    "trials": [
+      {
+        "direction": "up",
+        "seed": 20261120,
+        "anchorId": "card-1",
+        "rowDelta": -1,
+        "columnDelta": 0,
+        "footprintCount": 1,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-1",
+          "direction": "up",
+          "directionLabel": "上方",
+          "arrow": "↑",
+          "rowDelta": -1,
+          "columnDelta": 0,
+          "footprintCount": 1
+        }
+      },
+      {
+        "direction": "up-right",
+        "seed": 20261120,
+        "anchorId": "card-12",
+        "rowDelta": -1,
+        "columnDelta": 1,
+        "footprintCount": 2,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-12",
+          "direction": "up-right",
+          "directionLabel": "右上方",
+          "arrow": "↗",
+          "rowDelta": -1,
+          "columnDelta": 1,
+          "footprintCount": 2
+        }
+      },
+      {
+        "direction": "right",
+        "seed": 20261120,
+        "anchorId": "card-3",
+        "rowDelta": 0,
+        "columnDelta": 3,
+        "footprintCount": 3,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-3",
+          "direction": "right",
+          "directionLabel": "右方",
+          "arrow": "→",
+          "rowDelta": 0,
+          "columnDelta": 3,
+          "footprintCount": 3
+        }
+      },
+      {
+        "direction": "down-right",
+        "seed": 20261120,
+        "anchorId": "card-16",
+        "rowDelta": 2,
+        "columnDelta": 2,
+        "footprintCount": 4,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-16",
+          "direction": "down-right",
+          "directionLabel": "右下方",
+          "arrow": "↘",
+          "rowDelta": 2,
+          "columnDelta": 2,
+          "footprintCount": 4
+        }
+      },
+      {
+        "direction": "down",
+        "seed": 20261120,
+        "anchorId": "card-0",
+        "rowDelta": 1,
+        "columnDelta": 0,
+        "footprintCount": 1,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-0",
+          "direction": "down",
+          "directionLabel": "下方",
+          "arrow": "↓",
+          "rowDelta": 1,
+          "columnDelta": 0,
+          "footprintCount": 1
+        }
+      },
+      {
+        "direction": "down-left",
+        "seed": 20261120,
+        "anchorId": "card-13",
+        "rowDelta": 1,
+        "columnDelta": -1,
+        "footprintCount": 2,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-13",
+          "direction": "down-left",
+          "directionLabel": "左下方",
+          "arrow": "↙",
+          "rowDelta": 1,
+          "columnDelta": -1,
+          "footprintCount": 2
+        }
+      },
+      {
+        "direction": "left",
+        "seed": 20261120,
+        "anchorId": "card-2",
+        "rowDelta": 0,
+        "columnDelta": -3,
+        "footprintCount": 3,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-2",
+          "direction": "left",
+          "directionLabel": "左方",
+          "arrow": "←",
+          "rowDelta": 0,
+          "columnDelta": -3,
+          "footprintCount": 3
+        }
+      },
+      {
+        "direction": "up-left",
+        "seed": 20261120,
+        "anchorId": "card-17",
+        "rowDelta": -2,
+        "columnDelta": -2,
+        "footprintCount": 4,
+        "partnerStayedDown": true,
+        "effect": {
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "anchorId": "card-17",
+          "direction": "up-left",
+          "directionLabel": "左上方",
+          "arrow": "↖",
+          "rowDelta": -2,
+          "columnDelta": -2,
+          "footprintCount": 4
+        }
+      }
+    ],
+    "unavailableNotice": "当前确定性棋盘没有可产生 上方 ↑ 的首卡。请换种子/关卡；不会伪造方向。"
+  },
+  "export": {
+    "fileName": "skill-lab-L6-seed-20261120.json",
+    "document": {
+      "schema": "memory-match.skill-lab.export.v1",
+      "labOnly": true,
+      "productionWriteback": false,
+      "exportedAt": "2026-11-20T16:50:22.791Z",
+      "source": {
+        "entry": "miniprogram/components/shared/view-models.ts",
+        "compiler": "typescript/commonjs/ES2020",
+        "runtime": "real compiled production functions",
+        "petImages": [
+          "../../miniprogram/assets/pets/pu-tong.png",
+          "../../miniprogram/assets/pets/dou-hao-wei.png",
+          "../../miniprogram/assets/pets/tuan-yi-zai.png"
+        ],
+        "imageEmbed": {
+          "entries": 18,
+          "pets": 3,
+          "fruits": 15,
+          "scheme": "data:image/png;base64",
+          "note": "导出仅保留逻辑路径供审计，不内嵌 base64"
+        }
+      },
+      "parameters": {
+        "petId": "tuan-yi-zai",
+        "level": 6,
+        "seed": 20261120,
+        "firstCardId": "card-3",
+        "requestedDirection": null,
+        "labOnly": {
+          "candidateCount": 4,
+          "effectDurationMs": 10000
+        }
+      },
+      "petMeta": {
+        "version": 1,
+        "fragments": 460,
+        "ownedPetIds": [
+          "pu-tong",
+          "dou-hao-wei",
+          "tuan-yi-zai"
+        ],
+        "activePetId": "tuan-yi-zai",
+        "firstClearClaimedLevels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "rewardBestScores": {
+          "1": 501,
+          "2": 502,
+          "3": 503,
+          "4": 504,
+          "5": 505,
+          "6": 506,
+          "7": 507,
+          "8": 508,
+          "9": 509,
+          "10": 510
+        }
+      },
+      "game": {
+        "cards": [
+          {
+            "id": "card-0",
+            "symbol": "🍎",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-16",
+            "symbol": "🍍",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-13",
+            "symbol": "🍇",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-8",
+            "symbol": "🍌",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-7",
+            "symbol": "🍋",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-1",
+            "symbol": "🍎",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-12",
+            "symbol": "🍇",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-14",
+            "symbol": "🍓",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-18",
+            "symbol": "🥝",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-6",
+            "symbol": "🍋",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-4",
+            "symbol": "🍊",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-10",
+            "symbol": "🍉",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-19",
+            "symbol": "🥝",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-17",
+            "symbol": "🍍",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-15",
+            "symbol": "🍓",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-3",
+            "symbol": "🍐",
+            "isFlipped": true,
+            "isMatched": false
+          },
+          {
+            "id": "card-11",
+            "symbol": "🍉",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-5",
+            "symbol": "🍊",
+            "isFlipped": false,
+            "isMatched": false
+          },
+          {
+            "id": "card-2",
+            "symbol": "🍐",
+            "isFlipped": true,
+            "isMatched": false
+          },
+          {
+            "id": "card-9",
+            "symbol": "🍌",
+            "isFlipped": false,
+            "isMatched": false
+          }
+        ],
+        "columns": 5,
+        "selectedIds": [
+          "card-3"
+        ],
+        "moves": 0,
+        "status": "playing",
+        "currentStreak": 0,
+        "maxStreak": 0,
+        "hintUsed": true,
+        "hintIds": [
+          "card-3",
+          "card-2"
+        ],
+        "skillEffect": {
+          "petId": "tuan-yi-zai",
+          "kind": "reveal",
+          "anchorId": "card-3",
+          "partnerId": "card-2",
+          "revealedIds": [
+            "card-3",
+            "card-2"
+          ],
+          "temporaryFlipIds": [
+            "card-2"
+          ]
+        },
+        "resonanceEnergy": 0,
+        "level": 6,
+        "timeLimitSeconds": 110,
+        "remainingSeconds": 110,
+        "moveLimit": 25,
+        "score": 0,
+        "failureReason": null
+      },
+      "productionBaselineEffect": {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "anchorId": "card-3",
+        "partnerId": "card-2",
+        "revealedIds": [
+          "card-3",
+          "card-2"
+        ],
+        "temporaryFlipIds": [
+          "card-2"
+        ]
+      },
+      "labEffectiveEffect": {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "anchorId": "card-3",
+        "partnerId": "card-2",
+        "revealedIds": [
+          "card-3",
+          "card-2"
+        ],
+        "temporaryFlipIds": [
+          "card-2"
+        ]
+      },
+      "labAdaptation": {
+        "candidateCount": {
+          "requested": 4,
+          "production": null,
+          "applied": false
+        },
+        "effectDurationMs": {
+          "requested": 10000,
+          "productionDomainValue": null,
+          "applied": true
+        }
+      },
+      "labPhase": {
+        "phase": "casting",
+        "semantics": "effect-duration = 点击到真实 resolve 的总时长；casting/active 只影响演出渲染，不改真实 effect",
+        "requestedDurationMs": 10000,
+        "castingMs": 260,
+        "activeMs": 9740,
+        "castingDurationMsToken": 260,
+        "resolveAfterMsToken": 1200,
+        "phasePlan": {
+          "labOnly": true,
+          "requestedDurationMs": 10000,
+          "castingMs": 260,
+          "activeMs": 9740,
+          "castingDurationMsToken": 260,
+          "resolveAfterMsToken": 1200
+        },
+        "phaseTrace": [
+          {
+            "at": "2026-11-20T16:50:22.787Z",
+            "event": "phase",
+            "from": "idle",
+            "to": "casting",
+            "requestedDurationMs": 10000,
+            "castingMs": 260,
+            "activeMs": 9740
+          }
+        ],
+        "timersActive": {
+          "casting": true,
+          "resolve": true
+        }
+      },
+      "sharedViewModels": {
+        "board": {
+          "cards": [
+            {
+              "id": "card-0",
+              "symbol": "🍎",
+              "image": "/assets/fruits/apple.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-16",
+              "symbol": "🍍",
+              "image": "/assets/fruits/pineapple.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-13",
+              "symbol": "🍇",
+              "image": "/assets/fruits/grapes.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-8",
+              "symbol": "🍌",
+              "image": "/assets/fruits/banana.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-7",
+              "symbol": "🍋",
+              "image": "/assets/fruits/lemon.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-1",
+              "symbol": "🍎",
+              "image": "/assets/fruits/apple.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-12",
+              "symbol": "🍇",
+              "image": "/assets/fruits/grapes.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-14",
+              "symbol": "🍓",
+              "image": "/assets/fruits/strawberry.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-18",
+              "symbol": "🥝",
+              "image": "/assets/fruits/kiwi.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-6",
+              "symbol": "🍋",
+              "image": "/assets/fruits/lemon.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-4",
+              "symbol": "🍊",
+              "image": "/assets/fruits/orange.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-10",
+              "symbol": "🍉",
+              "image": "/assets/fruits/watermelon.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-19",
+              "symbol": "🥝",
+              "image": "/assets/fruits/kiwi.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-17",
+              "symbol": "🍍",
+              "image": "/assets/fruits/pineapple.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-15",
+              "symbol": "🍓",
+              "image": "/assets/fruits/strawberry.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-3",
+              "symbol": "🍐",
+              "image": "/assets/fruits/pear.png",
+              "faceUp": true,
+              "selected": true,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": true,
+              "skillAnchor": true
+            },
+            {
+              "id": "card-11",
+              "symbol": "🍉",
+              "image": "/assets/fruits/watermelon.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-5",
+              "symbol": "🍊",
+              "image": "/assets/fruits/orange.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-2",
+              "symbol": "🍐",
+              "image": "/assets/fruits/pear.png",
+              "faceUp": true,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": true,
+              "skillAnchor": false
+            },
+            {
+              "id": "card-9",
+              "symbol": "🍌",
+              "image": "/assets/fruits/banana.png",
+              "faceUp": false,
+              "selected": false,
+              "mismatch": false,
+              "matched": false,
+              "hint": false,
+              "preview": false,
+              "candidate": false,
+              "directionAnchor": false,
+              "precise": false,
+              "skillAnchor": false
+            }
+          ],
+          "rows": 4,
+          "columns": 5,
+          "interactive": false,
+          "progress": {
+            "matchedPairs": 0,
+            "totalPairs": 10,
+            "progressText": "0 / 10 对共鸣",
+            "pips": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "skill": {
+            "kind": "reveal",
+            "petId": "tuan-yi-zai",
+            "anchorId": "card-3",
+            "partnerId": "card-2",
+            "revealedIds": [
+              "card-3",
+              "card-2"
+            ],
+            "label": "团翼仔精准照亮一对"
+          },
+          "phase": "active",
+          "boardTheme": "wing-link",
+          "staticBoardTheme": "wing-link-static",
+          "layoutRpx": {
+            "compactLevel": 0,
+            "rows": 4,
+            "columns": 5
+          }
+        },
+        "actions": {
+          "hasPet": true,
+          "petId": "tuan-yi-zai",
+          "skillKind": "reveal",
+          "petImage": "/assets/pets/tuan-yi-zai.png",
+          "hintState": "used",
+          "hintDisabled": true,
+          "hintsRemaining": 0,
+          "hintCaption": "本局技能已使用",
+          "hintChargeText": "−1 共鸣",
+          "hintLabel": "精准照亮",
+          "hintAriaLabel": "团翼仔技能精准照亮，不可用，本局技能已使用，−1 共鸣",
+          "resetLabel": "重开",
+          "compact": false
+        },
+        "companion": {
+          "hasPet": true,
+          "petId": "tuan-yi-zai",
+          "petName": "团翼仔",
+          "petImage": "/assets/pets/tuan-yi-zai.png",
+          "skillKind": "reveal",
+          "skillName": "精准照亮",
+          "phase": "active",
+          "petMotion": "wing-pulse",
+          "staticPetMotion": "wing-pulse-static",
+          "petFacing": "front",
+          "directionLabel": "",
+          "directionArrow": "",
+          "guide": "双翼精准照亮首卡与唯一同伴，记住这一对的位置。",
+          "meetLabel": "",
+          "compact": false
+        },
+        "hud": {
+          "level": 6,
+          "levelLabel": "第 6 关",
+          "islandName": "云芽岛",
+          "timeText": "01:50",
+          "movesText": "0 / 25",
+          "scoreText": "0",
+          "streakText": "×0",
+          "compact": false,
+          "audio": {
+            "visible": false,
+            "musicEnabled": true,
+            "sfxEnabled": true,
+            "musicVolume": 0.45,
+            "sfxVolume": 0.8,
+            "musicVolumeText": "45%",
+            "sfxVolumeText": "80%"
+          }
+        }
+      },
+      "callLog": [
+        {
+          "sequence": 1,
+          "name": "createGameForLevel",
+          "detail": {
+            "level": 6,
+            "seed": 20261120,
+            "status": "preview"
+          }
+        },
+        {
+          "sequence": 2,
+          "name": "endPreview",
+          "detail": {
+            "status": "playing",
+            "cards": 20
+          }
+        },
+        {
+          "sequence": 3,
+          "name": "selectCard",
+          "detail": {
+            "id": "card-3",
+            "changed": true,
+            "selectedIds": [
+              "card-3"
+            ]
+          }
+        },
+        {
+          "sequence": 4,
+          "name": "canUsePetSkill",
+          "detail": {
+            "petId": "tuan-yi-zai",
+            "result": true
+          }
+        },
+        {
+          "sequence": 5,
+          "name": "usePetSkill",
+          "detail": {
+            "petId": "tuan-yi-zai",
+            "changed": true,
+            "energyBefore": 1,
+            "energyAfter": 0,
+            "effectKind": "reveal"
+          }
+        },
+        {
+          "sequence": 6,
+          "name": "LAB_ONLY.phasePlan",
+          "detail": {
+            "labOnly": true,
+            "requestedDurationMs": 10000,
+            "castingMs": 260,
+            "activeMs": 9740,
+            "castingDurationMsToken": 260,
+            "resolveAfterMsToken": 1200
+          }
+        }
+      ],
+      "notices": "真实技能已施放：能量 1 → 0，技能锁同步生效。LAB 相位链 casting 260ms → active 9740ms；总 10000ms 时由 LAB 定时器调用真实 resolvePetSkill（effect-duration = 点击到真实 resolve 的总时长）。"
+    }
+  },
+  "audio": {
+    "labOnly": true,
+    "wiredToGameRules": false,
+    "noAudioBeforeUserClick": {
+      "playingIds": [],
+      "currentId": null,
+      "states": [],
+      "audioElementsAfterGameInteractions": 0,
+      "panelState": "未播放（等待用户点击）"
+    },
+    "userGesture": "Input.dispatchMouseEvent（mousePressed/mouseReleased clickCount=1，真实输入管线）",
+    "autoplayPolicyOverride": "未使用（Chrome 启动参数不含 --autoplay-policy）",
+    "trials": [
+      {
+        "id": "bgm-floating-morning",
+        "group": "bgm",
+        "loopable": true,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 24,
+        "manifestDuration": 24,
+        "volumeSet": 0.15,
+        "volumeApplied": 0.15,
+        "advanced": {
+          "from": 0,
+          "to": 0.01973,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.01973,
+          "after": 0.01973,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "bgm-floating-morning",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "bgm-forest-memory",
+        "group": "bgm",
+        "loopable": true,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 25.001315,
+        "manifestDuration": 25.001315192743764,
+        "volumeSet": 0.2,
+        "volumeApplied": 0.2,
+        "advanced": {
+          "from": 0.012961,
+          "to": 0.045988,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.072031,
+          "after": 0.072031,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "bgm-forest-memory",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "bgm-starlit-echo",
+        "group": "bgm",
+        "loopable": true,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 24,
+        "manifestDuration": 24,
+        "volumeSet": 0.25,
+        "volumeApplied": 0.25,
+        "advanced": {
+          "from": 0.012145,
+          "to": 0.066861,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.087196,
+          "after": 0.087196,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "bgm-starlit-echo",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "ui-tap",
+        "group": "sfx-basic",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.14,
+        "manifestDuration": 0.14,
+        "volumeSet": 0.3,
+        "volumeApplied": 0.3,
+        "advanced": {
+          "from": 0.010762,
+          "to": 0.045375,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.068478,
+          "after": 0.068478,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "ui-tap",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "card-flip",
+        "group": "sfx-basic",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.341723,
+        "manifestDuration": 0.3417233560090703,
+        "volumeSet": 0.35,
+        "volumeApplied": 0.35,
+        "advanced": {
+          "from": 0.005616,
+          "to": 0.062656,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.072005,
+          "after": 0.072005,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "card-flip",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "match",
+        "group": "sfx-basic",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.78,
+        "manifestDuration": 0.78,
+        "volumeSet": 0.4,
+        "volumeApplied": 0.4,
+        "advanced": {
+          "from": 0.017309,
+          "to": 0.051328,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.072311,
+          "after": 0.072311,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "match",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "mismatch",
+        "group": "sfx-basic",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.58,
+        "manifestDuration": 0.58,
+        "volumeSet": 0.45,
+        "volumeApplied": 0.45,
+        "advanced": {
+          "from": 0.014816,
+          "to": 0.049579,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.076149,
+          "after": 0.076149,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "mismatch",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "win",
+        "group": "sfx-basic",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 2.1,
+        "manifestDuration": 2.1,
+        "volumeSet": 0.5,
+        "volumeApplied": 0.5,
+        "advanced": {
+          "from": 0.019445,
+          "to": 0.051242,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.074951,
+          "after": 0.074951,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "win",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "redeem",
+        "group": "sfx-basic",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 2.450023,
+        "manifestDuration": 2.4500226757369616,
+        "volumeSet": 0.55,
+        "volumeApplied": 0.55,
+        "advanced": {
+          "from": 0.019202,
+          "to": 0.05398,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.075506,
+          "after": 0.075506,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "redeem",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "putong-cast",
+        "group": "sfx-pet",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.82,
+        "manifestDuration": 0.82,
+        "volumeSet": 0.6,
+        "volumeApplied": 0.6,
+        "advanced": {
+          "from": 0.010463,
+          "to": 0.044796,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.054595,
+          "after": 0.054595,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "putong-cast",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "putong-active",
+        "group": "sfx-pet",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 1.550023,
+        "manifestDuration": 1.5500226757369615,
+        "volumeSet": 0.65,
+        "volumeApplied": 0.65,
+        "advanced": {
+          "from": 0.004314,
+          "to": 0.035096,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.055247,
+          "after": 0.055247,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "putong-active",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "douhaowei-cast",
+        "group": "sfx-pet",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.76,
+        "manifestDuration": 0.76,
+        "volumeSet": 0.7,
+        "volumeApplied": 0.7,
+        "advanced": {
+          "from": 0.012015,
+          "to": 0.047175,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.058459,
+          "after": 0.058459,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "douhaowei-cast",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "douhaowei-active",
+        "group": "sfx-pet",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 1.649977,
+        "manifestDuration": 1.6499773242630384,
+        "volumeSet": 0.75,
+        "volumeApplied": 0.75,
+        "advanced": {
+          "from": 0.006651,
+          "to": 0.034611,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.064365,
+          "after": 0.064365,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "douhaowei-active",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "tuanyizai-cast",
+        "group": "sfx-pet",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 0.9,
+        "manifestDuration": 0.9,
+        "volumeSet": 0.8,
+        "volumeApplied": 0.8,
+        "advanced": {
+          "from": 0.010071,
+          "to": 0.04289,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.066307,
+          "after": 0.066307,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "tuanyizai-cast",
+          "state": "播放中"
+        }
+      },
+      {
+        "id": "tuanyizai-active",
+        "group": "sfx-pet",
+        "loopable": false,
+        "userGesture": "Input.dispatchMouseEvent",
+        "srcPrefix": "data:audio/mpeg;base64,SUQzAwAAAAAACgAAAAAAA",
+        "srcMatchesEmbed": true,
+        "error": null,
+        "readyState": 4,
+        "duration": 1.849977,
+        "manifestDuration": 1.8499773242630386,
+        "volumeSet": 0.85,
+        "volumeApplied": 0.85,
+        "advanced": {
+          "from": 0.019626,
+          "to": 0.05385,
+          "ended": false
+        },
+        "times": [],
+        "pausedStable": {
+          "at": 0.067978,
+          "after": 0.067978,
+          "stable": true
+        },
+        "stopped": {
+          "paused": true,
+          "currentTime": 0
+        },
+        "stateBadge": "未播放",
+        "currentIdTracked": true,
+        "nowDisplay": {
+          "id": "tuanyizai-active",
+          "state": "播放中"
+        }
+      }
+    ],
+    "loopWrap": {
+      "id": "bgm-floating-morning",
+      "duration": 24,
+      "seekTo": 23.7,
+      "currentTimeAfterWrap": 0,
+      "wrapped": true,
+      "stoppedAfterWrap": true
+    },
+    "volumePersistence": [
+      {
+        "id": "bgm-floating-morning",
+        "expectedVolume": 0.15,
+        "actualVolume": 0.15,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "bgm-forest-memory",
+        "expectedVolume": 0.2,
+        "actualVolume": 0.2,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "bgm-starlit-echo",
+        "expectedVolume": 0.25,
+        "actualVolume": 0.25,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "ui-tap",
+        "expectedVolume": 0.3,
+        "actualVolume": 0.3,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "card-flip",
+        "expectedVolume": 0.35,
+        "actualVolume": 0.35,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "match",
+        "expectedVolume": 0.4,
+        "actualVolume": 0.4,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "mismatch",
+        "expectedVolume": 0.45,
+        "actualVolume": 0.45,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "win",
+        "expectedVolume": 0.5,
+        "actualVolume": 0.5,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "redeem",
+        "expectedVolume": 0.55,
+        "actualVolume": 0.55,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "putong-cast",
+        "expectedVolume": 0.6,
+        "actualVolume": 0.6,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "putong-active",
+        "expectedVolume": 0.65,
+        "actualVolume": 0.65,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "douhaowei-cast",
+        "expectedVolume": 0.7,
+        "actualVolume": 0.7,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "douhaowei-active",
+        "expectedVolume": 0.75,
+        "actualVolume": 0.75,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "tuanyizai-cast",
+        "expectedVolume": 0.8,
+        "actualVolume": 0.8,
+        "paused": true,
+        "currentTime": 0
+      },
+      {
+        "id": "tuanyizai-active",
+        "expectedVolume": 0.85,
+        "actualVolume": 0.85,
+        "paused": true,
+        "currentTime": 0
+      }
+    ],
+    "decode": {
+      "engine": "AudioContext.decodeAudioData",
+      "contextSampleRate": 48000,
+      "entries": [
+        {
+          "id": "bgm-floating-morning",
+          "bytes": 289038,
+          "decodeMs": 49.5,
+          "duration": 24,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "bgm-forest-memory",
+          "bytes": 301264,
+          "decodeMs": 44.7,
+          "duration": 25.0013125,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "bgm-starlit-echo",
+          "bytes": 289038,
+          "decodeMs": 43.5,
+          "duration": 24,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "ui-tap",
+          "bytes": 2841,
+          "decodeMs": 0.9,
+          "duration": 0.14,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "card-flip",
+          "bytes": 5349,
+          "decodeMs": 1.1,
+          "duration": 0.34170833333333334,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "match",
+          "bytes": 10364,
+          "decodeMs": 1.8,
+          "duration": 0.78,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "mismatch",
+          "bytes": 8170,
+          "decodeMs": 2.1,
+          "duration": 0.58,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "win",
+          "bytes": 26351,
+          "decodeMs": 4.1,
+          "duration": 2.1,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "redeem",
+          "bytes": 30426,
+          "decodeMs": 4.8,
+          "duration": 2.4500208333333333,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "putong-cast",
+          "bytes": 10991,
+          "decodeMs": 2.1,
+          "duration": 0.82,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "putong-active",
+          "bytes": 19768,
+          "decodeMs": 3.4,
+          "duration": 1.5500208333333334,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "douhaowei-cast",
+          "bytes": 10364,
+          "decodeMs": 1.9,
+          "duration": 0.76,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "douhaowei-active",
+          "bytes": 21022,
+          "decodeMs": 3.4,
+          "duration": 1.6499583333333334,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "tuanyizai-cast",
+          "bytes": 11931,
+          "decodeMs": 1.9,
+          "duration": 0.9,
+          "channels": 1,
+          "sampleRate": 48000
+        },
+        {
+          "id": "tuanyizai-active",
+          "bytes": 23216,
+          "decodeMs": 3.7,
+          "duration": 1.8499583333333334,
+          "channels": 1,
+          "sampleRate": 48000
+        }
+      ],
+      "totalDecodeMs": 168.9
+    },
+    "claimScope": "仅证明技术有效性（播放/控制/循环/音量/解码/零外联）；听感与最终配乐选择由用户试听决定"
+  },
+  "reducedMotion": {
+    "emulated": "reduce",
+    "pets": [
+      {
+        "petId": "pu-tong",
+        "kind": "candidates",
+        "matchMedia": true,
+        "animationsOff": true,
+        "structure": {
+          "candidateCards": 4,
+          "preciseCards": 0,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "motionClass": "companion-motion companion-motion--leaf-gaze companion-motion--leaf-gaze-static"
+        },
+        "theme": {
+          "phase": "active",
+          "petId": "pu-tong",
+          "kind": "candidates",
+          "boardClass": "board board--phase-active board-theme--leaf-scan board-theme--leaf-scan-static",
+          "candidates": {
+            "count": 4,
+            "tags": [
+              "候选",
+              "候选",
+              "候选",
+              "候选"
+            ],
+            "leafscanDisplay": "block",
+            "veinAnimation": "none",
+            "veinPlayState": "running",
+            "veinMintTransform": "matrix(1, 0, 0, 1, 0, 6.36188)"
+          },
+          "precise": {
+            "count": 0,
+            "tags": [],
+            "winglinkDisplay": null,
+            "ringAnimation": null,
+            "beamAnimation": null,
+            "ringCount": 0,
+            "wingCount": 0,
+            "wingATransform": null
+          },
+          "compass": null,
+          "bridge": null,
+          "themeLayerCount": 0,
+          "partnerFaceUp": null,
+          "directionResult": "",
+          "matchMedia": true
+        }
+      },
+      {
+        "petId": "dou-hao-wei",
+        "kind": "direction",
+        "matchMedia": true,
+        "animationsOff": true,
+        "structure": {
+          "candidateCards": 0,
+          "preciseCards": 0,
+          "compassCount": 1,
+          "footprintCount": 3,
+          "motionClass": "companion-motion companion-motion--trail-leap companion-motion--trail-leap-static"
+        },
+        "theme": {
+          "phase": "active",
+          "petId": "dou-hao-wei",
+          "kind": "direction",
+          "boardClass": "board board--phase-active board-theme--footprint-compass board-theme--footprint-compass-static",
+          "candidates": {
+            "count": 0,
+            "tags": [],
+            "leafscanDisplay": null,
+            "veinAnimation": null,
+            "veinPlayState": null,
+            "veinMintTransform": null
+          },
+          "precise": {
+            "count": 0,
+            "tags": [],
+            "winglinkDisplay": null,
+            "ringAnimation": null,
+            "beamAnimation": null,
+            "ringCount": 0,
+            "wingCount": 0,
+            "wingATransform": null
+          },
+          "compass": {
+            "direction": "right",
+            "rowDelta": 0,
+            "columnDelta": 3,
+            "copy": "右方3 步",
+            "ringAnimation": "none",
+            "ringTransform": "matrix(1, 0, 0, 1, 0, 0)",
+            "needleTransform": "matrix(0, 1, -1, 0, 0, 0)",
+            "footprintCount": 3,
+            "footprintAnimation": "none",
+            "footprintOpacity": "0.9"
+          },
+          "bridge": null,
+          "themeLayerCount": 1,
+          "partnerFaceUp": null,
+          "directionResult": "右方 → · 3 枚真实脚印",
+          "matchMedia": true
+        }
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "kind": "reveal",
+        "matchMedia": true,
+        "animationsOff": true,
+        "structure": {
+          "candidateCards": 0,
+          "preciseCards": 2,
+          "compassCount": 0,
+          "footprintCount": 0,
+          "motionClass": "companion-motion companion-motion--wing-pulse companion-motion--wing-pulse-static"
+        },
+        "theme": {
+          "phase": "active",
+          "petId": "tuan-yi-zai",
+          "kind": "reveal",
+          "boardClass": "board board--phase-active board-theme--wing-link board-theme--wing-link-static",
+          "candidates": {
+            "count": 0,
+            "tags": [],
+            "leafscanDisplay": null,
+            "veinAnimation": null,
+            "veinPlayState": null,
+            "veinMintTransform": null
+          },
+          "precise": {
+            "count": 2,
+            "tags": [
+              "精准一对",
+              "精准一对"
+            ],
+            "winglinkDisplay": "block",
+            "ringAnimation": "none",
+            "beamAnimation": "none",
+            "ringCount": 2,
+            "wingCount": 2,
+            "wingATransform": "matrix(1, 0, 0, 1, 5, 0)"
+          },
+          "compass": null,
+          "bridge": {
+            "style": "left:10.00%;top:87.50%;width:60.00%;transform:rotate(0.00deg)",
+            "animationName": "none",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "opacity": "0.55"
+          },
+          "themeLayerCount": 1,
+          "partnerFaceUp": true,
+          "directionResult": "",
+          "matchMedia": true
+        }
+      }
+    ],
+    "restored": {
+      "matchMedia": false,
+      "animatedMotionNodeCount": 3
+    }
+  },
+  "screenshot": {
+    "fileName": "skill-lab-390x844.png",
+    "relativePath": "design/skill-lab/skill-lab-390x844.png",
+    "petId": "pu-tong",
+    "phase": "active",
+    "width": 390,
+    "height": 844,
+    "bytes": 78988,
+    "dom": {
+      "phase": "active",
+      "phaseVerifiedAfterCapture": "active",
+      "petId": "pu-tong",
+      "kind": "candidates",
+      "boardThemeTokens": [
+        "leaf-scan",
+        "leaf-scan-static"
+      ],
+      "boardClass": "board board--phase-active board-theme--leaf-scan board-theme--leaf-scan-static",
+      "candidateCards": 3,
+      "candidateTags": [
+        "候选",
+        "候选",
+        "候选"
+      ],
+      "leafscanDisplay": "block",
+      "veinAnimation": "lab-leafscan-sweep",
+      "veinPlayState": "running"
+    }
+  },
+  "motionScreenshots": {
+    "device": "390×844",
+    "phaseProof": "首图（蒲瞳 active）等待并前后双验 phase===active；casting 截图用 setScriptExecutionDisabled 冻结页面脚本并前后双重验证相位（不篡改页面状态）",
+    "shots": [
+      {
+        "fileName": "skill-lab-390x844.png",
+        "relativePath": "design/skill-lab/skill-lab-390x844.png",
+        "petId": "pu-tong",
+        "phase": "active",
+        "width": 390,
+        "height": 844,
+        "bytes": 78988,
+        "dom": {
+          "phase": "active",
+          "phaseVerifiedAfterCapture": "active",
+          "petId": "pu-tong",
+          "kind": "candidates",
+          "boardThemeTokens": [
+            "leaf-scan",
+            "leaf-scan-static"
+          ],
+          "boardClass": "board board--phase-active board-theme--leaf-scan board-theme--leaf-scan-static",
+          "candidateCards": 3,
+          "candidateTags": [
+            "候选",
+            "候选",
+            "候选"
+          ],
+          "leafscanDisplay": "block",
+          "veinAnimation": "lab-leafscan-sweep",
+          "veinPlayState": "running"
+        }
+      },
+      {
+        "fileName": "skill-lab-putong-casting-390x844.png",
+        "relativePath": "design/skill-lab/skill-lab-putong-casting-390x844.png",
+        "petId": "pu-tong",
+        "phase": "casting",
+        "width": 390,
+        "height": 844,
+        "bytes": 73838
+      },
+      {
+        "fileName": "skill-lab-douhaowei-casting-390x844.png",
+        "relativePath": "design/skill-lab-douhaowei-casting-390x844.png",
+        "petId": "dou-hao-wei",
+        "phase": "casting",
+        "width": 390,
+        "height": 844,
+        "bytes": 71791
+      },
+      {
+        "fileName": "skill-lab-douhaowei-active-390x844.png",
+        "relativePath": "design/skill-lab-douhaowei-active-390x844.png",
+        "petId": "dou-hao-wei",
+        "phase": "active",
+        "width": 390,
+        "height": 844,
+        "bytes": 76121
+      },
+      {
+        "fileName": "skill-lab-tuanyizai-casting-390x844.png",
+        "relativePath": "design/skill-lab-tuanyizai-casting-390x844.png",
+        "petId": "tuan-yi-zai",
+        "phase": "casting",
+        "width": 390,
+        "height": 844,
+        "bytes": 71510
+      },
+      {
+        "fileName": "skill-lab-tuanyizai-active-390x844.png",
+        "relativePath": "design/skill-lab-tuanyizai-active-390x844.png",
+        "petId": "tuan-yi-zai",
+        "phase": "active",
+        "width": 390,
+        "height": 844,
+        "bytes": 79286
+      }
+    ]
+  },
+  "putongStoryboard": {
+    "petId": "pu-tong",
+    "kind": "candidates",
+    "storyboard": "casting 转身（rotateY）→ 周围枝桠三阶段生长（萌芽/抽条/成荫）→ 候选卡藤蔓三阶段缠绕 → 藤蔓退去留半透明叶印",
+    "manifest": {
+      "relativePath": "design/skill-lab/motion-assets/putong",
+      "petMotion": "leaf-gaze",
+      "boardTheme": "leaf-scan",
+      "petStages": [
+        {
+          "id": "leaf-gaze-stage-1",
+          "opacity": 0.92,
+          "durationRatio": 0.2,
+          "note": "萌芽：两株短枝自宠物左右探出，嫩叶初展，卷须轻探"
+        },
+        {
+          "id": "leaf-gaze-stage-2",
+          "opacity": 0.96,
+          "durationRatio": 0.32,
+          "note": "抽条：枝桠攀高分出侧杈，多层叶簇渐成，卷须成螺"
+        },
+        {
+          "id": "leaf-gaze-stage-3",
+          "opacity": 1,
+          "durationRatio": 0.48,
+          "note": "成荫：枝桠绕过顶端合抱成环，叶簇最盛，宠物居中透出"
+        }
+      ],
+      "boardStages": [
+        {
+          "id": "leaf-scan-stage-1",
+          "opacity": 0.9,
+          "durationRatio": 0.18,
+          "note": "入帧：藤蔓自卡底钻入，贴边攀出第一道弯"
+        },
+        {
+          "id": "leaf-scan-stage-2",
+          "opacity": 0.95,
+          "durationRatio": 0.28,
+          "note": "缠边：藤蔓绕左缘上行翻过顶角，叶芽沿线绽开"
+        },
+        {
+          "id": "leaf-scan-stage-3",
+          "opacity": 1,
+          "durationRatio": 0.3,
+          "note": "满缠：藤蔓合拢整圈边框，卡心始终透亮可读"
+        },
+        {
+          "id": "leaf-print",
+          "opacity": 0.9,
+          "durationRatio": 0.24,
+          "note": "退去：藤蔓隐没，沿线留下半透明叶印，卡片恢复可读"
+        }
+      ],
+      "assetIntegrity": "每阶段 PNG 字节数与 SHA-256 均与 manifest 复核一致；页面展示 src 与磁盘 PNG base64 逐字节一致"
+    },
+    "growth": {
+      "stageId": "leaf-gaze-stage-3",
+      "stageOpacity": 1,
+      "natural": {
+        "width": 256,
+        "height": 256
+      },
+      "turn": {
+        "samples": [
+          "matrix3d(-0.922577, 0.0283301, -0.283232, 0, 0.0276317, 1.02839, 0, 0, 0.27246, -0.00836657, -0.959052, 0, 1.76355, 1, 0, 1)",
+          "matrix3d(-0.937512, 0.0235164, -0.233137, 0, 0.0226892, 1.02754, 0, 0, 0.224763, -0.00563791, -0.972444, 0, 1.56546, 1, 0, 1)"
+        ],
+        "delta": 0.19808999999999988,
+        "matrix3d": true
+      },
+      "candidates": {
+        "count": 4,
+        "tags": [
+          "候选",
+          "候选",
+          "候选",
+          "候选"
+        ],
+        "vineStageId": "leaf-scan-stage-3"
+      },
+      "srcMatchesManifest": true,
+      "geometry": {
+        "centerDelta": {
+          "dx": -1.54,
+          "dy": 1
+        },
+        "layerSize": "89.64x89.64",
+        "insidePanel": true,
+        "nonNegative": true,
+        "unclipped": true,
+        "branch": {
+          "left": 24.18,
+          "top": 242.18,
+          "right": 113.82,
+          "bottom": 331.82,
+          "width": 89.64,
+          "height": 89.64,
+          "centerX": 69,
+          "centerY": 287
+        },
+        "panel": {
+          "left": 24,
+          "top": 242,
+          "right": 366,
+          "bottom": 332,
+          "width": 342,
+          "height": 90,
+          "centerX": 195,
+          "centerY": 287
+        }
+      }
+    },
+    "leafMark": {
+      "stageId": "leaf-print",
+      "stageOpacity": 0.9,
+      "natural": {
+        "width": 192,
+        "height": 256
+      },
+      "candidates": {
+        "count": 4,
+        "tags": [
+          "候选",
+          "候选",
+          "候选",
+          "候选"
+        ],
+        "ariaReadable": true
+      },
+      "srcMatchesManifest": true,
+      "geometry": {
+        "centerDelta": {
+          "dx": -2.45,
+          "dy": 1.82
+        },
+        "layerSize": "90.19x90.19",
+        "insidePanel": true,
+        "nonNegative": true,
+        "unclipped": true,
+        "branch": {
+          "left": 23.91,
+          "top": 241.91,
+          "right": 114.09,
+          "bottom": 332.09,
+          "width": 90.19,
+          "height": 90.19,
+          "centerX": 69,
+          "centerY": 287
+        },
+        "panel": {
+          "left": 24,
+          "top": 242,
+          "right": 366,
+          "bottom": 332,
+          "width": 342,
+          "height": 90,
+          "centerX": 195,
+          "centerY": 287
+        }
+      }
+    },
+    "geometryContract": "驳回回归：枝桠层 boundingRect 中心距 companion-image 中心 ≤3px、完整位于 companion 面板内（无跑出面板）、无负 left/top、不被 390×844 视口裁切、层尺寸 ≥88px（铺满演出层）；叶耳锚回宠物头部。两张分镜截图采集时同条件复核。",
+    "stageOrder": {
+      "petMotion": [
+        "leaf-gaze-stage-1",
+        "leaf-gaze-stage-2",
+        "leaf-gaze-stage-3"
+      ],
+      "boardTheme": [
+        "leaf-scan-stage-1",
+        "leaf-scan-stage-2",
+        "leaf-scan-stage-3",
+        "leaf-print"
+      ]
+    },
+    "shots": [
+      {
+        "fileName": "skill-lab-putong-branch-growth-390x844.png",
+        "relativePath": "design/skill-lab/skill-lab-putong-branch-growth-390x844.png",
+        "petId": "pu-tong",
+        "phase": "active",
+        "width": 390,
+        "height": 844,
+        "bytes": 90430
+      },
+      {
+        "fileName": "skill-lab-putong-leaf-mark-390x844.png",
+        "relativePath": "design/skill-lab/skill-lab-putong-leaf-mark-390x844.png",
+        "petId": "pu-tong",
+        "phase": "active",
+        "width": 390,
+        "height": 844,
+        "bytes": 86676
+      }
+    ],
+    "residue": "resolve 后无残留（主题层/动作层/两类 timer 全清）",
+    "visualReview": "截图仅为相位/阶段证据；画面质量由主窗口人工复核，本审计不以截图等同视觉验收"
+  },
+  "srcProbe": {
+    "probe": "Object.defineProperty(HTMLImageElement.prototype, \"src\") 只读计数包装：登记后调用原 setter，不改行为",
+    "totalAssignments": 20,
+    "redundantAssignments": 0,
+    "duringPerformanceAssignments": 0,
+    "distinctConsecutiveValues": true,
+    "behaviorUnchanged": true,
+    "log": [
+      {
+        "id": "companion-image",
+        "at": 490,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 553,
+        "phase": "idle",
+        "valueLength": 239902,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..CKxEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 615,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 1164,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 1697,
+        "phase": "idle",
+        "valueLength": 239902,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..CKxEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 2198,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 3063,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 3914,
+        "phase": "idle",
+        "valueLength": 239902,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..CKxEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 4794,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 6914,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 7001,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 18704,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 19005,
+        "phase": "idle",
+        "valueLength": 239902,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..CKxEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 29912,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 30344,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 30795,
+        "phase": "idle",
+        "valueLength": 239902,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..CKxEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 31706,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 32645,
+        "phase": "idle",
+        "valueLength": 292838,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..LHPEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 33314,
+        "phase": "idle",
+        "valueLength": 239902,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..CKxEAAAAAElFTkSuQmCC",
+        "sameAsCurrent": false
+      },
+      {
+        "id": "companion-image",
+        "at": 33996,
+        "phase": "idle",
+        "valueLength": 157614,
+        "valueHash": "BORw0KGgoAAAANSUhEUgAAAgAAAAIACA..fQAAAABJRU5ErkJggg==",
+        "sameAsCurrent": false
+      }
+    ]
+  },
+  "network": {
+    "httpRequests": [],
+    "localFileRequests": [
+      "file:///D:/smallprocess/apps/memory-match/design/skill-lab/index.html"
+    ],
+    "fileImageRequests": [],
+    "dataUriRequests": [
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eN",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eN",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eN",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPm",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPm",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPm",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPm",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccq",
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAAEACAYAAADlQ3"
+    ],
+    "dataUriImageCount": 25,
+    "dataUriAudioCount": 0,
+    "otherRequests": []
+  },
+  "exceptions": [],
+  "ok": true
+}

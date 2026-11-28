@@ -1,0 +1,16 @@
+node_modules/
+miniprogram_npm/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+project.private.config.json
+.env
+.env.*
+!.env.example
+private.*.key
+_scratch/
+**/.chrome-audit-*/
+**/.runtime-*/
+.DS_Store
+Thumbs.db

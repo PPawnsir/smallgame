@@ -1,0 +1,274 @@
+/* 拾忆浮岛 · 共享主题（设计侧 token 参考；迁自 miniprogram/components/shared/theme.wxss）。
+ * 生产小游戏包（compileType=game）已零 WXSS：真机调试拒绝 /app.wxss 后，
+ * 旧小程序样式统一退役，本文件不再被生产引用，仅供设计与预览参考；
+ * 生产字体唯一入口为 miniprogram/game/canvas-paint.ts 的 CANVAS_FONT_FAMILY。
+ * 唯一 token 来源：design/ui-prototype/design-tokens.json（memory-isles-game-table v1.0.0）。
+ * 规则：
+ * - 逐项消费 token：颜色 / 间距 / 圆角 / 阴影 / 尺寸 / 字号全部映射为 --mm-* 变量，数值与 token 完全一致（px 原值）；
+ * - 字体族唯一入口 --mm-font-family：页面 / 组件 / text / button 统一继承，
+ *   不写字面字体栈、不引入网络字体；字重收敛为正文 400/500、标签 600、
+ *   标题与关键数字 700 三级（旧 800 一律降档，见统一字体继承规则）；
+ * - 动态布局尺寸（卡片宽高/间距等随视口变化的字段）由 layout-rpx.ts 的 rpx 结果内联提供，本文件不写尺寸公式；
+ * - 深绿桌框 tableOuter/tableEdge/tableRim、浅绿内衬 tableFelt/tableFeltLight、深色卡背
+ *   cardBackTop/cardBackBottom、金色 CTA gold/goldDeep 为强制主视觉，不得回退旧紫色；
+ * - token 的 layout.*（columnsMin/Max、rowsMin/Max、maxCards、levelColumns、levelCount、
+ *   cardGap*、cardAspectRegular、cardHeightDense、safeZone）是 mobile-layout.ts 与
+ *   challenge.ts 已消费的计算/规则约束，不属于 WXSS 变量。
+ * （历史用法，旧组件壳已退役）组件 .wxss 曾经 @import 本文件后消费变量与基础类。 */
+
+page,
+.mm-theme {
+  /* ============ color（26 项，逐项对应 design-tokens.json color） ============ */
+  --mm-sky-top: #E8F5F0;          /* color.skyTop 天空渐变·顶部 */
+  --mm-sky-middle: #F3F0FA;       /* color.skyMiddle 天空渐变·中部 */
+  --mm-sky-bottom: #FFF3E5;       /* color.skyBottom 天空渐变·底部 */
+  --mm-ink: #263F43;              /* color.ink 主文字 */
+  --mm-muted: #6C7F7C;            /* color.muted 次要文字 */
+  --mm-mint: #65B895;             /* color.mint 薄荷主色 */
+  --mm-mint-light: #DDF3E6;       /* color.mintLight 薄荷浅底 */
+  --mm-lavender: #B7A6D5;         /* color.lavender 天空装饰点缀（仅装饰，不作卡背/按钮） */
+  --mm-gold: #F4C66D;             /* color.gold 金色 CTA */
+  --mm-gold-deep: #C77F45;        /* color.goldDeep 金色深沿 */
+  --mm-cream: #FFF9EC;            /* color.cream 暖白卡纸 */
+  --mm-table-rim: #E9C894;        /* color.tableRim 浅金桌沿 */
+  --mm-table-edge: #B78C6B;       /* color.tableEdge 桌框侧沿 */
+  --mm-table-outer: #3F6F65;      /* color.tableOuter 深绿桌框 */
+  --mm-table-felt: #C9DDC1;       /* color.tableFelt 浅绿内衬 */
+  --mm-table-felt-light: #E5EFD8; /* color.tableFeltLight 内衬亮纹 */
+  --mm-table-line: #88AA8F;       /* color.tableLine 内衬描线 */
+  --mm-card-back-top: #527D88;    /* color.cardBackTop 深色卡背·上 */
+  --mm-card-back-bottom: #345765; /* color.cardBackBottom 深色卡背·下 */
+  --mm-card-front: #FFF9EC;       /* color.cardFront 卡面暖白 */
+  --mm-card-edge: #D5C6A9;        /* color.cardEdge 卡面细边 */
+  --mm-card-ink: #314E55;         /* color.cardInk 卡面文字 */
+  --mm-selected: #F2B85B;         /* color.selected 选中金描边 */
+  --mm-matched: #57AA7C;          /* color.matched 配对薄荷边 */
+  --mm-mismatch: #D88C7D;         /* color.mismatch 失配陶土边 */
+  --mm-white: #FFFFFF;            /* color.white */
+
+  /* ============ spacing（11 档） ============ */
+  --mm-space-3xs: 2px;   /* spacing.3xs */
+  --mm-space-2xs: 4px;   /* spacing.2xs */
+  --mm-space-xs: 6px;    /* spacing.xs */
+  --mm-space-sm: 8px;    /* spacing.sm */
+  --mm-space-md: 10px;   /* spacing.md */
+  --mm-space-lg: 12px;   /* spacing.lg */
+  --mm-space-xl: 14px;   /* spacing.xl */
+  --mm-space-2xl: 16px;  /* spacing.2xl */
+  --mm-space-3xl: 20px;  /* spacing.3xl */
+  --mm-space-4xl: 24px;  /* spacing.4xl */
+  --mm-space-5xl: 28px;  /* spacing.5xl */
+
+  /* ============ radius（7 项） ============ */
+  --mm-radius-card-dense: 8px;        /* radius.cardDense 密集卡圆角 */
+  --mm-radius-card-regular: 12px;     /* radius.cardRegular 常规卡圆角 */
+  --mm-radius-companion-bubble: 18px; /* radius.companionBubble 蒲瞳气泡 */
+  --mm-radius-action: 22px;           /* radius.action 主按钮 */
+  --mm-radius-table: 26px;            /* radius.table 游戏桌 */
+  --mm-radius-dialog: 28px;           /* radius.dialog 弹层 */
+  --mm-radius-pill: 999px;            /* radius.pill 药丸 */
+
+  /* ============ shadow（6 项，值与 token 字符串逐字一致） ============ */
+  --mm-shadow-card: 0 3px 0 #B7A98F, 0 5px 8px rgba(38, 63, 67, .16);
+  --mm-shadow-card-back: 0 3px 0 #263F4B, 0 5px 8px rgba(38, 63, 67, .20);
+  --mm-shadow-table: 0 7px 0 #B78C6B, 0 15px 26px rgba(63, 75, 68, .20);
+  --mm-shadow-primary-action: 0 5px 0 #C77F45, 0 9px 16px rgba(151, 102, 57, .20);
+  --mm-shadow-dialog: 0 20px 50px rgba(25, 53, 52, .32);
+  --mm-shadow-pet: 0 4px 5px rgba(52, 74, 82, .16);
+
+  /* ============ size（10 项） ============ */
+  --mm-size-min-tappable: 44px;  /* size.minTappable 最小可点 */
+  --mm-size-min-card: 44px;      /* size.minCard 最小卡面 */
+  --mm-size-max-card: 132px;     /* size.maxCard 最大卡面 */
+  --mm-size-pet-compact: 52px;   /* size.petCompact 密集蒲瞳 */
+  --mm-size-pet-regular: 64px;   /* size.petRegular 常规蒲瞳 */
+  --mm-size-action-compact: 52px; /* size.actionCompact 密集主操作 */
+  --mm-size-action-regular: 64px; /* size.actionRegular 常规主操作 */
+  --mm-size-dialog-close: 44px;  /* size.dialogClose 弹层关闭 */
+  --mm-size-max-content: 440px;  /* size.maxContentWidth 主内容上限 */
+  --mm-size-dialog-max: 360px;   /* size.dialogMaxWidth 弹层宽度上限 */
+
+  /* ============ typography（7 项） ============ */
+  --mm-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Microsoft YaHei', sans-serif; /* typography.fontFamily */
+  --mm-font-time-regular: 34px;  /* typography.timeRegular 时间主焦点 */
+  --mm-font-time-dense: 27px;    /* typography.timeDense 密集时间 */
+  --mm-font-body-regular: 14px;  /* typography.bodyRegular 常规正文 */
+  --mm-font-body-dense: 10px;    /* typography.bodyDense 密集正文 */
+  --mm-font-caption-regular: 11px; /* typography.captionRegular 常规辅助字 */
+  --mm-font-caption-dense: 8px;  /* typography.captionDense 密集辅助字 */
+  --mm-font-numeric-variant: tabular-nums; /* typography.numericVariant 等宽数字 */
+}
+
+/* ============ 统一字体族继承（全站唯一字体入口） ============
+ * 页面根、.mm-theme 组件根及其内部 text/button 全部消费 --mm-font-family：
+ * 中文 / 英文 / 数字同源，阻断小程序原生 button、text 的默认字体栈；
+ * 任何组件 wxss 不得另写字面 font-family（也不引入网络字体）。
+ * 字重三级契约：正文 400/500、标签 600、标题与关键数字 700；
+ * 字号 / 颜色 / 信息层级仍由字号 token 与颜色 token 承载，不因字重收敛而同质化。 */
+page text,
+page button,
+.mm-theme,
+.mm-theme text,
+.mm-theme button {
+  font-family: var(--mm-font-family);
+}
+
+/* ============ 共享基础类（组件卡只做结构，视觉一律取变量） ============ */
+
+/* 统一游戏桌：深绿外框 + 浅金边缘 + 阴影；内衬由 .mm-table-felt 承载。 */
+.mm-table {
+  background: var(--mm-table-outer);
+  border: 2px solid var(--mm-table-edge);
+  border-radius: var(--mm-radius-table);
+  box-shadow: var(--mm-shadow-table);
+  color: var(--mm-ink);
+  font-family: var(--mm-font-family);
+}
+
+/* 浅绿内衬 + 描线；中央安全区只留低对比底纹，角饰不进网格。 */
+.mm-table-felt {
+  background: linear-gradient(180deg, var(--mm-table-felt-light) 0%, var(--mm-table-felt) 100%);
+  border: 1px solid var(--mm-table-line);
+  border-radius: calc(var(--mm-radius-table) - var(--mm-space-lg));
+}
+
+/* 桌沿浅金高光（顶缘细线）。 */
+.mm-table-rim {
+  border-top: 2px solid var(--mm-table-rim);
+}
+
+/* 卡片底座：尺寸/圆角随 compact 档与 rpx 布局内联覆盖，这里只锁最小可点与定位。 */
+.mm-card {
+  position: relative;
+  min-width: var(--mm-size-min-card);
+  min-height: var(--mm-size-min-card);
+  border-radius: var(--mm-radius-card-regular);
+}
+
+/* 深色双生纹卡背：深青蓝渐变 + 内描边（非旧紫色）。 */
+.mm-card-back {
+  background: linear-gradient(180deg, var(--mm-card-back-top) 0%, var(--mm-card-back-bottom) 100%);
+  border: 1px solid var(--mm-card-back-bottom);
+  border-radius: inherit;
+  box-shadow: var(--mm-shadow-card-back);
+}
+
+/* 暖白卡面 + 细内边。 */
+.mm-card-face {
+  background: var(--mm-card-front);
+  border: 1px solid var(--mm-card-edge);
+  border-radius: inherit;
+  box-shadow: var(--mm-shadow-card);
+  color: var(--mm-card-ink);
+}
+
+/* 四状态反馈（配对/选中/失配/提示）：只改描边与轻微抬升，不换主视觉。 */
+.mm-card--matched {
+  border-color: var(--mm-matched);
+  box-shadow: var(--mm-shadow-card);
+}
+
+.mm-card--selected,
+.mm-card--hint {
+  border-color: var(--mm-selected);
+  transform: translateY(-1px);
+}
+
+.mm-card--mismatch {
+  border-color: var(--mm-mismatch);
+}
+
+/* 金色主 CTA（唯一主按钮：蒲瞳提示 / 弹层主操作）。 */
+.mm-cta-primary {
+  min-height: var(--mm-size-action-compact);
+  background: var(--mm-gold);
+  border-radius: var(--mm-radius-action);
+  box-shadow: var(--mm-shadow-primary-action);
+  color: var(--mm-ink);
+  font-family: var(--mm-font-family);
+  font-size: var(--mm-font-body-regular);
+  font-weight: 600;
+}
+
+/* 紧凑次操作（重开 / 弹层关闭等）：按钮标签字重 600（与主 CTA 同级）。 */
+.mm-cta-secondary {
+  min-width: var(--mm-size-min-tappable);
+  min-height: var(--mm-size-min-tappable);
+  background: var(--mm-mint-light);
+  border: 1px solid var(--mm-mint);
+  border-radius: var(--mm-radius-action);
+  color: var(--mm-ink);
+  font-family: var(--mm-font-family);
+  font-size: var(--mm-font-caption-regular);
+  font-weight: 600;
+}
+
+/* 弹层面板：暖白底 + 大圆角 + 深投影；关闭按钮锁 44px。 */
+.mm-dialog {
+  background: var(--mm-cream);
+  border: 1px solid var(--mm-table-rim);
+  border-radius: var(--mm-radius-dialog);
+  box-shadow: var(--mm-shadow-dialog);
+  color: var(--mm-ink);
+  font-family: var(--mm-font-family);
+}
+
+.mm-dialog-close {
+  width: var(--mm-size-dialog-close);
+  height: var(--mm-size-dialog-close);
+}
+
+/* 蒲瞳陪伴气泡：薄荷浅底 + 18px 圆角 + 宠物投影。 */
+.mm-companion-bubble {
+  background: var(--mm-mint-light);
+  border: 1px solid var(--mm-mint);
+  border-radius: var(--mm-radius-companion-bubble);
+  color: var(--mm-ink);
+  font-family: var(--mm-font-family);
+  font-size: var(--mm-font-body-regular);
+}
+
+.mm-companion-pet {
+  width: var(--mm-size-pet-regular);
+  height: var(--mm-size-pet-regular);
+  border-radius: 50%;
+  box-shadow: var(--mm-shadow-pet);
+}
+
+/* 时间主焦点：大号等宽数字。 */
+.mm-time-focus {
+  color: var(--mm-ink);
+  font-family: var(--mm-font-family);
+  font-size: var(--mm-font-time-regular);
+  font-variant-numeric: var(--mm-font-numeric-variant);
+  font-weight: 700;
+}
+
+.mm-time-focus--dense {
+  font-size: var(--mm-font-time-dense);
+}
+
+/* 密集档通用压缩：辅助字与间距降档。 */
+.mm-compact-text {
+  font-size: var(--mm-font-caption-regular);
+}
+
+.mm-compact-text--dense {
+  font-size: var(--mm-font-caption-dense);
+}
+
+/* 星光/积分数字：等宽对齐。 */
+.mm-numeric {
+  font-variant-numeric: var(--mm-font-numeric-variant);
+}
+
+/* 天空渐变背景（页面级）。 */
+.mm-sky {
+  background: linear-gradient(
+    180deg,
+    var(--mm-sky-top) 0%,
+    var(--mm-sky-middle) 55%,
+    var(--mm-sky-bottom) 100%
+  );
+}

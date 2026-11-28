@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记忆浮岛共鸣桌 · 桌布与闯关状态预览</title>
+<style>
+  html,body{margin:0;padding:0;background:#FFFFFF;color:#344A52;font-family:Arial,'Microsoft YaHei',sans-serif}
+  .page{width:1440px;margin:0 auto}
+  h1{font-size:26px;margin:0;padding:28px 0 6px}
+  h2{font-size:20px;margin:0;padding:26px 0 10px;border-top:2px solid #DED8E9}
+  .tag{font-size:12px;color:#55756D;letter-spacing:1px;margin:0 0 14px}
+  .note{font-size:14px;color:#756E86;line-height:1.7;margin:0 0 10px}
+  ul{font-size:14px;color:#756E86;line-height:1.9;margin:0 0 12px;padding-left:22px}
+  img{display:block;border:1px solid #DED8E9}
+  .narrow-row{display:flex;gap:24px;align-items:flex-start}
+  .narrow-row img{border:1px solid #81739F}
+  .footer{font-size:12px;color:#55756D;padding:20px 0 30px;border-top:2px solid #DED8E9}
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>记忆浮岛共鸣桌 · 桌布与四种闯关状态预览</h1>
+  <p class="tag">MEMORY ISLAND RESONANCE TABLE / 拾忆灵 · 记忆浮岛主题 · 完全离线预览（无脚本、无网络、无外部图片）</p>
+  <p class="note">执行依据：[[n-mwn2n2w4ca52]] 与 [[n-mwn2pglhp9or]]（闯关桌布主题化补充），视觉语言沿用依赖卡 task-mwn2c01t-2 的 shared/ip-visual-spec.svg：双生纹永远成对、一圆一逗号双高光、主轮廓 4.5 / 双芽 3 / 细线 2.5、薄荷绿 + 雾紫高明度配色、左上柔光右下低透明暗面。本卡只交付视觉资产，不修改 miniprogram 游戏代码；界面接入须另立任务并复用本母版。</p>
+
+  <h2>一、桌布母版（可编辑分层源稿）</h2>
+  <p class="tag">memory-island-table.svg · 中央安全区低对比低细节，边缘浮岛 / 云纹 / 成对双生纹装饰</p>
+  <img src="./memory-island-table.svg" width="1080" height="2208" alt="记忆浮岛共鸣桌母版：顶部色板条 + 900×1600 桌布，边缘装饰带与虚线布局参考层">
+  <ul>
+    <li>分层：base（桌布渐变底）/ center-safe-area（安全区微洗色）/ edge-decor（上 270、下 260、左右 66 装饰带）/ layout-guide（虚线参考层，接入时可整体删除）/ palette-reference（顶部色板条）。</li>
+    <li>安全区：760×1030（母版坐标 x70 y490），最大密度 5列×6行=30卡；HUD 槽位（关卡 / 倒计时 / 积分）在顶部装饰带内，均为独立前景层。</li>
+    <li>全部形状为手工有机曲线路径，未嵌入外部图片、Emoji、字体角色或素材拼贴。</li>
+  </ul>
+
+  <h2>二、四种闯关状态（同一桌布）</h2>
+  <p class="tag">state-variations.svg · preview / playing / won / lost + 响应式检查，四状态复用同一 cloth-base</p>
+  <img src="./state-variations.svg" width="1400" height="1176" alt="同一桌布在预览、闯关中、成功、差一点四种状态下的效果，及 2 到 5 列响应式检查与窄屏裁切策略">
+  <ul>
+    <li>preview：全牌背 + 预览倒计时环；牌背只留薄荷带与成对双生纹。</li>
+    <li>playing：翻牌与配对（薄荷光环 + 双生纹角标）为前景层；倒计时环与积分常驻。</li>
+    <li>won：双生纹彩带与庆祝元素只出现在上下边缘带，卡片全亮无遮挡。</li>
+    <li>lost：边缘雾紫变浓营造暮色，但不用失败灰暗滤镜遮卡片；卡面保持原对比度，鼓励文案代替挫败符号。</li>
+  </ul>
+
+  <h2>三、窄屏裁切 / 缩放策略（375 宽视口演示）</h2>
+  <p class="tag">同款桌布在窄视口下：左右装饰带整条裁掉，HUD / 倒计时 / 卡片为前景层完整保留</p>
+  <div class="narrow-row">
+    <img src="./state-variations.svg" width="375" height="315" alt="状态稿 375 宽缩略：四状态仍可区分，装饰带等比收窄">
+    <img src="./memory-island-table.svg" width="450" height="920" alt="母版窄视口比例：中央安全区与 HUD 槽位保持可用，边缘装饰被视口裁切">
+  </div>
+  <ul>
+    <li>装饰带最大上 270 / 下 260 / 左右 66（母版坐标），随桌布等比缩放，不挤压 760×1030 安全区、不造成横向溢出。</li>
+    <li>列数随视口宽度 2→5 平滑增减（最小 2 列），30 卡为上限密度。</li>
+    <li>重要信息（倒计时 / 积分 / 卡片 / 状态横幅）永不只画在背景里，接入时为独立前景组件。</li>
+  </ul>
+
+  <h2>四、设计要点摘要</h2>
+  <ul>
+    <li>色板：#FAF7FF 纸光 / #F1F5FF 桌底 / #ECF8F3 桌底端 / #DDF7EA 岛面光 / #B9E9D2 岛面 / #55B698 左芽强调 / #8BCBB5 岛暗面 / #B8A9D6 雾紫岩 / #81739F 雾紫深 / #344A52 主描边 / #6E6388 内部细线；卡面水果使用柔和的 #E5A0A5 / #D9E6A3 / #A9CFA5。</li>
+    <li>中央安全区只用近白洗色与超低透明云影，与桌底的相对亮度差控制在低对比范围，保证水果图案、翻牌/匹配状态优先。</li>
+    <li>失败态不使用高饱和大面积红橙或灰暗滤镜；全年龄、不责备玩家的边界与拾忆灵决策一致。</li>
+    <li>「蒲瞳」等为工作名，未做正式商标清查；本稿不等于法律意见。</li>
+  </ul>
+
+  <p class="footer">本预览完全离线：仅引用本地 memory-island-table.svg 与 state-variations.svg，无脚本、无网络字体、无 CDN。本卡不改 miniprogram、不 commit、不上传；后续界面接入须另立卡并复用本母版。</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" role="img" aria-labelledby="title desc">
+  <title id="title">团翼仔四款原创纯黑剪影探索</title>
+  <desc id="desc">四款圆滚小飞灵，以体块、括号双翼的开合方向与悬浮姿态形成差异，选定02团绒括翼。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF6F1"/><stop offset=".52" stop-color="#F5F8FA"/><stop offset="1" stop-color="#EAF7FB"/></linearGradient>
+    <style>
+      .panel{fill:#FFFFFF;stroke:#E8DCD7;stroke-width:2}.panel-selected{fill:#FFFCFA;stroke:#F47F67;stroke-width:4}.silhouette{fill:#111318;stroke:none}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.micro{font-size:14px;letter-spacing:2px}.name{font-size:24px;font-weight:700}.note{font-size:14px;fill:#796E6A}
+    </style>
+  </defs>
+  <g id="background"><path d="M0 0H1600V820H0Z" fill="url(#paper)"/></g>
+  <g id="heading" class="label"><text x="56" y="50" font-size="15" letter-spacing="5">TUAN YI ZAI / SILHOUETTE STUDIES</text><text x="56" y="94" font-size="34" font-weight="700">团翼仔 · 四款飞行剪影</text><text x="1544" y="84" text-anchor="end" class="note">圆滚体块 / 括号双翼 / 合环潜力 / 不靠配饰</text></g>
+  <g id="panels"><path class="panel" d="M66 140H394Q410 140 410 156V724Q410 740 394 740H66Q50 740 50 724V156Q50 140 66 140Z"/><path class="panel-selected" d="M456 140H784Q800 140 800 156V724Q800 740 784 740H456Q440 740 440 724V156Q440 140 456 140Z"/><path class="panel" d="M846 140H1174Q1190 140 1190 156V724Q1190 740 1174 740H846Q830 740 830 724V156Q830 140 846 140Z"/><path class="panel" d="M1236 140H1564Q1580 140 1580 156V724Q1580 740 1564 740H1236Q1220 740 1220 724V156Q1220 140 1236 140Z"/></g>
+  <g id="silhouette-01" class="silhouette" data-name="轻球展弧" data-body="round-squat" data-wings="wide-brackets" transform="translate(45 246) scale(.88)">
+    <path data-part="body" d="M170 91C116 86 79 119 75 176C70 235 101 282 163 292C226 301 270 268 274 210C278 151 237 98 170 91Z"/>
+    <path data-part="wing-left" d="M91 132C51 107 15 126 8 169C0 219 31 260 79 272C91 268 97 257 94 244C58 224 45 194 52 164C57 145 72 139 91 149Z"/>
+    <path data-part="wing-right" d="M256 128C297 108 330 132 333 176C336 224 307 260 263 270C250 265 246 253 250 241C283 220 296 191 288 161C282 143 270 138 256 147Z"/>
+    <g data-part="hover-lobes"><path data-lobe="left" d="M126 275C110 291 113 315 132 320C150 321 161 301 153 282Z"/><path data-lobe="right" d="M194 282C185 302 198 320 216 316C233 308 229 286 214 275Z"/></g>
+  </g>
+  <g id="silhouette-02" class="silhouette" data-name="团绒括翼" data-body="plump-round" data-wings="tall-brackets" data-selected="true" transform="translate(452 230) scale(.88)">
+    <path data-part="body" d="M150 82C105 80 76 115 72 173C67 237 87 303 137 326C184 348 229 316 237 254C245 195 226 128 190 96C178 86 164 82 150 82Z"/>
+    <path data-part="wing-left" d="M87 130C57 101 25 111 13 147C-3 191 12 250 58 282C74 293 91 286 96 270C68 244 56 211 61 179C64 157 76 146 94 151Z"/>
+    <path data-part="wing-right" d="M213 130C243 101 275 111 287 147C303 191 288 250 242 282C226 293 209 286 204 270C232 244 244 211 239 179C236 157 224 146 206 151Z"/>
+    <g data-part="hover-lobes"><path data-lobe="left" d="M112 309C96 327 100 352 119 357C139 357 148 335 138 316Z"/><path data-lobe="right" d="M174 319C166 340 179 359 198 353C215 344 208 322 194 309Z"/></g>
+  </g>
+  <g id="silhouette-03" class="silhouette" data-name="浮滴抱月" data-body="lifted-drop" data-wings="lower-cup" transform="translate(845 236) scale(.87)">
+    <path data-part="body" d="M162 65C126 88 91 126 86 183C79 250 111 302 166 310C221 318 256 279 251 219C246 159 211 103 162 65Z"/>
+    <path data-part="wing-left" d="M96 160C61 145 31 165 29 204C26 252 69 294 127 302C143 298 149 286 142 273C98 258 72 231 70 200C71 181 82 174 99 181Z"/>
+    <path data-part="wing-right" d="M241 161C274 148 302 171 301 211C298 258 256 295 205 303C190 298 184 286 191 274C231 258 256 232 259 202C259 183 248 175 234 182Z"/>
+    <g data-part="hover-lobes"><path data-lobe="left" d="M133 298C119 317 126 339 145 340C161 335 166 316 155 302Z"/><path data-lobe="right" d="M186 303C176 322 186 341 204 337C220 329 214 309 201 298Z"/></g>
+  </g>
+  <g id="silhouette-04" class="silhouette" data-name="云团回环" data-body="wide-cloud" data-wings="near-ring" transform="translate(1230 244) scale(.87)">
+    <path data-part="body" d="M164 105C112 94 75 124 72 177C68 231 102 270 159 278C218 286 260 256 264 204C269 151 226 112 164 105Z"/>
+    <path data-part="wing-left" d="M117 111C80 72 30 88 14 137C-4 192 23 254 79 282C101 293 122 283 127 264C85 240 65 206 69 169C72 143 90 133 117 143Z"/>
+    <path data-part="wing-right" d="M211 112C250 75 297 94 310 143C324 197 294 255 244 281C222 291 204 280 200 262C239 237 258 204 253 168C249 143 233 134 211 145Z"/>
+    <path data-part="ring-bridge" d="M116 112C139 92 187 92 211 112L203 133C180 119 145 119 124 133Z"/>
+    <g data-part="hover-lobes"><path data-lobe="left" d="M126 269C112 286 117 309 136 313C153 311 160 291 150 276Z"/><path data-lobe="right" d="M190 275C180 294 192 312 209 307C225 298 217 278 204 268Z"/></g>
+  </g>
+  <g id="captions" class="label">
+    <text x="74" y="176" class="micro">01 / WIDE ARC</text><text x="74" y="652" class="name">轻球 · 展弧</text><text x="74" y="680" class="note">横向最开阔，翼弧低而轻</text><text x="74" y="704" class="note">取舍：圆身略扁，合环识别较弱</text>
+    <text x="464" y="176" class="micro">02 / TALL BRACKETS · SELECTED</text><text x="464" y="652" class="name">团绒 · 括翼</text><text x="464" y="680" class="note">圆身与高括号翼形成清楚负形</text><text x="464" y="704" class="note">选定：缩小后仍像飞灵而非有翼圆球</text>
+    <text x="854" y="176" class="micro">03 / LOWER CUP</text><text x="854" y="652" class="name">浮滴 · 抱月</text><text x="854" y="680" class="note">上尖体块配低抱翼，姿态最柔</text><text x="854" y="704" class="note">取舍：尖顶偏离圆滚主设定</text>
+    <text x="1244" y="176" class="micro">04 / NEAR RING</text><text x="1244" y="652" class="name">云团 · 回环</text><text x="1244" y="680" class="note">翼尖预合，圆环动势最直接</text><text x="1244" y="704" class="note">取舍：常态过满，留给技能帧更清楚</text>
+  </g>
+  <g id="footer" class="label"><text x="56" y="790" class="note">全部草案保留 · 纯黑仅判断外轮廓 · 深化款：02 团绒括翼</text><text x="1544" y="790" text-anchor="end" class="micro">ORIGINAL FLYING SPRITE PATH STUDY / 2026-11-19</text></g>
+</svg>

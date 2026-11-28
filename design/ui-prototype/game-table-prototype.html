@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>拾忆浮岛 · 宠物游戏桌高保真原型</title>
+  <style>
+    :root{
+      color-scheme:light;--sky-top:#E8F5F0;--sky-middle:#F3F0FA;--sky-bottom:#FFF3E5;
+      --ink:#263F43;--muted:#6C7F7C;--mint:#65B895;--mint-light:#DDF3E6;--lavender:#B7A6D5;
+      --gold:#F4C66D;--gold-deep:#C77F45;--cream:#FFF9EC;--table-rim:#E9C894;
+      --table-edge:#B78C6B;--table-outer:#3F6F65;--table-felt:#C9DDC1;--table-felt-light:#E5EFD8;
+      --table-line:#88AA8F;--card-back-top:#527D88;--card-back-bottom:#345765;--card-front:#FFF9EC;
+      --card-edge:#D5C6A9;--card-ink:#314E55;--selected:#F2B85B;--matched:#57AA7C;--mismatch:#D88C7D;
+      --white:#FFFFFF;--shadow-card:0 3px 0 #B7A98F,0 5px 8px rgba(38,63,67,.16);
+      --shadow-back:0 3px 0 #263F4B,0 5px 8px rgba(38,63,67,.20);
+      --shadow-table:0 7px 0 #B78C6B,0 15px 26px rgba(63,75,68,.20);
+      --shadow-action:0 5px 0 #C77F45,0 9px 16px rgba(151,102,57,.20);
+    }
+    *{box-sizing:border-box}html{background:#E8EFEB}body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(circle at 8% 0,#F8F4EA 0,transparent 34%),#E8EFEB}
+    button{margin:0;border:0;font:inherit;cursor:default}button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+    .svg-library{position:absolute;width:0;height:0;overflow:hidden}.icon{display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .prototype-header{display:flex;max-width:1376px;margin:0 auto;padding:26px 32px 20px;align-items:flex-end;justify-content:space-between;gap:24px}
+    .header-kicker{display:flex;align-items:center;gap:8px;color:#568474;font-size:10px;font-weight:800;letter-spacing:2.4px}.header-kicker:before{content:"";width:22px;height:3px;border-radius:4px;background:var(--mint)}
+    h1{margin:7px 0 5px;font-size:27px;line-height:1.2;letter-spacing:.5px}.header-subtitle{margin:0;color:#6F7E79;font-size:12px;line-height:1.6}
+    .header-tags{display:flex;padding-bottom:3px;gap:7px;flex-wrap:wrap;justify-content:flex-end}.header-tag{padding:6px 10px;border:1px solid rgba(80,115,101,.16);border-radius:999px;background:rgba(255,255,255,.55);color:#5B746C;font-size:10px;font-weight:700;white-space:nowrap}
+    .scene-row{display:grid;grid-template-columns:390px 320px 320px;justify-content:center;align-items:start;gap:28px;padding:0 32px 32px}
+    .example{min-width:0}.example-heading{display:flex;min-height:48px;margin:0 2px 12px;align-items:center;gap:10px}.scene-index{display:grid;width:29px;height:29px;flex:0 0 auto;place-items:center;border-radius:10px;background:#D5E9DE;color:#417660;font-size:11px;font-weight:850}
+    .example-title{margin:0;font-size:14px;line-height:1.25}.example-note{margin:3px 0 0;color:#74817D;font-size:10px;line-height:1.35}
+    .phone{position:relative;isolation:isolate;width:var(--phone-width);height:var(--phone-height);overflow:hidden;border-radius:34px;outline:6px solid #263F43;background:linear-gradient(165deg,var(--sky-top),var(--sky-middle) 52%,var(--sky-bottom));box-shadow:0 18px 40px rgba(39,65,58,.17);color:var(--ink)}
+    .phone--regular{--phone-width:390px;--phone-height:844px}.phone--dense{--phone-width:320px;--phone-height:568px;border-radius:29px}
+    .sky-decor{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}.sun{position:absolute;top:82px;right:-34px;width:142px;height:142px;border-radius:50%;background:radial-gradient(circle,#FFE9B7 0,rgba(255,233,183,.5) 45%,transparent 70%)}
+    .cloud{position:absolute;width:74px;height:20px;border-radius:50%;background:rgba(255,255,255,.5);filter:blur(.2px)}.cloud:before,.cloud:after{content:"";position:absolute;border-radius:50%;background:inherit}.cloud:before{left:13px;bottom:4px;width:32px;height:32px}.cloud:after{right:11px;bottom:2px;width:26px;height:26px}.cloud-a{top:155px;left:-20px;transform:scale(.85)}.cloud-b{top:470px;right:-24px;transform:scale(1.15);opacity:.7}.cloud-c{bottom:80px;left:18px;transform:scale(.65);opacity:.75}
+    .sky-star{position:absolute;width:4px;height:4px;border-radius:50%;background:#FFF;box-shadow:0 0 0 3px rgba(255,255,255,.22)}.star-a{top:126px;left:42px}.star-b{top:196px;right:38px;width:3px;height:3px}.star-c{bottom:142px;right:28px}
+    .screen{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;padding:16px 14px 17px}.topbar{display:flex;height:48px;flex:0 0 auto;align-items:center;justify-content:space-between;gap:10px}
+    .level-trigger{display:flex;min-width:116px;height:46px;padding:5px 11px;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.9);border-radius:16px;background:rgba(255,249,236,.7);box-shadow:0 3px 10px rgba(70,93,82,.07);color:var(--ink);text-align:left;backdrop-filter:blur(6px)}
+    .level-medallion{display:grid;width:32px;height:32px;flex:0 0 auto;place-items:center;border-radius:11px;background:var(--table-outer);color:#FFF8E8;font-size:13px;font-weight:850;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+    .level-copy{display:flex;min-width:0;flex:1;flex-direction:column;gap:2px}.level-name{font-size:11px;font-weight:800;white-space:nowrap}.level-action{color:var(--muted);font-size:8px;letter-spacing:1px}.level-trigger>.icon{width:12px;height:12px;color:#7C9189}
+    .world-mark{display:flex;align-items:center;gap:7px;color:#3D6259}.world-mark>.icon{width:24px;height:24px;color:#7FA58F}.world-name{display:flex;flex-direction:column;text-align:right}.world-name strong{font-size:13px;letter-spacing:2px}.world-name small{margin-top:2px;color:#7B8E88;font-size:7px;font-weight:700;letter-spacing:1.6px}
+    .timer-row{display:flex;height:76px;flex:0 0 auto;padding:6px 5px 4px;align-items:center;justify-content:space-between;gap:8px}.time-block{display:flex;align-items:center;gap:9px}.time-orbit{position:relative;display:grid;width:39px;height:39px;flex:0 0 auto;place-items:center;border-radius:50%;background:conic-gradient(var(--gold) 0 76%,rgba(255,255,255,.65) 76%);box-shadow:0 3px 9px rgba(147,114,68,.1)}
+    .time-orbit:before{content:"";position:absolute;inset:3px;border-radius:50%;background:rgba(248,250,239,.92)}.time-orbit>.icon{position:relative;width:19px;height:19px;color:#987644}.time-copy{display:flex;flex-direction:column}.time-kicker{display:flex;align-items:center;gap:5px;color:#6C7F75;font-size:9px;font-weight:700;letter-spacing:1px}.live-dot{width:5px;height:5px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 3px rgba(101,184,149,.13)}
+    .time-value{margin-top:1px;color:#2D4A47;font-size:34px;font-weight:760;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-1px}.light-stats{display:flex;align-items:center;gap:12px}.light-stat{position:relative;display:flex;min-width:34px;flex-direction:column;align-items:center;gap:3px}.light-stat+.light-stat:before{content:"";position:absolute;left:-6px;top:4px;width:1px;height:24px;background:rgba(76,104,93,.13)}
+    .light-stat span{color:#7C8B84;font-size:8px;white-space:nowrap}.light-stat strong{color:#405C55;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.light-stat.combo strong{color:#9A7340}
+    .companion{display:flex;height:70px;flex:0 0 auto;margin:1px 3px 10px;align-items:center;gap:8px}.pet-perch{position:relative;display:grid;width:66px;height:64px;flex:0 0 auto;place-items:center}.pet-perch:before{content:"";position:absolute;left:4px;right:3px;bottom:1px;height:20px;border-radius:50%;background:rgba(255,255,255,.65);filter:blur(1px)}
+    .pet-image{position:relative;width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 4px 3px rgba(52,74,82,.15));transform:translateY(-1px)}.pet-spark{position:absolute;top:3px;right:0;width:14px;height:14px;color:#C3954E}
+    .speech{position:relative;display:flex;min-width:0;min-height:52px;padding:9px 12px;flex:1;justify-content:center;flex-direction:column;border:1px solid rgba(255,255,255,.95);border-radius:18px 18px 18px 6px;background:rgba(255,253,245,.76);box-shadow:0 4px 13px rgba(75,91,79,.06);backdrop-filter:blur(5px)}
+    .speech-name{display:flex;align-items:center;gap:5px;color:#56816D;font-size:9px;font-weight:850;letter-spacing:.5px}.speech-name:after{content:"MEMORY GUIDE";color:#95A199;font-size:6px;letter-spacing:1px}.speech-text{margin:4px 0 0;color:#405C55;font-size:11px;line-height:1.4}
+    .game-table{position:relative;flex:1;min-height:0;margin:0 1px;border:2px solid #F3DDB5;border-radius:26px;background:linear-gradient(145deg,#6F9B82,var(--table-outer) 58%,#355E58);box-shadow:var(--shadow-table)}
+    .game-table:before{content:"";position:absolute;z-index:-1;left:12%;right:12%;bottom:-13px;height:22px;border-radius:0 0 45% 45%;background:linear-gradient(180deg,#B78C6B,#92705F);clip-path:polygon(0 0,100% 0,86% 48%,64% 70%,54% 100%,40% 68%,16% 48%)}
+    .table-caption{position:absolute;top:4px;left:50%;display:flex;align-items:center;gap:5px;transform:translateX(-50%);color:rgba(255,249,230,.82);font-size:7px;font-weight:800;letter-spacing:1.5px;white-space:nowrap}.table-caption>.icon{width:11px;height:11px;color:#F4D59B}
+    .table-safe{position:absolute;inset:22px 10px 25px;display:flex;padding:27px 12px 31px;align-items:center;justify-content:center;border:1px solid rgba(244,239,204,.55);border-radius:18px;background:radial-gradient(circle at 48% 38%,var(--table-felt-light),var(--table-felt) 72%);box-shadow:inset 0 2px 8px rgba(45,81,62,.17),inset 0 0 0 5px rgba(255,255,255,.12)}
+    .table-safe:before{content:"";position:absolute;inset:7px;border:1px dashed rgba(76,111,82,.18);border-radius:12px;pointer-events:none}.table-safe:after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 12% 14%,rgba(255,255,255,.25) 0 2px,transparent 3px),radial-gradient(circle at 88% 84%,rgba(66,105,76,.1) 0 2px,transparent 3px);background-size:34px 34px,42px 42px;opacity:.35;pointer-events:none}
+    .table-corner{position:absolute;z-index:2;width:28px;height:28px;color:rgba(68,107,79,.24);pointer-events:none}.corner-a{left:5px;top:5px;transform:rotate(-24deg)}.corner-b{right:5px;bottom:5px;transform:rotate(156deg)}
+    .card-grid{position:relative;z-index:3;display:grid;width:100%;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:var(--grid-gap,10px);align-items:center}.memory-card{position:relative;display:grid;min-width:44px;min-height:44px;padding:0;place-items:center;aspect-ratio:.68;border:1px solid #E7DCC2;border-radius:12px;background:linear-gradient(145deg,#FFFCF3,var(--card-front));box-shadow:var(--shadow-card);color:var(--card-ink);transform:translateY(0)}
+    .memory-card:before{content:"";position:absolute;inset:3px;border:1px solid rgba(199,179,139,.26);border-radius:8px;pointer-events:none}.memory-card.back{border-color:rgba(255,255,255,.28);background:radial-gradient(circle at 22% 14%,rgba(255,255,255,.18),transparent 28%),linear-gradient(145deg,var(--card-back-top),var(--card-back-bottom));box-shadow:var(--shadow-back)}
+    .memory-card.back:before{border-color:rgba(240,226,181,.32);border-radius:8px}.card-back{position:relative;display:grid;width:64%;height:62%;place-items:center;border:1px solid rgba(232,222,180,.18);border-radius:50%;color:#F2D89D}.card-back>.icon{width:72%;height:72%;stroke-width:1.35}.card-back:after{content:"";position:absolute;bottom:-3px;width:3px;height:3px;border-radius:50%;background:#D9EDCF;box-shadow:0 -32px 0 rgba(217,237,207,.7)}
+    .card-fruit{display:block;width:72%;height:72%;filter:drop-shadow(0 2px 1px rgba(68,72,52,.1))}.memory-card.matched{border-color:#80BD93;background:linear-gradient(145deg,#FCFFF4,#EAF5DF);box-shadow:0 3px 0 #7FA584,0 5px 8px rgba(52,94,64,.14)}.memory-card.selected{border:2px solid var(--selected);box-shadow:0 3px 0 #C28B48,0 0 0 3px rgba(244,198,109,.22),0 7px 12px rgba(98,72,41,.18);transform:translateY(-2px)}.memory-card.mismatch{border-color:var(--mismatch);background:linear-gradient(145deg,#FFF9EC,#FBE9DF)}
+    .match-badge{position:absolute;z-index:4;top:-4px;right:-3px;display:grid;width:17px;height:17px;place-items:center;border:2px solid #F4F3D9;border-radius:50%;background:var(--matched);color:white;box-shadow:0 2px 4px rgba(44,93,62,.2)}.match-badge>.icon{width:10px;height:10px;stroke-width:2.5}
+    .table-progress{position:absolute;bottom:6px;left:50%;display:flex;align-items:center;gap:6px;transform:translateX(-50%);color:rgba(255,249,231,.88);font-size:8px;font-weight:700;letter-spacing:.6px;white-space:nowrap}.progress-pips{display:flex;gap:3px}.progress-pips i{display:block;width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.24)}.progress-pips i.on{background:#F4D590;box-shadow:0 0 4px rgba(244,213,144,.4)}
+    .action-dock{display:flex;height:64px;flex:0 0 auto;margin-top:13px;align-items:stretch;gap:10px}.hint-action{position:relative;display:flex;min-width:0;height:64px;padding:7px 16px 8px;flex:1;align-items:center;gap:12px;border:1px solid #FFE4A5;border-radius:22px;background:linear-gradient(135deg,#FFE099,#F2B85F);box-shadow:var(--shadow-action);color:#4A4534;text-align:left}
+    .hint-icon{display:grid;width:40px;height:40px;flex:0 0 auto;place-items:center;border:1px solid rgba(255,255,255,.6);border-radius:14px;background:rgba(255,255,255,.32);color:#786038}.hint-icon>.icon{width:25px;height:25px}.hint-copy{display:flex;min-width:0;flex:1;flex-direction:column;gap:2px}.hint-copy strong{font-size:15px;letter-spacing:.5px}.hint-copy small{color:#756243;font-size:9px;white-space:nowrap}.hint-charge{padding:4px 7px;border-radius:8px;background:rgba(255,251,224,.5);color:#8A6738;font-size:9px;font-weight:850;white-space:nowrap}
+    .reset-action{display:flex;width:62px;height:64px;flex:0 0 auto;align-items:center;justify-content:center;flex-direction:column;gap:3px;border:1px solid rgba(255,255,255,.92);border-radius:20px;background:rgba(255,253,245,.72);box-shadow:0 4px 0 rgba(159,174,154,.55),0 8px 14px rgba(70,88,77,.08);color:#61786D}.reset-action>.icon{width:22px;height:22px}.reset-action span{font-size:9px;font-weight:750}.home-indicator{position:absolute;z-index:6;bottom:5px;left:50%;width:70px;height:4px;transform:translateX(-50%);border-radius:5px;background:rgba(38,63,67,.18)}
+    .phone--dense .screen{padding:10px 11px 12px}.phone--dense .topbar{height:44px}.phone--dense .level-trigger{min-width:102px;height:42px;padding:4px 8px;gap:7px;border-radius:14px}.phone--dense .level-medallion{width:30px;height:30px;border-radius:10px;font-size:12px}.phone--dense .level-name{font-size:10px}.phone--dense .level-action{font-size:7px}.phone--dense .world-mark{gap:4px}.phone--dense .world-mark>.icon{width:19px;height:19px}.phone--dense .world-name strong{font-size:11px;letter-spacing:1px}.phone--dense .world-name small{font-size:6px;letter-spacing:1px}
+    .phone--dense .timer-row{height:51px;padding:2px 3px}.phone--dense .time-block{gap:6px}.phone--dense .time-orbit{width:30px;height:30px}.phone--dense .time-orbit>.icon{width:15px;height:15px}.phone--dense .time-kicker{font-size:7px;letter-spacing:.5px}.phone--dense .live-dot{width:4px;height:4px}.phone--dense .time-value{font-size:27px;letter-spacing:-.8px}.phone--dense .light-stats{gap:9px}.phone--dense .light-stat{min-width:29px;gap:2px}.phone--dense .light-stat+.light-stat:before{left:-5px;height:20px}.phone--dense .light-stat span{font-size:7px}.phone--dense .light-stat strong{font-size:10px}
+    .phone--dense .companion{height:52px;margin:2px 3px 5px;gap:6px}.phone--dense .pet-perch{width:52px;height:52px}.phone--dense .pet-image{width:52px;height:52px}.phone--dense .pet-spark{top:-1px;width:11px;height:11px}.phone--dense .speech{min-height:42px;padding:6px 9px;border-radius:14px 14px 14px 5px}.phone--dense .speech-name{font-size:7px}.phone--dense .speech-name:after{font-size:5px}.phone--dense .speech-text{margin-top:2px;font-size:10px;line-height:1.3}
+    .phone--dense .game-table{border-radius:20px;border-width:1px;box-shadow:0 4px 0 #B78C6B,0 9px 17px rgba(63,75,68,.18)}.phone--dense .game-table:before{bottom:-8px;height:14px}.phone--dense .table-caption{top:2px;font-size:6px;letter-spacing:1px}.phone--dense .table-caption>.icon{width:8px;height:8px}.phone--dense .table-safe{inset:15px 6px 14px;padding:3px 6px 12px;border-radius:13px}.phone--dense .table-safe:before{inset:4px;border-radius:9px}.phone--dense .table-corner{width:18px;height:18px}.phone--dense .card-grid{--grid-gap:4px}.phone--dense .memory-card{height:44px;aspect-ratio:auto;border-radius:8px}.phone--dense .memory-card:before{inset:2px;border-radius:5px}.phone--dense .memory-card.back:before{border-radius:5px}.phone--dense .card-back{width:67%;height:68%}.phone--dense .card-back:after{bottom:-2px;width:2px;height:2px;box-shadow:0 -23px 0 rgba(217,237,207,.7)}.phone--dense .match-badge{top:-3px;right:-2px;width:13px;height:13px;border-width:1px}.phone--dense .match-badge>.icon{width:8px;height:8px}.phone--dense .table-progress{bottom:3px;font-size:6px;gap:4px}.phone--dense .progress-pips{gap:2px}.phone--dense .progress-pips i{width:3px;height:3px}
+    .phone--dense .action-dock{height:52px;margin-top:9px;gap:8px}.phone--dense .hint-action{height:52px;padding:5px 11px;gap:8px;border-radius:17px;box-shadow:0 4px 0 #C77F45,0 7px 12px rgba(151,102,57,.18)}.phone--dense .hint-icon{width:34px;height:34px;border-radius:11px}.phone--dense .hint-icon>.icon{width:21px;height:21px}.phone--dense .hint-copy strong{font-size:13px}.phone--dense .hint-copy small{font-size:8px}.phone--dense .hint-charge{font-size:8px;padding:3px 5px}.phone--dense .reset-action{width:52px;height:52px;border-radius:16px}.phone--dense .reset-action>.icon{width:18px;height:18px}.phone--dense .reset-action span{font-size:7px}.phone--dense .home-indicator{bottom:4px;width:54px;height:3px}
+    .level-overlay{position:absolute;z-index:20;inset:0;padding:22px 11px 20px;background:rgba(28,57,55,.58);backdrop-filter:blur(3px)}.level-panel{position:relative;display:flex;width:100%;height:100%;padding:14px 13px 11px;flex-direction:column;border:2px solid #F0D4A1;border-radius:26px;background:radial-gradient(circle at 100% 0,rgba(183,166,213,.19),transparent 31%),linear-gradient(155deg,#FFFBEF,#E7F1E3);box-shadow:0 7px 0 #A77E63,0 20px 50px rgba(25,53,52,.32)}
+    .level-panel:before{content:"";position:absolute;inset:6px;border:1px solid rgba(122,150,119,.18);border-radius:19px;pointer-events:none}.dialog-heading{position:relative;display:flex;height:61px;flex:0 0 auto;align-items:flex-start;gap:8px}.dialog-title-wrap{min-width:0;flex:1}.dialog-eyebrow{display:flex;align-items:center;gap:5px;color:#6D917B;font-size:7px;font-weight:850;letter-spacing:1.4px}.dialog-eyebrow>.icon{width:11px;height:11px}.dialog-title{margin:3px 0 2px;color:#31554D;font-size:19px;line-height:1.1;letter-spacing:.5px}.dialog-progress{margin:0;color:#76887D;font-size:8px}.dialog-progress strong{color:#9B743E}
+    .dialog-close{display:grid;width:44px;height:44px;flex:0 0 auto;place-items:center;border:1px solid #DDE6D5;border-radius:15px;background:rgba(255,255,255,.7);color:#5F796D;box-shadow:0 3px 0 #C7D2BE}.dialog-close>.icon{width:19px;height:19px}.atlas-route{position:relative;height:15px;flex:0 0 auto;margin:0 5px 5px;border-top:1px dashed rgba(92,133,105,.32)}.atlas-route span{position:absolute;top:-4px;width:7px;height:7px;border:2px solid #EDF3E6;border-radius:50%;background:#7FA58C}.atlas-route span:nth-child(1){left:2%}.atlas-route span:nth-child(2){left:48%;background:#E8BD6E}.atlas-route span:nth-child(3){right:2%;background:#B9A8C9}
+    .level-grid{position:relative;display:grid;flex:1;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,minmax(44px,1fr));gap:7px}.level-option{position:relative;display:flex;min-width:44px;min-height:44px;padding:5px 7px;align-items:center;gap:7px;border:1px solid #CFDDC9;border-radius:12px;background:rgba(255,254,246,.78);box-shadow:0 2px 0 rgba(157,175,144,.32);color:#4C685C;text-align:left}.level-option.current{border-color:#E7C785;background:linear-gradient(135deg,#4F7969,#345D57);box-shadow:0 3px 0 #294C47;color:#FFF8E8}.level-option.locked{border-style:dashed;border-color:#BEC8BC;background:rgba(233,235,224,.68);box-shadow:none;color:#758176;opacity:.9}
+    .level-number{display:grid;width:29px;height:29px;flex:0 0 auto;place-items:center;border-radius:10px;background:#DFEDDC;color:#4F7B63;font-size:10px;font-weight:850}.current .level-number{background:#F1CC83;color:#4C543F}.locked .level-number{background:#E1E3DC;color:#92998F}.level-info{display:flex;min-width:0;flex:1;flex-direction:column;gap:2px}.level-info strong{font-size:10px;line-height:1.1;white-space:nowrap}.level-info small{font-size:8px;line-height:1.1;white-space:nowrap}.level-info .best{color:#9A7847}.current .level-info small{color:#DCE9D8}.current .level-info .best{color:#F5D795}.level-state{position:absolute;top:5px;right:5px;display:grid;width:11px;height:11px;place-items:center;color:#7D9C84}.level-state>.icon{width:10px;height:10px}.current .level-state{color:#F2D492}.locked .level-state{top:7px;right:6px;color:#92998F}
+    .dialog-footer{position:relative;display:flex;height:43px;flex:0 0 auto;margin-top:9px;padding:7px 9px 0;align-items:center;justify-content:space-between;gap:7px;border-top:1px solid rgba(102,135,106,.18)}.total-score{display:flex;align-items:center;gap:6px}.total-score>.icon{width:20px;height:20px;color:#C1944D}.total-copy{display:flex;flex-direction:column}.total-copy span{color:#7D8A7E;font-size:6px;letter-spacing:.5px}.total-copy strong{color:#516C5E;font-size:11px}.footer-rule{max-width:110px;color:#7B887E;font-size:7px;line-height:1.45;text-align:right}.dialog-home{bottom:6px;background:rgba(255,255,255,.45)}
+    @media(max-width:1120px){.scene-row{grid-template-columns:390px 320px}.scene-row .example:last-child{grid-column:2}.prototype-header{align-items:flex-start}.header-tags{max-width:280px}}
+    @media(max-width:780px){.prototype-header{display:block;padding:22px 18px}.header-tags{margin-top:14px;justify-content:flex-start}.scene-row{display:flex;padding:0 18px 28px;flex-direction:column;align-items:center;gap:28px}.scene-row .example{width:390px;max-width:100%}.scene-row .phone{margin:0 auto}.header-tag{font-size:9px}}
+    @media print{body{background:#E8EFEB}.prototype-header{padding-top:12px}.phone{box-shadow:none}}
+    .sky-island{position:absolute;right:-18px;bottom:94px;width:126px;height:92px;opacity:.2;transform:rotate(-4deg)}.phone--dense .sky-island{right:-28px;bottom:68px;width:104px;height:76px;opacity:.16}
+  </style>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-twin" viewBox="0 0 32 32"><path d="M15.5 16C8 16 4 11 5 5c7 0 11 4 10.5 11Z"/><path d="M16.5 16C17 9 21 5 27 5c1 6-3 11-10.5 11Z"/><path d="M16 26V13M10 25c4-2 8-2 12 0"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l3 2M9 3h6M12 3v2"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 32 32"><path d="M16 3c1 7 4 10 11 11-7 2-10 5-11 13-2-8-5-11-12-13 7-1 10-4 12-11Z"/><path d="M26 3v6M23 6h6"/></symbol>
+    <symbol id="icon-restart" viewBox="0 0 24 24"><path d="M5 8V3m0 5h5M5.5 8A8 8 0 1 1 4 15"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></symbol>
+    <symbol id="fruit-strawberry" viewBox="0 0 64 64"><path d="M17 22C12 34 23 52 32 56c10-4 21-23 16-34-8-6-23-6-31 0Z" fill="#ED6E72" stroke="#764F50" stroke-width="2.2"/><path d="M18 21c4-8 10-9 14-4 4-5 11-4 14 4-8 5-20 5-28 0Z" fill="#68AE78" stroke="#496F58" stroke-width="2"/><path d="M32 18v-7" stroke="#496F58" stroke-width="2.4" stroke-linecap="round"/><g fill="#FFE9B0"><ellipse cx="24" cy="31" rx="1.4" ry="2"/><ellipse cx="38" cy="29" rx="1.4" ry="2"/><ellipse cx="31" cy="40" rx="1.4" ry="2"/><ellipse cx="39" cy="43" rx="1.2" ry="1.8"/><ellipse cx="23" cy="43" rx="1.2" ry="1.8"/></g><path d="M19 27c1-3 3-5 5-6" stroke="#FFF" stroke-width="3" stroke-linecap="round" opacity=".55"/></symbol>
+    <symbol id="fruit-lemon" viewBox="0 0 64 64"><path d="M12 38c-3-9 7-23 19-25 12-3 23 5 22 15 0 11-12 24-25 24-8 0-14-7-16-14Z" fill="#F6D66B" stroke="#8B743E" stroke-width="2.2"/><path d="M35 14c2-8 10-10 17-7-1 8-8 12-17 7Z" fill="#75B784" stroke="#4F795B" stroke-width="2"/><path d="M17 36c0-7 5-13 11-16" stroke="#FFF7C9" stroke-width="4" stroke-linecap="round" opacity=".8"/><path d="m11 38-4 3M53 28l4-2" stroke="#8B743E" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="fruit-grapes" viewBox="0 0 64 64"><path d="M31 18c-1-7 2-11 7-14" stroke="#557557" stroke-width="3" stroke-linecap="round"/><path d="M33 13c5-8 13-7 18-3-3 8-11 10-18 3Z" fill="#7CB787" stroke="#50765A" stroke-width="2"/><g fill="#9B87BC" stroke="#665574" stroke-width="1.8"><circle cx="23" cy="26" r="8"/><circle cx="36" cy="24" r="8"/><circle cx="44" cy="35" r="8"/><circle cx="29" cy="37" r="8"/><circle cx="20" cy="43" r="7"/><circle cx="35" cy="48" r="8"/></g><g fill="#DDD2EC" opacity=".75"><circle cx="20" cy="23" r="2.2"/><circle cx="33" cy="21" r="2.2"/><circle cx="26" cy="34" r="2"/></g></symbol>
+    <symbol id="fruit-peach" viewBox="0 0 64 64"><path d="M32 20C17 9 7 25 13 40c5 13 15 16 19 17 5-1 15-5 20-18 5-15-6-29-20-19Z" fill="#F4A18F" stroke="#8E625D" stroke-width="2.2"/><path d="M32 21c5 10 4 23 0 34" fill="none" stroke="#D77F78" stroke-width="2" stroke-linecap="round"/><path d="M31 18c-1-8-7-11-14-9 0 8 6 13 14 9Z" fill="#79B686" stroke="#50765A" stroke-width="2"/><path d="M18 27c2-4 5-6 8-6" stroke="#FFD8C4" stroke-width="4" stroke-linecap="round" opacity=".8"/></symbol>
+    <symbol id="fruit-pear" viewBox="0 0 64 64"><path d="M34 16c-7-2-11 6-12 13-1 5-5 8-7 13-5 12 6 17 18 16 14 0 22-7 17-18-3-6-8-8-9-14-1-7-3-9-7-10Z" fill="#B9D876" stroke="#687944" stroke-width="2.2"/><path d="M34 17c0-6 2-10 5-13" stroke="#6D6345" stroke-width="3" stroke-linecap="round"/><path d="M36 13c4-7 11-7 16-4-2 7-9 10-16 4Z" fill="#74AE75" stroke="#507052" stroke-width="2"/><path d="M23 34c-3 4-4 8-2 12" stroke="#EDF5BA" stroke-width="4" stroke-linecap="round" opacity=".8"/><g fill="#819653"><circle cx="36" cy="35" r="1"/><circle cx="29" cy="46" r="1"/><circle cx="41" cy="45" r="1"/></g></symbol>
+    <symbol id="fruit-orange" viewBox="0 0 64 64"><circle cx="32" cy="35" r="21" fill="#F3AA59" stroke="#8C643D" stroke-width="2.2"/><path d="M32 15c0-6 2-9 5-12" stroke="#6B6844" stroke-width="3" stroke-linecap="round"/><path d="M34 13c4-8 12-8 18-4-3 8-10 11-18 4Z" fill="#6FAE78" stroke="#4E7454" stroke-width="2"/><path d="M19 29c2-5 5-8 9-9" stroke="#FFD79B" stroke-width="4" stroke-linecap="round" opacity=".85"/><g fill="#D88C47"><circle cx="41" cy="31" r="1"/><circle cx="35" cy="45" r="1"/><circle cx="24" cy="43" r="1"/></g></symbol>
+    <symbol id="fruit-watermelon" viewBox="0 0 64 64"><path d="M8 25c3 23 17 31 25 31s22-9 24-31Z" fill="#66AC78" stroke="#486E52" stroke-width="2.4"/><path d="M13 27c4 17 14 23 20 23s16-7 20-23Z" fill="#F3F0B5"/><path d="M17 27c4 13 11 19 16 19s13-6 16-19Z" fill="#ED7775"/><path d="M8 25h49" stroke="#486E52" stroke-width="2.4" stroke-linecap="round"/><g fill="#6A4E4C"><ellipse cx="26" cy="33" rx="1.4" ry="2.4"/><ellipse cx="39" cy="33" rx="1.4" ry="2.4"/><ellipse cx="33" cy="40" rx="1.3" ry="2.2"/></g></symbol>
+    <symbol id="fruit-kiwi" viewBox="0 0 64 64"><circle cx="32" cy="34" r="23" fill="#A88863" stroke="#665944" stroke-width="2.2"/><circle cx="32" cy="34" r="18" fill="#A9CB6B"/><circle cx="32" cy="34" r="6" fill="#EFF0BC"/><g fill="#536043"><ellipse cx="32" cy="22" rx="1.2" ry="2.2"/><ellipse cx="32" cy="46" rx="1.2" ry="2.2"/><ellipse cx="20" cy="34" rx="2.2" ry="1.2"/><ellipse cx="44" cy="34" rx="2.2" ry="1.2"/><ellipse cx="23" cy="25" rx="1.2" ry="2" transform="rotate(-45 23 25)"/><ellipse cx="41" cy="43" rx="1.2" ry="2" transform="rotate(-45 41 43)"/><ellipse cx="41" cy="25" rx="1.2" ry="2" transform="rotate(45 41 25)"/><ellipse cx="23" cy="43" rx="1.2" ry="2" transform="rotate(45 23 43)"/></g><path d="M18 24c3-5 7-7 11-8" stroke="#D9E9A0" stroke-width="3" stroke-linecap="round" opacity=".7"/></symbol>
+    <symbol id="fruit-cherries" viewBox="0 0 64 64"><path d="M18 38c3-17 12-24 21-29M45 39c-1-14-3-22-6-29" fill="none" stroke="#567553" stroke-width="2.8" stroke-linecap="round"/><path d="M36 13c3-8 11-10 18-7-1 8-9 12-18 7Z" fill="#75B27D" stroke="#4F7354" stroke-width="2"/><circle cx="19" cy="44" r="12" fill="#D95E69" stroke="#794D54" stroke-width="2.2"/><circle cx="44" cy="44" r="12" fill="#EA7074" stroke="#794D54" stroke-width="2.2"/><path d="M12 39c1-3 3-5 5-5M38 39c1-3 3-5 5-5" stroke="#FFC4BC" stroke-width="3" stroke-linecap="round" opacity=".8"/></symbol>
+    <symbol id="fruit-apple" viewBox="0 0 64 64"><path d="M32 20C20 10 9 21 12 37c3 15 13 21 20 18 8 3 18-4 20-19 2-15-9-25-20-16Z" fill="#E9786E" stroke="#81544F" stroke-width="2.2"/><path d="M32 20c-1-8 1-12 5-16" stroke="#665D44" stroke-width="3" stroke-linecap="round"/><path d="M34 14c4-8 12-9 18-5-2 8-10 12-18 5Z" fill="#75B27D" stroke="#4F7354" stroke-width="2"/><path d="M18 28c1-4 4-7 7-8" stroke="#FFC6AC" stroke-width="4" stroke-linecap="round" opacity=".8"/></symbol>
+  </defs></svg>
+  <header class="prototype-header">
+    <div><div class="header-kicker">MEMORY ISLES · GAME TABLE 01</div><h1>拾忆浮岛 · 宠物游戏桌</h1><p class="header-subtitle">一张桌、一位伙伴、一次记忆共鸣。完全离线视觉原型，非微信模拟器。</p></div>
+    <div class="header-tags"><span class="header-tag">原创蒲瞳</span><span class="header-tag">单屏自适应</span><span class="header-tag">三场景实渲</span></div>
+  </header>
+  <main class="scene-row">
+    <section class="example" aria-labelledby="scene-l4-title"><div class="example-heading"><span class="scene-index">01</span><div><h2 class="example-title" id="scene-l4-title">390×844 · L4 正式局面</h2><p class="example-note">时间聚焦 / 12 卡共鸣桌 / 蒲瞳陪伴</p></div></div><div class="phone phone--regular" id="scene-l4" data-scene="l4" aria-label="390乘844，第4关正式游戏画面"></div></section>
+    <section class="example" aria-labelledby="scene-l10-title"><div class="example-heading"><span class="scene-index">02</span><div><h2 class="example-title" id="scene-l10-title">320×568 · L10 三十卡</h2><p class="example-note">5 列 × 6 行 / 44px 卡面 / 失配鼓励</p></div></div><div class="phone phone--dense" id="scene-l10" data-scene="l10" aria-label="320乘568，第10关30张卡片完整同屏"></div></section>
+    <section class="example" aria-labelledby="scene-dialog-title"><div class="example-heading"><span class="scene-index">03</span><div><h2 class="example-title" id="scene-dialog-title">320×568 · 浮岛选关</h2><p class="example-note">10 关完整 / 2 列岛屿图鉴 / 锁关状态</p></div></div><div class="phone phone--dense" id="scene-dialog" data-scene="dialog" aria-label="320乘568，同主题选关弹层"><div class="level-overlay" role="dialog" aria-modal="true" aria-label="选择浮岛关卡，共10关，已解锁6关"><section class="level-panel"><header class="dialog-heading"><div class="dialog-title-wrap"><span class="dialog-eyebrow"><svg class="icon"><use href="#icon-twin"/></svg>FLOATING ATLAS</span><h2 class="dialog-title">选择一座浮岛</h2><p class="dialog-progress">已抵达 6 / 10 · <strong>总星光 1,860</strong></p></div><button class="dialog-close" type="button" aria-label="关闭选关弹层"><svg class="icon"><use href="#icon-close"/></svg></button></header><div class="atlas-route" aria-hidden="true"><span></span><span></span><span></span></div><div class="level-grid" data-levels role="radiogroup" aria-label="10个浮岛挑战关卡"></div><footer class="dialog-footer"><div class="total-score"><svg class="icon"><use href="#icon-star"/></svg><span class="total-copy"><span>ISLAND STARLIGHT</span><strong>1,860 星光</strong></span></div><span class="footer-rule">每座岛记录最佳成绩<br>通关后唤醒下一座浮岛</span></footer></section><i class="home-indicator dialog-home" aria-hidden="true"></i></div></div></section>
+  </main>
+  <template id="game-screen-template">
+    <div class="sky-decor" aria-hidden="true"><i class="sun"></i><i class="cloud cloud-a"></i><i class="cloud cloud-b"></i><i class="cloud cloud-c"></i><i class="sky-star star-a"></i><i class="sky-star star-b"></i><i class="sky-star star-c"></i><svg class="sky-island" viewBox="0 0 110 80"><path d="M15 35C20 15 87 11 96 34 74 47 35 49 15 35Z" fill="#A8CEB1"/><path d="M20 38c14 8 56 9 72-1-8 20-23 26-34 32-12-8-27-15-38-31Z" fill="#B79AA9"/><path d="M30 39c8 4 40 5 52 0-8 9-17 14-25 19-9-6-18-10-27-19Z" fill="#D3B8C4"/><path d="M7 57c20-8 35 7 52 2 18-5 28-2 43 5-28 11-70 10-95-7Z" fill="#FFF" opacity=".48"/></svg></div>
+    <div class="screen">
+      <header class="topbar">
+        <button class="level-trigger" type="button" aria-label="打开选关弹层"><span class="level-medallion" data-field="level">L4</span><span class="level-copy"><span class="level-name" data-field="levelName">萤光浮岛</span><span class="level-action">选择岛屿</span></span><svg class="icon"><use href="#icon-chevron"/></svg></button>
+        <div class="world-mark"><svg class="icon"><use href="#icon-twin"/></svg><span class="world-name"><strong>拾忆浮岛</strong><small>MEMORY ISLES</small></span></div>
+      </header>
+      <section class="timer-row" aria-label="本局时间与轻量状态">
+        <div class="time-block"><span class="time-orbit"><svg class="icon"><use href="#icon-clock"/></svg></span><div class="time-copy"><span class="time-kicker"><i class="live-dot"></i>剩余时间</span><strong class="time-value" data-field="time">00:58</strong></div></div>
+        <div class="light-stats"><div class="light-stat"><span>步数</span><strong data-field="moves">7 / 15</strong></div><div class="light-stat"><span>星光</span><strong data-field="score">325</strong></div><div class="light-stat combo"><span>连击</span><strong data-field="combo">×2</strong></div></div>
+      </section>
+      <section class="companion" aria-label="蒲瞳陪伴引导"><div class="pet-perch"><img class="pet-image" src="./putong-companion.svg" width="64" height="64" alt="正面漂浮的薄荷绿宠物蒲瞳"><svg class="icon pet-spark"><use href="#icon-spark"/></svg></div><div class="speech"><span class="speech-name">蒲瞳</span><p class="speech-text" data-field="guide">先翻你记得的那张，我会陪你找到共鸣。</p></div></section>
+      <section class="game-table" aria-label="记忆浮岛游戏桌"><span class="table-caption"><svg class="icon"><use href="#icon-twin"/></svg>MEMORY GROVE</span><div class="table-safe"><svg class="icon table-corner corner-a"><use href="#icon-twin"/></svg><svg class="icon table-corner corner-b"><use href="#icon-twin"/></svg><div class="card-grid" data-cards role="group" aria-label="记忆卡片"></div></div><div class="table-progress"><span data-field="progress">2 / 6 对共鸣</span><span class="progress-pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div></section>
+      <footer class="action-dock"><button class="hint-action" type="button" aria-label="蒲瞳提示，剩余1次，消耗50积分"><span class="hint-icon"><svg class="icon"><use href="#icon-spark"/></svg></span><span class="hint-copy"><strong>蒲瞳提示</strong><small>剩余 1 次 · 温柔照亮一对</small></span><span class="hint-charge">−50 星光</span></button><button class="reset-action" type="button" aria-label="重开本关"><svg class="icon"><use href="#icon-restart"/></svg><span>重开</span></button></footer>
+    </div><i class="home-indicator" aria-hidden="true"></i>
+  </template>
+  <script id="prototype-data" type="application/json">
+  {
+    "scenes": {
+      "l4": {
+        "level": 4, "levelName": "萤光浮岛", "rows": 3, "columns": 4, "count": 12,
+        "time": "00:58", "moves": "7 / 15", "score": "325", "combo": "×2",
+        "guide": "先翻你记得的那张，我会陪你找到共鸣。", "progress": "2 / 6 对共鸣",
+        "matched": {"0":"strawberry","5":"strawberry","2":"lemon","9":"lemon"},
+        "open": {"7":"peach"}, "mismatch": []
+      },
+      "l10": {
+        "level": 10, "levelName": "星雾浮岛", "rows": 6, "columns": 5, "count": 30,
+        "time": "01:36", "moves": "12 / 34", "score": "450", "combo": "×0",
+        "guide": "这两张不同，轮廓已经记住啦。", "progress": "2 / 15 对共鸣",
+        "matched": {"0":"strawberry","7":"strawberry","3":"grapes","12":"grapes"},
+        "open": {"9":"lemon","21":"pear"}, "mismatch": [9,21]
+      },
+      "dialog": {
+        "level": 6, "levelName": "云芽浮岛", "rows": 4, "columns": 5, "count": 20,
+        "time": "01:38", "moves": "12 / 25", "score": "450", "combo": "×2",
+        "guide": "每座浮岛，都藏着新的记忆。", "progress": "2 / 10 对共鸣",
+        "matched": {"0":"orange","6":"orange","4":"watermelon","14":"watermelon"},
+        "open": {}, "mismatch": []
+      }
+    },
+    "levels": [
+      {"level":1,"name":"初芽岛","pairs":2,"seconds":30,"best":"320","record":"4步 · 00:18","unlocked":true},
+      {"level":2,"name":"风铃岛","pairs":3,"seconds":40,"best":"280","record":"5步 · 00:24","unlocked":true},
+      {"level":3,"name":"溪流岛","pairs":4,"seconds":50,"best":"160","record":"6步 · 00:31","unlocked":true},
+      {"level":4,"name":"萤光岛","pairs":6,"seconds":70,"best":"240","record":"9步 · 00:46","unlocked":true},
+      {"level":5,"name":"蜜语岛","pairs":8,"seconds":90,"best":"300","record":"12步 · 01:02","unlocked":true},
+      {"level":6,"name":"云芽岛","pairs":10,"seconds":110,"best":"560","record":"15步 · 01:20","unlocked":true},
+      {"level":7,"name":"月桂岛","pairs":10,"seconds":100,"best":"暂无","record":"尚未抵达","unlocked":false},
+      {"level":8,"name":"彩虹岛","pairs":12,"seconds":130,"best":"暂无","record":"尚未抵达","unlocked":false},
+      {"level":9,"name":"梦境岛","pairs":15,"seconds":160,"best":"暂无","record":"尚未抵达","unlocked":false},
+      {"level":10,"name":"星雾岛","pairs":15,"seconds":145,"best":"暂无","record":"尚未抵达","unlocked":false}
+    ]
+  }
+  </script>
+  <script>
+    (() => {
+      const data = JSON.parse(document.getElementById('prototype-data').textContent);
+      const template = document.getElementById('game-screen-template');
+      const fruitNames = {strawberry:'草莓',lemon:'柠檬',grapes:'葡萄',peach:'桃子',pear:'梨',orange:'橙子',watermelon:'西瓜',kiwi:'猕猴桃',cherries:'樱桃',apple:'苹果'};
+      const icon = (name, className = 'icon') => `<svg class="${className}" aria-hidden="true"><use href="#${name}"/></svg>`;
+      for (const phone of document.querySelectorAll('[data-scene]')) {
+        const config = data.scenes[phone.dataset.scene];
+        phone.prepend(template.content.cloneNode(true));
+        for (const [field, value] of Object.entries({level:`L${config.level}`,levelName:config.levelName,time:config.time,moves:config.moves,score:config.score,combo:config.combo,guide:config.guide,progress:config.progress})) {
+          const node = phone.querySelector(`[data-field="${field}"]`);
+          if (node) node.textContent = value;
+        }
+        const grid = phone.querySelector('[data-cards]');
+        grid.style.setProperty('--columns', config.columns);
+        grid.dataset.rows = config.rows;
+        grid.dataset.count = config.count;
+        grid.setAttribute('aria-label', `第${config.level}关，${config.count}张记忆卡片，${config.rows}行${config.columns}列`);
+        for (let index = 0; index < config.count; index += 1) {
+          const matched = Object.prototype.hasOwnProperty.call(config.matched, index);
+          const opened = Object.prototype.hasOwnProperty.call(config.open, index);
+          const fruit = matched ? config.matched[index] : config.open[index];
+          const mismatch = config.mismatch.includes(index);
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = `memory-card ${matched ? 'matched' : opened ? mismatch ? 'mismatch' : 'selected' : 'back'}`;
+          card.dataset.card = String(index + 1);
+          card.setAttribute('aria-label', `第${index + 1}张卡片，${matched ? `已匹配${fruitNames[fruit]}` : opened ? `已翻开${fruitNames[fruit]}` : '未翻开，双生纹卡背'}`);
+          if (matched || opened) {
+            card.innerHTML = `<svg class="card-fruit" viewBox="0 0 64 64" aria-hidden="true"><use href="#fruit-${fruit}"/></svg>${matched ? `<span class="match-badge">${icon('icon-check')}</span>` : ''}`;
+          } else {
+            card.innerHTML = `<span class="card-back">${icon('icon-twin')}</span>`;
+          }
+          grid.appendChild(card);
+        }
+      }
+      const levelGrid = document.querySelector('[data-levels]');
+      for (const level of data.levels) {
+        const button = document.createElement('button');
+        const locked = !level.unlocked;
+        const current = level.level === 6;
+        button.type = 'button';
+        button.className = `level-option${current ? ' current' : ''}${locked ? ' locked' : ''}`;
+        button.dataset.level = String(level.level);
+        button.title = `L${level.level} ${level.name}`;
+        button.setAttribute('role', 'radio');
+        button.setAttribute('aria-checked', String(current));
+        button.setAttribute('aria-disabled', String(locked));
+        button.setAttribute('aria-label', `第${level.level}关${level.name}，${level.pairs}对，限时${level.seconds}秒，${locked ? '未解锁' : `最高分${level.best}，最佳${level.record}`}`);
+        button.innerHTML = `<span class="level-number">L${level.level}</span><span class="level-info"><strong>${level.pairs} 对 · ${level.seconds}秒</strong><small class="${locked ? '' : 'best'}">${locked ? '通关前一岛唤醒' : `★ ${level.best} · ${level.record.split(' · ')[0]}`}</small></span><span class="level-state">${icon(locked ? 'icon-lock' : current ? 'icon-twin' : 'icon-star')}</span>`;
+        levelGrid.appendChild(button);
+      }
+      document.documentElement.dataset.prototypeReady = 'true';
+    })();
+  </script>
+</body>
+</html>

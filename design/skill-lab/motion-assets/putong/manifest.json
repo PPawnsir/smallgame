@@ -1,0 +1,241 @@
+{
+  "schema": "memory-match.putong.motion-assets.v1",
+  "pet": "putong",
+  "petMotion": "leaf-gaze",
+  "boardTheme": "leaf-scan",
+  "source_policy": "程序化原创矢量几何（固定种子确定性生成）；零外部素材、零网络下载；SVG 与 PNG 出自同一几何模型",
+  "render": {
+    "rasterizer": "pure-node scanline fill + 4x supersampling (premultiplied alpha)",
+    "png": "RGBA8 / zlib deflate / filter 0",
+    "supersample": 4
+  },
+  "embed_hint": "build.mjs 内嵌时读取本目录 *.png 以 base64 data URI 注入；*.svg 为同几何矢量源，供重编辑或再栅格化",
+  "generator": "generate.mjs",
+  "generator_sha256": "0f54db42d21ca31ce0a7119ea14020f0280a4048a5c502ad75d849ce40491239",
+  "assets": {
+    "leaf-gaze-stage-1.png": {
+      "width": 256,
+      "height": 256,
+      "bytes": 2777,
+      "sha256": "fafc31f58f9bb0ec0e28158ab6d325dee00cabe40f919c9e5b61ceec9d6dcd45",
+      "kind": "png",
+      "role": "leaf-gaze"
+    },
+    "leaf-gaze-stage-1.svg": {
+      "width": 256,
+      "height": 256,
+      "bytes": 30839,
+      "sha256": "0f0f13784e314164f523222f6eab3f94ea76358a8d7e5dd4ea19aa14d21c8115",
+      "kind": "svg",
+      "role": "leaf-gaze"
+    },
+    "leaf-gaze-stage-2.png": {
+      "width": 256,
+      "height": 256,
+      "bytes": 6706,
+      "sha256": "cd27e576f5eb394a7baf31ec02b3d884a4e8b005a109a0ec885eda1c4ed3fd4d",
+      "kind": "png",
+      "role": "leaf-gaze"
+    },
+    "leaf-gaze-stage-2.svg": {
+      "width": 256,
+      "height": 256,
+      "bytes": 90031,
+      "sha256": "26b66e01eb9d249a66bfe5da50a5a629a88c40a86366386dd66ce8820b247223",
+      "kind": "svg",
+      "role": "leaf-gaze"
+    },
+    "leaf-gaze-stage-3.png": {
+      "width": 256,
+      "height": 256,
+      "bytes": 10662,
+      "sha256": "41827cd400602bd591914f76d79e30b5cc5478fbda1799ebd07080dc39e96c0b",
+      "kind": "png",
+      "role": "leaf-gaze"
+    },
+    "leaf-gaze-stage-3.svg": {
+      "width": 256,
+      "height": 256,
+      "bytes": 171459,
+      "sha256": "a24b3f889c614ec42f6e82c37ba4e2bfcef1082c96006782bc59afd2b3b9845b",
+      "kind": "svg",
+      "role": "leaf-gaze"
+    },
+    "leaf-scan-stage-1.png": {
+      "width": 192,
+      "height": 256,
+      "bytes": 2277,
+      "sha256": "9366941232070c0a04d32fa1d21810497106e3518d0db0971633b4ad244280cd",
+      "kind": "png",
+      "role": "leaf-scan"
+    },
+    "leaf-scan-stage-1.svg": {
+      "width": 192,
+      "height": 256,
+      "bytes": 12167,
+      "sha256": "4b56d7966fd9f004e444ddff84176ed8b5ef50654cf624c5172c9a85d01fa172",
+      "kind": "svg",
+      "role": "leaf-scan"
+    },
+    "leaf-scan-stage-2.png": {
+      "width": 192,
+      "height": 256,
+      "bytes": 3668,
+      "sha256": "88dfe93446af9af1ea1caf586d181838cd6cb8580d873c4068336afbe6059ad2",
+      "kind": "png",
+      "role": "leaf-scan"
+    },
+    "leaf-scan-stage-2.svg": {
+      "width": 192,
+      "height": 256,
+      "bytes": 36627,
+      "sha256": "00034455da85c44740296234993f1ac87040378d297f5f471f6706edf237f8ec",
+      "kind": "svg",
+      "role": "leaf-scan"
+    },
+    "leaf-scan-stage-3.png": {
+      "width": 192,
+      "height": 256,
+      "bytes": 5990,
+      "sha256": "d5af81578b4ac16650d840d7cdf95c79078fe4e4bf4ec1b236f314c5c3c8d07a",
+      "kind": "png",
+      "role": "leaf-scan"
+    },
+    "leaf-scan-stage-3.svg": {
+      "width": 192,
+      "height": 256,
+      "bytes": 82940,
+      "sha256": "0e6a1e49da788c7851e3f19f04c45b63a6db0d402da478bc6b96252dbf4156e0",
+      "kind": "svg",
+      "role": "leaf-scan"
+    },
+    "leaf-print.png": {
+      "width": 192,
+      "height": 256,
+      "bytes": 5182,
+      "sha256": "77b008ab57a938ce3a21d59507198aa70d74b21454ca6802dec79ac3a3439822",
+      "kind": "png",
+      "role": "leaf-scan-final"
+    },
+    "leaf-print.svg": {
+      "width": 192,
+      "height": 256,
+      "bytes": 9526,
+      "sha256": "782c59f51499b39aaede1c501160ed35dc037d866d4ded55d9e4482700f0ae1d",
+      "kind": "svg",
+      "role": "leaf-scan-final"
+    }
+  },
+  "sequences": {
+    "leaf-gaze": {
+      "role": "petMotion",
+      "canvas": {
+        "width": 256,
+        "height": 256
+      },
+      "total_ms": 1500,
+      "loop": false,
+      "align": "以宠物节点为中心覆盖；中心 r=60 圆内保持透明，留出蒲瞳本体",
+      "stage_count": 3,
+      "stages": [
+        {
+          "id": "leaf-gaze-stage-1",
+          "file": "leaf-gaze-stage-1.png",
+          "svg": "leaf-gaze-stage-1.svg",
+          "durationRatio": 0.2,
+          "opacity": 0.92,
+          "note": "萌芽：两株短枝自宠物左右探出，嫩叶初展，卷须轻探",
+          "width": 256,
+          "height": 256,
+          "png_bytes": 2777,
+          "shape_count": 120
+        },
+        {
+          "id": "leaf-gaze-stage-2",
+          "file": "leaf-gaze-stage-2.png",
+          "svg": "leaf-gaze-stage-2.svg",
+          "durationRatio": 0.32,
+          "opacity": 0.96,
+          "note": "抽条：枝桠攀高分出侧杈，多层叶簇渐成，卷须成螺",
+          "width": 256,
+          "height": 256,
+          "png_bytes": 6706,
+          "shape_count": 374
+        },
+        {
+          "id": "leaf-gaze-stage-3",
+          "file": "leaf-gaze-stage-3.png",
+          "svg": "leaf-gaze-stage-3.svg",
+          "durationRatio": 0.48,
+          "opacity": 1,
+          "note": "成荫：枝桠绕过顶端合抱成环，叶簇最盛，宠物居中透出",
+          "width": 256,
+          "height": 256,
+          "png_bytes": 10662,
+          "shape_count": 732
+        }
+      ]
+    },
+    "leaf-scan": {
+      "role": "boardTheme",
+      "canvas": {
+        "width": 192,
+        "height": 256
+      },
+      "total_ms": 1800,
+      "loop": false,
+      "align": "铺满候选卡四周；卡心矩形 (52,68)-(140,186) 保持透明，卡片文字与图案始终可读",
+      "stage_count": 3,
+      "stages": [
+        {
+          "id": "leaf-scan-stage-1",
+          "file": "leaf-scan-stage-1.png",
+          "svg": "leaf-scan-stage-1.svg",
+          "durationRatio": 0.18,
+          "opacity": 0.9,
+          "note": "入帧：藤蔓自卡底钻入，贴边攀出第一道弯",
+          "width": 192,
+          "height": 256,
+          "png_bytes": 2277,
+          "shape_count": 44
+        },
+        {
+          "id": "leaf-scan-stage-2",
+          "file": "leaf-scan-stage-2.png",
+          "svg": "leaf-scan-stage-2.svg",
+          "durationRatio": 0.28,
+          "opacity": 0.95,
+          "note": "缠边：藤蔓绕左缘上行翻过顶角，叶芽沿线绽开",
+          "width": 192,
+          "height": 256,
+          "png_bytes": 3668,
+          "shape_count": 163
+        },
+        {
+          "id": "leaf-scan-stage-3",
+          "file": "leaf-scan-stage-3.png",
+          "svg": "leaf-scan-stage-3.svg",
+          "durationRatio": 0.3,
+          "opacity": 1,
+          "note": "满缠：藤蔓合拢整圈边框，卡心始终透亮可读",
+          "width": 192,
+          "height": 256,
+          "png_bytes": 5990,
+          "shape_count": 371
+        }
+      ],
+      "final": {
+        "id": "leaf-print",
+        "file": "leaf-print.png",
+        "svg": "leaf-print.svg",
+        "durationRatio": 0.24,
+        "opacity": 0.9,
+        "note": "退去：藤蔓隐没，沿线留下半透明叶印，卡片恢复可读",
+        "width": 192,
+        "height": 256,
+        "png_bytes": 5182,
+        "shape_count": 48
+      }
+    }
+  }
+}

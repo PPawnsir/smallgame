@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>浮岛动态背景 · 离线预览（D 卡）</title>
+<style>
+  body { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; margin: 0; background: #F6F4F9; color: #344A52; }
+  header { padding: 14px 20px 6px; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .sub { font-size: 12px; color: #75708A; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding: 10px 20px; background: #fff; border-top: 1px solid #DED8E9; border-bottom: 1px solid #DED8E9; }
+  .controls label { font-size: 12px; color: #55756D; display: flex; align-items: center; gap: 6px; }
+  .controls select, .controls input[type=number] { font-size: 13px; padding: 3px 6px; }
+  .controls button { font-size: 13px; padding: 5px 14px; border: 0; border-radius: 6px; background: #55B698; color: #fff; font-weight: 700; cursor: pointer; }
+  .controls button.paused { background: #C77F45; }
+  #time-slider { width: 260px; }
+  #status { font-size: 12px; font-weight: 700; color: #55B698; min-width: 200px; }
+  .stage { display: flex; flex-wrap: wrap; gap: 18px; padding: 16px 20px 28px; align-items: flex-start; }
+  .panel { background: #fff; border: 1px solid #DED8E9; border-radius: 10px; padding: 12px; }
+  .panel h2 { font-size: 14px; margin: 0 0 4px; }
+  .panel .note { font-size: 11px; color: #75708A; margin: 0 0 8px; max-width: 340px; }
+  canvas { display: block; border: 1px solid #DED8E9; border-radius: 6px; height: 66vh; width: auto; background: #fff; }
+  img.static-png { display: block; border: 1px solid #DED8E9; border-radius: 6px; height: 66vh; width: auto; }
+  .legend { font-size: 11px; color: #75708A; padding: 0 20px 24px; max-width: 900px; line-height: 1.7; }
+  .legend b { color: #344A52; }
+</style>
+</head>
+<body>
+<header>
+  <h1>动态背景 · 离线预览（D 卡图集 + 三主题精修 scene-theme）</h1>
+  <div class="sub">三主题精修（浮岛晨光 / 薄荷林地 / 星夜营地）为 scene-theme.ts 富渲染的预览镜像：渐变/贝塞尔/弧线/多层地标，seed=20261121 与 environment.js 同源；下方另有动态 environment.js 纯计算 vs 静态合成对照。</div>
+  <div class="sub" id="meta-line">seed — · 视口 390×844 / 320×568 · 安全区叠加 · 播放/暂停 · 速度/时间 · reducedMotion · 全本地引用（layers.png / static.png / preview-data.js）</div>
+</header>
+<div class="controls">
+  <label>视口
+    <select id="viewport-select">
+      <option value="0">390×844</option>
+      <option value="1">320×568</option>
+    </select>
+  </label>
+  <button id="play-btn" class="paused">▶ 播放</button>
+  <label>速度
+    <select id="speed-select">
+      <option value="0.25">×0.25</option>
+      <option value="0.5">×0.5</option>
+      <option value="1" selected>×1</option>
+      <option value="2">×2</option>
+    </select>
+  </label>
+  <label>时间 <input type="range" id="time-slider" min="0" max="120000" step="100" value="0"></label>
+  <label>ms <input type="number" id="time-number" min="0" max="120000" step="100" value="0" style="width:90px"></label>
+  <label><input type="checkbox" id="safe-check" checked> 安全区叠加</label>
+  <label><input type="checkbox" id="reduced-check"> reducedMotion（静态）</label>
+  <span id="status">加载中…</span>
+</div>
+<div class="stage">
+  <div class="panel">
+    <h2>动态 · environment.js 纯计算</h2>
+    <p class="note">云雾漂移 / 光斑呼吸 / 漂浮叶路径·旋转·透明度，全部由固定种子 + 时间计算；勾选 reducedMotion 后所有运动量为零（回到 t=0 基准位）。</p>
+    <canvas id="dynamic-canvas" width="390" height="844"></canvas>
+  </div>
+  <div class="panel">
+    <h2>静态 · reducedMotion 基准（t=0）</h2>
+    <p class="note">与左图同源同种子：动态版取 t=0 即本图；reducedMotion 用户看到的就是它（运行时可改用 static.svg / static.png）。</p>
+    <canvas id="static-canvas" width="390" height="844"></canvas>
+  </div>
+  <div class="panel">
+    <h2>静态产物 · static.png（390×844）</h2>
+    <p class="note">generate.mjs 的静态合成版位图（非 GIF）；320×568 视口证据见 proof.svg 面板 C。</p>
+    <img class="static-png" id="static-image" src="static.png" alt="静态合成版 static.png">
+  </div>
+</div>
+<div class="controls">
+  <span style="font-weight:700;font-size:13px;color:#344A52;">三主题精修预览（scene-theme 富渲染 · seed=20261121）</span>
+  <button id="theme-play-btn" class="paused">▶ 播放三主题</button>
+  <label><input type="checkbox" id="theme-reduced-check"> 三主题 reducedMotion（静态终态 t=0）</label>
+  <label><input type="checkbox" id="theme-safe-check" checked> 三主题安全区叠加</label>
+  <span id="theme-status">加载中…</span>
+</div>
+<div class="stage">
+  <div class="panel">
+    <h2>浮岛晨光 floating-island</h2>
+    <p class="note">晨空渐变 + 太阳光晕 + 三层浮岛（草穹顶/倒锥岩底/垂藤/近岛小树）+ 云带 + 光尘 + 漂浮叶。</p>
+    <canvas id="theme-canvas-floating-island" width="390" height="844"></canvas>
+  </div>
+  <div class="panel">
+    <h2>薄荷林地 mint-forest</h2>
+    <p class="note">远景双排林线 + 中景树干林冠（摆动）+ 雾带 + 透光 + 萤火 + 前景叶 + 地面薄暮。</p>
+    <canvas id="theme-canvas-mint-forest" width="390" height="844"></canvas>
+  </div>
+  <div class="panel">
+    <h2>星夜营地 starry-camp</h2>
+    <p class="note">星空渐变 + 月亮/星带 + 远山雪线 + 帐篷 + 篝火（木柴/火焰/火星/轻烟）。</p>
+    <canvas id="theme-canvas-starry-camp" width="390" height="844"></canvas>
+  </div>
+</div>
+<div class="legend">
+  <b>安全区：</b>红色虚线框 = 棋盘区（board）与文字区（text）；高对比漂浮叶/火星的有效透明度 ≥ 0.35 时禁入，云雾/光斑/萤火/星点为低对比粒子允许掠过，稳定底板保证棋盘/文字对比。<br>
+  <b>三主题精修：</b>与生产 scene-theme.ts 富渲染同源（同 seed/循环/几何公式），reducedMotion 勾选即同一渲染源的 t=0 静态终态；运行时富渲染由 Canvas 直绘，宿主缺渐变/路径 API 时降级为剪影简笔。<br>
+  <b>离线纪律：</b>本页不访问任何网络；图集 layers.png 经 sourceRect 裁切绘制，manifest 循环时长/easing 见 preview-data.js。<br>
+  <b>验收：</b>node apps/memory-match/design/canvas-assets/background/generate.mjs &amp;&amp; node --test apps/memory-match/design/canvas-assets/background/*.test.mjs
+</div>
+<script src="preview-data.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

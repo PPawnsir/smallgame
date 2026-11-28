@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
+  <title id="title">蒲瞳待机与区域凝视关键动作</title>
+  <desc id="desc">三帧漂浮待机与三种区域凝视视觉稿，以原创双芽括域和记忆种籽表示二至四个候选范围，不包含游戏逻辑。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF7FF"/><stop offset=".55" stop-color="#F0F5FF"/><stop offset="1" stop-color="#ECF8F3"/></linearGradient>
+    <linearGradient id="mint-body" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="leaf-purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <radialGradient id="ground-shadow"><stop stop-color="#756A91" stop-opacity=".2"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.name{font-size:24px;font-weight:700}.note{font-size:15px;fill:#756E86}.tag{font-size:13px;fill:#55756D;letter-spacing:1px}.panel{fill:#FFFFFF;stroke:#DED8E9;stroke-width:2}.motion{fill:none;stroke:#9B8EB6;stroke-width:3;stroke-linecap:round;stroke-dasharray:5 8}.sight{fill:none;stroke:#55B698;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:3 8;opacity:.65}
+    </style>
+    <g id="action-master-ears">
+      <path d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#leaf-purple)" class="outline"/><path d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#leaf-purple)" class="outline"/>
+      <path d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/><path d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/><path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="action-master-body">
+      <path d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#ground-shadow)"/><path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/>
+      <g data-layer="hover-feet"><path d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/><path d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g>
+      <g data-layer="body-shell"><path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#mint-body)" class="outline"/><path d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/><path d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/></g>
+      <g data-layer="lighting"><path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".58"/></g>
+    </g>
+    <g id="action-twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    <g id="action-face-idle">
+      <path data-feature="brows" d="M94 215C102 209 113 208 121 212M179 211C188 207 199 209 205 215" class="detail" stroke="#58766F"/>
+      <g data-feature="eyes" class="ink"><path d="M108 227C96 227 90 240 93 254C96 270 108 277 119 268C130 259 128 241 120 232C117 229 113 227 108 227Z"/><path d="M190 226C178 226 172 239 174 253C176 269 188 277 200 269C212 261 211 242 203 232C200 228 195 226 190 226Z"/></g>
+      <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M102 235C97 236 96 243 100 246C105 249 111 245 110 240C109 236 106 234 102 235Z"/><path data-highlight="comma" d="M115 249C120 247 124 251 122 256C121 260 117 263 113 262C116 259 117 256 115 254C112 253 112 250 115 249Z"/><path data-highlight="round" d="M184 234C179 235 178 242 182 245C187 248 193 244 192 239C191 235 188 233 184 234Z"/><path data-highlight="comma" d="M197 248C202 246 206 250 204 255C203 259 199 262 195 261C198 258 199 255 197 253C194 252 194 249 197 248Z"/></g>
+      <path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-feature="nose-mouth" d="M153 285V290M153 290C148 298 139 296 137 291M153 290C158 298 168 297 171 291" class="detail" stroke="#344A52"/>
+    </g>
+    <g id="action-face-gaze">
+      <path data-feature="brows" d="M96 213C105 208 115 208 123 212M181 210C190 206 200 208 207 213" class="detail" stroke="#58766F"/>
+      <g data-feature="eyes" class="ink"><path d="M113 227C101 227 95 240 98 254C101 270 113 277 124 268C135 259 133 241 125 232C122 229 118 227 113 227Z"/><path d="M195 226C183 226 177 239 179 253C181 269 193 277 205 269C217 261 216 242 208 232C205 228 200 226 195 226Z"/></g>
+      <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M107 235C102 236 101 243 105 246C110 249 116 245 115 240C114 236 111 234 107 235Z"/><path data-highlight="comma" d="M120 249C125 247 129 251 127 256C126 260 122 263 118 262C121 259 122 256 120 254C117 253 117 250 120 249Z"/><path data-highlight="round" d="M189 234C184 235 183 242 187 245C192 248 198 244 197 239C196 235 193 233 189 234Z"/><path data-highlight="comma" d="M202 248C207 246 211 250 209 255C208 259 204 262 200 261C203 258 204 255 202 253C199 252 199 249 202 248Z"/></g>
+      <path d="M153 278C157 274 163 275 166 279C164 285 157 287 153 282Z" fill="#81739F"/><path data-feature="nose-mouth" d="M159 285V290M159 290C154 297 147 296 144 292M159 290C164 297 172 296 175 291" class="detail" stroke="#344A52"/>
+    </g>
+    <g id="memory-seed"><path d="M0-20C17-18 24-3 15 12C8 25-10 24-17 11C-25-4-15-19 0-20Z" fill="#DDF7EA" stroke="#344A52" stroke-width="3"/><path d="M-7-6C0-12 10-7 9 2C8 9 1 13-5 9" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="gaze-range-symbol"><path d="M-20-40C-50-29-57 18-26 42M20-40C50-29 57 18 26 42" fill="none" stroke="#81739F" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 7"/><path data-bud="left" d="M-2-40C-15-41-23-51-20-62C-8-60-1-52 0-43Z" fill="#55B698" stroke="#344A52" stroke-width="2.5"/><path data-bud="right" d="M3-42C5-54 14-62 25-60C25-49 16-41 4-38Z" fill="#8D7AAF" stroke="#344A52" stroke-width="2.5"/><path d="M-19 49C-6 55 7 55 20 49" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round"/></g>
+    <!-- ACTION_CORE -->
+  </defs>
+  <g id="background"><path d="M0 0H1600V1180H0Z" fill="url(#paper)"/></g>
+  <g id="heading" class="label"><text x="56" y="48" font-size="15" letter-spacing="5">PU TONG / KEY POSES</text><text x="56" y="91" font-size="34" font-weight="700">待机呼吸 · 区域凝视</text><text x="1544" y="82" text-anchor="end" class="note">动作分组源稿 / 仅视觉符号，不接游戏逻辑</text></g>
+  <g id="action-panels"><path class="panel" d="M66 140H534Q550 140 550 156V604Q550 620 534 620H66Q50 620 50 604V156Q50 140 66 140Z"/><path class="panel" d="M566 140H1034Q1050 140 1050 156V604Q1050 620 1034 620H566Q550 620 550 604V156Q550 140 566 140Z"/><path class="panel" d="M1066 140H1534Q1550 140 1550 156V604Q1550 620 1534 620H1066Q1050 620 1050 604V156Q1050 140 1066 140Z"/><path class="panel" d="M66 650H534Q550 650 550 666V1114Q550 1130 534 1130H66Q50 1130 50 1114V666Q50 650 66 650Z"/><path class="panel" d="M566 650H1034Q1050 650 1050 666V1114Q1050 1130 1034 1130H566Q550 1130 550 1114V666Q550 650 566 650Z"/><path class="panel" d="M1066 650H1534Q1550 650 1550 666V1114Q1550 1130 1534 1130H1066Q1050 1130 1050 1114V666Q1050 650 1066 650Z"/></g>
+  <g id="idle-inhale" data-action-group="idle" data-keyframe="inhale" class="label">
+    <text x="82" y="178" class="name">待机 01 · 轻吸</text><text x="82" y="204" class="tag">IDLE / 基线悬浮</text>
+    <g transform="translate(85 270) scale(.58)"><g data-layer="body"><use href="#action-master-body"/></g><g data-layer="ears" transform="rotate(-2 150 140)"><use href="#action-master-ears"/></g><g data-layer="facial-features"><use href="#action-face-idle"/></g><g data-feature="twin-sprout"><use href="#action-twin-sprout"/></g></g>
+    <g data-layer="motion-guides"><path class="motion" d="M342 333C366 313 391 313 414 333M365 363C388 347 414 348 437 365"/><path d="M458 302C466 313 467 326 461 337" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round"/></g>
+    <text x="342" y="410" class="note">身体基线 0</text><text x="342" y="438" class="note">叶耳回落 · 眼神平视</text><text x="300" y="590" text-anchor="middle" class="note">从安静陪伴开始，呼吸幅度轻。</text>
+  </g>
+  <g id="idle-float" data-action-group="idle" data-keyframe="float" class="label">
+    <text x="582" y="178" class="name">待机 02 · 上浮</text><text x="582" y="204" class="tag">IDLE / 共鸣峰值</text>
+    <g transform="translate(585 250) scale(.6)"><g data-layer="body"><use href="#action-master-body"/></g><g data-layer="ears" transform="rotate(3 150 140)"><use href="#action-master-ears"/></g><g data-layer="facial-features"><use href="#action-face-idle"/></g><g data-feature="twin-sprout"><use href="#action-twin-sprout"/></g></g>
+    <g data-layer="motion-guides"><path class="motion" d="M842 348C866 322 892 310 918 309M866 383C893 356 919 345 946 346"/><path d="M966 329V283M966 283L956 295M966 283L976 295" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="842" y="410" class="note">身体上浮 12</text><text x="842" y="438" class="note">双叶展开 · 阴影减弱</text><text x="800" y="590" text-anchor="middle" class="note">短距漂浮，不添加骨骼或腿部动作。</text>
+  </g>
+  <g id="idle-exhale" data-action-group="idle" data-keyframe="exhale" class="label">
+    <text x="1082" y="178" class="name">待机 03 · 轻呼</text><text x="1082" y="204" class="tag">IDLE / 回到基线</text>
+    <g transform="translate(1085 275) scale(.575)"><g data-layer="body"><use href="#action-master-body"/></g><g data-layer="ears" transform="rotate(1 150 140)"><use href="#action-master-ears"/></g><g data-layer="facial-features"><use href="#action-face-idle"/></g><g data-feature="twin-sprout"><use href="#action-twin-sprout"/></g></g>
+    <g data-layer="motion-guides"><path class="motion" d="M1342 309C1366 329 1391 331 1415 315M1365 346C1391 363 1416 361 1438 343"/><path d="M1466 286V332M1466 332L1456 320M1466 332L1476 320" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="1342" y="410" class="note">身体回落 5</text><text x="1342" y="438" class="note">叶耳放松 · 阴影恢复</text><text x="1300" y="590" text-anchor="middle" class="note">三帧首尾可循环，情绪始终平稳。</text>
+  </g>
+  <g id="gaze-two" data-action-group="regional-gaze" data-keyframe="near-pair" data-candidate-count="2" class="label">
+    <text x="82" y="688" class="name">区域凝视 · 双候选</text><text x="82" y="714" class="tag">GAZE / 近距双芽括域</text>
+    <path class="sight" d="M219 954C266 924 303 884 350 850M219 954C292 954 360 955 440 955"/>
+    <g transform="translate(85 815) scale(.55) rotate(3 150 250)"><g data-layer="body"><use href="#action-master-body"/></g><g data-layer="ears" transform="rotate(4 150 140)"><use href="#action-master-ears"/></g><g data-layer="facial-features"><use href="#action-face-gaze"/></g><g data-feature="twin-sprout"><use href="#action-twin-sprout"/></g></g>
+    <g id="gaze-two-ranges" data-layer="candidate-ranges"><g data-candidate-range="A" transform="translate(350 850) scale(.75)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g><g data-candidate-range="B" transform="translate(440 955) scale(.75)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g></g>
+    <text x="330" y="1035" class="note">2 个范围</text><text x="330" y="1061" class="note">弧线标边界，不揭示答案</text><text x="300" y="1100" text-anchor="middle" class="note">视线先落近处，再连接另一处。</text>
+  </g>
+  <g id="gaze-three" data-action-group="regional-gaze" data-keyframe="triangle-scan" data-candidate-count="3" class="label">
+    <text x="582" y="688" class="name">区域凝视 · 三候选</text><text x="582" y="714" class="tag">GAZE / 三角扫描</text>
+    <path class="sight" d="M719 954C754 916 780 873 820 840M719 954C802 929 871 913 950 900M719 954C759 976 793 992 830 1000"/>
+    <g transform="translate(585 815) scale(.55) rotate(2 150 250)"><g data-layer="body"><use href="#action-master-body"/></g><g data-layer="ears" transform="rotate(1 150 140)"><use href="#action-master-ears"/></g><g data-layer="facial-features"><use href="#action-face-gaze"/></g><g data-feature="twin-sprout"><use href="#action-twin-sprout"/></g></g>
+    <g id="gaze-three-ranges" data-layer="candidate-ranges"><g data-candidate-range="A" transform="translate(820 840) scale(.67)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g><g data-candidate-range="B" transform="translate(950 900) scale(.67)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g><g data-candidate-range="C" transform="translate(830 1000) scale(.67)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g></g>
+    <text x="910" y="1035" class="note">3 个范围</text><text x="910" y="1061" class="note">双芽括域逐点扫描</text><text x="800" y="1100" text-anchor="middle" class="note">候选数量增加，符号尺寸保持克制。</text>
+  </g>
+  <g id="gaze-four" data-action-group="regional-gaze" data-keyframe="wide-scan" data-candidate-count="4" class="label">
+    <text x="1082" y="688" class="name">区域凝视 · 四候选</text><text x="1082" y="714" class="tag">GAZE / 宽域扫描上限</text>
+    <path class="sight" d="M1219 954C1248 908 1274 872 1320 850M1219 954C1302 901 1368 868 1450 850M1219 954C1255 969 1283 980 1320 990M1219 954C1302 974 1375 983 1450 990"/>
+    <g transform="translate(1085 815) scale(.55) rotate(4 150 250)"><g data-layer="body"><use href="#action-master-body"/></g><g data-layer="ears" transform="rotate(5 150 140)"><use href="#action-master-ears"/></g><g data-layer="facial-features"><use href="#action-face-gaze"/></g><g data-feature="twin-sprout"><use href="#action-twin-sprout"/></g></g>
+    <g id="gaze-four-ranges" data-layer="candidate-ranges"><g data-candidate-range="A" transform="translate(1320 850) scale(.62)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g><g data-candidate-range="B" transform="translate(1450 850) scale(.62)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g><g data-candidate-range="C" transform="translate(1320 990) scale(.62)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g><g data-candidate-range="D" transform="translate(1450 990) scale(.62)"><use href="#gaze-range-symbol"/><use href="#memory-seed"/></g></g>
+    <text x="1300" y="1100" text-anchor="middle" class="note">4 个候选为本视觉稿上限；不继续增加范围，避免凝视变成答案清单。</text>
+  </g>
+  <g id="footer" class="label"><text x="800" y="1164" text-anchor="middle" class="note">原创「双芽括域」：成对弯弧标出候选边界，记忆种籽只作抽象位置，不表示牌面、答案或匹配结果。</text></g>
+</svg>

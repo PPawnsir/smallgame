@@ -1,0 +1,442 @@
+{
+  "meta": {
+    "name": "memory-isles-background",
+    "version": "1.0.0",
+    "generator": "generate.mjs",
+    "seed": 20261121,
+    "tokensSource": "../../ui-prototype/design-tokens.json",
+    "tokensUsed": {
+      "skyTop": "#E8F5F0",
+      "skyMiddle": "#F3F0FA",
+      "skyBottom": "#FFF3E5"
+    },
+    "style": "浮岛造型语言沿用 game-table-prototype：草穹顶 + 倒锥岩底 + 悬垂根须。",
+    "gifPolicy": "禁止整张大 GIF；运动全部由 environment.js 以固定种子+时间纯计算，Canvas 逐帧绘制。",
+    "determinism": "固定种子纯计算、无时间戳；手作 proof.svg 作为设计源读取校验，generate.mjs 重复运行输出逐字节一致。"
+  },
+  "sky": {
+    "gradient": [
+      {
+        "offset": 0,
+        "color": "#e8f5f0",
+        "token": "color.skyTop"
+      },
+      {
+        "offset": 0.55,
+        "color": "#f3f0fa",
+        "token": "color.skyMiddle"
+      },
+      {
+        "offset": 1,
+        "color": "#fff3e5",
+        "token": "color.skyBottom"
+      }
+    ],
+    "note": "静态合成与预览的天空底；运行时亦可用 Canvas 直绘（同色值）。"
+  },
+  "atlas": {
+    "image": "layers.png",
+    "svg": "layers.svg",
+    "width": 1024,
+    "height": 320,
+    "layerCount": 8,
+    "transparentPadding": "每层 sourceRect 内四周透明边距见 layers[].transparentPadding（实测 ≥4px，不触边）"
+  },
+  "layers": [
+    {
+      "id": "far-island",
+      "sourceRect": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 192
+      },
+      "anchor": {
+        "x": 144,
+        "y": 96
+      },
+      "zIndex": -40,
+      "parallax": 0.15,
+      "tags": [
+        "island",
+        "far"
+      ],
+      "transparentPadding": {
+        "top": 15,
+        "right": 31,
+        "bottom": 12,
+        "left": 27
+      }
+    },
+    {
+      "id": "near-island",
+      "sourceRect": {
+        "x": 320,
+        "y": 16,
+        "w": 360,
+        "h": 288
+      },
+      "anchor": {
+        "x": 180,
+        "y": 96
+      },
+      "zIndex": -30,
+      "parallax": 0.35,
+      "tags": [
+        "island",
+        "near"
+      ],
+      "transparentPadding": {
+        "top": 32,
+        "right": 48,
+        "bottom": 24,
+        "left": 48
+      }
+    },
+    {
+      "id": "cloud-a",
+      "sourceRect": {
+        "x": 696,
+        "y": 16,
+        "w": 200,
+        "h": 112
+      },
+      "anchor": {
+        "x": 100,
+        "y": 66
+      },
+      "zIndex": -20,
+      "parallax": 0.5,
+      "tags": [
+        "cloud"
+      ],
+      "transparentPadding": {
+        "top": 18,
+        "right": 14,
+        "bottom": 14,
+        "left": 16
+      }
+    },
+    {
+      "id": "cloud-b",
+      "sourceRect": {
+        "x": 696,
+        "y": 144,
+        "w": 200,
+        "h": 112
+      },
+      "anchor": {
+        "x": 100,
+        "y": 66
+      },
+      "zIndex": -18,
+      "parallax": 0.5,
+      "tags": [
+        "cloud"
+      ],
+      "transparentPadding": {
+        "top": 16,
+        "right": 14,
+        "bottom": 22,
+        "left": 30
+      }
+    },
+    {
+      "id": "light-spot",
+      "sourceRect": {
+        "x": 912,
+        "y": 16,
+        "w": 96,
+        "h": 96
+      },
+      "anchor": {
+        "x": 48,
+        "y": 48
+      },
+      "zIndex": -10,
+      "parallax": 0.2,
+      "tags": [
+        "glow"
+      ],
+      "transparentPadding": {
+        "top": 8,
+        "right": 8,
+        "bottom": 8,
+        "left": 8
+      }
+    },
+    {
+      "id": "leaf-a",
+      "sourceRect": {
+        "x": 16,
+        "y": 224,
+        "w": 64,
+        "h": 64
+      },
+      "anchor": {
+        "x": 32,
+        "y": 32
+      },
+      "zIndex": 10,
+      "parallax": 0.85,
+      "tags": [
+        "particle",
+        "leaf"
+      ],
+      "transparentPadding": {
+        "top": 14,
+        "right": 7,
+        "bottom": 13,
+        "left": 7
+      }
+    },
+    {
+      "id": "leaf-b",
+      "sourceRect": {
+        "x": 96,
+        "y": 224,
+        "w": 64,
+        "h": 64
+      },
+      "anchor": {
+        "x": 32,
+        "y": 32
+      },
+      "zIndex": 11,
+      "parallax": 0.85,
+      "tags": [
+        "particle",
+        "leaf"
+      ],
+      "transparentPadding": {
+        "top": 13,
+        "right": 8,
+        "bottom": 13,
+        "left": 8
+      }
+    },
+    {
+      "id": "leaf-c",
+      "sourceRect": {
+        "x": 176,
+        "y": 224,
+        "w": 64,
+        "h": 64
+      },
+      "anchor": {
+        "x": 32,
+        "y": 32
+      },
+      "zIndex": 12,
+      "parallax": 0.85,
+      "tags": [
+        "particle",
+        "leaf"
+      ],
+      "transparentPadding": {
+        "top": 9,
+        "right": 12,
+        "bottom": 10,
+        "left": 13
+      }
+    }
+  ],
+  "environment": {
+    "module": "environment.js",
+    "seed": 20261121,
+    "safeZones": {
+      "board": {
+        "id": "board",
+        "x": 0.1,
+        "y": 0.24,
+        "w": 0.8,
+        "h": 0.54,
+        "note": "游戏桌与卡片网格区：允许低对比云雾/光斑掠过，高对比漂浮叶禁入。"
+      },
+      "text": {
+        "id": "text",
+        "x": 0.06,
+        "y": 0.04,
+        "w": 0.88,
+        "h": 0.15,
+        "note": "HUD 文字区（关卡/时间/步数等真实文本）。"
+      }
+    },
+    "loops": [
+      {
+        "id": "cloud-drift-a",
+        "kind": "cloud",
+        "durationMs": 96000,
+        "easing": "easeInOutSine",
+        "amplitude": {
+          "x": 0.02,
+          "y": 0.006
+        }
+      },
+      {
+        "id": "cloud-drift-b",
+        "kind": "cloud",
+        "durationMs": 120000,
+        "easing": "easeInOutSine",
+        "amplitude": {
+          "x": 0.014,
+          "y": 0.005
+        }
+      },
+      {
+        "id": "light-breathe",
+        "kind": "light",
+        "durationMs": 9000,
+        "easing": "easeInOutSine",
+        "amplitude": {
+          "opacity": 0.06,
+          "scale": 0.06
+        }
+      },
+      {
+        "id": "leaf-float-a",
+        "kind": "leaf",
+        "durationMs": 15000,
+        "easing": "easeInOutSine",
+        "amplitude": {
+          "path": 0.016,
+          "envelope": 0.45
+        }
+      },
+      {
+        "id": "leaf-float-b",
+        "kind": "leaf",
+        "durationMs": 18000,
+        "easing": "easeInOutSine",
+        "amplitude": {
+          "path": 0.014,
+          "envelope": 0.45
+        }
+      },
+      {
+        "id": "leaf-float-c",
+        "kind": "leaf",
+        "durationMs": 21000,
+        "easing": "easeInOutSine",
+        "amplitude": {
+          "path": 0.012,
+          "envelope": 0.45
+        }
+      }
+    ],
+    "particleCounts": {
+      "clouds": 4,
+      "lightSpots": 3,
+      "leaves": 6
+    },
+    "contrast": {
+      "leafOpacityHighContrast": 0.35,
+      "cloudMaxOpacity": 0.55,
+      "lightMaxOpacity": 0.26,
+      "safeZoneFade": {
+        "start": 0,
+        "full": 0.3
+      },
+      "note": "云雾 ≤ cloudMaxOpacity、光斑 ≤ lightMaxOpacity（低对比，允许掠过安全区）；漂浮叶有效透明度 ≥ leafOpacityHighContrast 时不得与安全区相交。"
+    },
+    "reducedMotion": "reducedMotion=true：t 固定为 0，全部粒子回到基准位，dx/dy/rotationDelta/opacityDelta/scaleDelta 均为 0；渲染端使用 static.svg / static.png 静态合成，不加载任何 GIF。",
+    "pureComputation": "同 seed 同 timeMs 同 viewport → 状态逐字段一致；无 Date/Math.random/DOM/网络。"
+  },
+  "static": {
+    "image": "static.png",
+    "svg": "static.svg",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "placements": [
+      {
+        "layerId": "far-island",
+        "center": {
+          "x": 0.12,
+          "y": 0.17
+        },
+        "widthFraction": 0.4
+      },
+      {
+        "layerId": "far-island",
+        "center": {
+          "x": 0.88,
+          "y": 0.13
+        },
+        "widthFraction": 0.3
+      },
+      {
+        "layerId": "far-island",
+        "center": {
+          "x": 0.62,
+          "y": 0.075
+        },
+        "widthFraction": 0.22
+      },
+      {
+        "layerId": "near-island",
+        "center": {
+          "x": 0.7,
+          "y": 0.8
+        },
+        "widthFraction": 0.78
+      },
+      {
+        "layerId": "near-island",
+        "center": {
+          "x": 0.14,
+          "y": 0.66
+        },
+        "widthFraction": 0.34
+      }
+    ],
+    "note": "静态合成 = sky 渐变 + 岛屿摆位 + environment t=0 粒子基准位；不引用任何 GIF。"
+  },
+  "preview": {
+    "html": "preview.html",
+    "script": "preview.js",
+    "data": "preview-data.js",
+    "viewports": [
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 320,
+        "height": 568
+      }
+    ],
+    "controls": [
+      "play/pause",
+      "speed",
+      "time",
+      "safe-zone-overlay",
+      "reducedMotion",
+      "dynamic-vs-static"
+    ],
+    "offlineOnly": true
+  },
+  "proof": {
+    "svg": "proof.svg",
+    "source": "hand-authored",
+    "bytes": 47654,
+    "contains": [
+      "浮岛晨光",
+      "薄荷林地",
+      "星夜营地",
+      "多层渐变/曲线/地标",
+      "390×844 静态证据"
+    ]
+  },
+  "outputs": {
+    "sha256": {
+      "layers.png": "4815df47a9ef4fa498ad776d63095ea0e8313c509e8b1a8ca94621448063816a",
+      "layers.svg": "94d9f1370157f454fd59bce5512d474130991947fb1642b8fd284c43f0e177a6",
+      "static.png": "3e814521f42493078419f4077d665492d5b8f8e207bcf107b1adddb84aadeb2e",
+      "static.svg": "1c0281fd16f49470fd96c9d020e80aa7487f94069dc1e2e9a63421c437be2d26",
+      "proof.svg": "ed6716d26b2ecc7448ed3dfe53518c4bbe203942042f3521552a9acf718685b8"
+    },
+    "note": "SHA256 按当前设计源实测登记于 manifest.outputs.sha256；proof.svg 手作源 bytes+SHA 同步登记且永不覆盖。"
+  }
+}

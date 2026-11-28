@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180" role="img" aria-labelledby="title desc">
+  <title id="title">蒲瞳六种积极表情应用基准</title>
+  <desc id="desc">严格沿用展叶斜豆母版，以眼形、眉口、叶耳与头部姿态形成六种实质不同的软萌表情。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF7FF"/><stop offset=".55" stop-color="#F1F5FF"/><stop offset="1" stop-color="#ECF8F3"/></linearGradient>
+    <linearGradient id="mint-body" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="leaf-purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <radialGradient id="ground-shadow"><stop stop-color="#756A91" stop-opacity=".2"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.name{font-size:25px;font-weight:700}.note{font-size:15px;fill:#756E86}.tag{font-size:13px;fill:#55756D;letter-spacing:1px}.panel{fill:#FFFFFF;stroke:#DED8E9;stroke-width:2}
+    </style>
+    <g id="expression-master-ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#leaf-purple)" class="outline"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#leaf-purple)" class="outline"/>
+      <path d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/>
+      <path d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/>
+      <path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="expression-master-body">
+      <path data-layer="floating-shadow" d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#ground-shadow)"/>
+      <g data-layer="tail"><path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/></g>
+      <g data-layer="hover-feet"><path d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/><path d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g>
+      <g data-layer="body-shell">
+        <path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#mint-body)" class="outline"/>
+        <path d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/>
+        <path d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/>
+      </g>
+      <g data-layer="lighting"><path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".58"/><path d="M83 286C84 293 85 299 87 305" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".42"/></g>
+      <g data-layer="floating-pose"><path d="M72 437C66 443 64 450 65 456M235 438C241 444 242 451 240 457" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/></g>
+    </g>
+  </defs>
+  <g id="background"><path d="M0 0H1600V1180H0Z" fill="url(#paper)"/></g>
+  <g id="heading" class="label"><text x="56" y="48" font-size="15" letter-spacing="5">PU TONG / EXPRESSION SYSTEM</text><text x="56" y="91" font-size="34" font-weight="700">六种表情 · 同一小叶灵</text><text x="1544" y="82" text-anchor="end" class="note">眼形 × 眉口 × 叶耳 × 头部姿态 / 不责备玩家</text></g>
+  <g id="expression-panels">
+    <path class="panel" d="M66 140H534Q550 140 550 156V604Q550 620 534 620H66Q50 620 50 604V156Q50 140 66 140Z"/>
+    <path class="panel" d="M566 140H1034Q1050 140 1050 156V604Q1050 620 1034 620H566Q550 620 550 604V156Q550 140 566 140Z"/>
+    <path class="panel" d="M1066 140H1534Q1550 140 1550 156V604Q1550 620 1534 620H1066Q1050 620 1050 604V156Q1050 140 1066 140Z"/>
+    <path class="panel" d="M66 650H534Q550 650 550 666V1114Q550 1130 534 1130H66Q50 1130 50 1114V666Q50 650 66 650Z"/>
+    <path class="panel" d="M566 650H1034Q1050 650 1050 666V1114Q1050 1130 1034 1130H566Q550 1130 550 1114V666Q550 650 566 650Z"/>
+    <path class="panel" d="M1066 650H1534Q1550 650 1550 666V1114Q1550 1130 1534 1130H1066Q1050 1130 1050 1114V666Q1050 650 1066 650Z"/>
+  </g>
+  <g id="expression-calm" data-expression="calm" data-head-pose="level" class="label">
+    <text x="82" y="178" class="name">01 安然微笑</text><text x="82" y="204" class="tag">CALM / 平衡叶耳 · 平视</text>
+    <g transform="translate(165 220) scale(.72)">
+      <g data-layer="body"><use href="#expression-master-body"/></g>
+      <g data-layer="ears" data-ear-pose="open-neutral"><use href="#expression-master-ears"/></g>
+      <g data-layer="facial-features">
+        <g data-feature="brows"><path d="M94 215C102 209 113 208 121 212M179 211C188 207 199 209 205 215" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M108 227C96 227 90 240 93 254C96 270 108 277 119 268C130 259 128 241 120 232C117 229 113 227 108 227Z"/><path data-part="eye-right" d="M190 226C178 226 172 239 174 253C176 269 188 277 200 269C212 261 211 242 203 232C200 228 195 226 190 226Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M102 235C97 236 96 243 100 246C105 249 111 245 110 240C109 236 106 234 102 235Z"/><path data-highlight="comma" d="M115 249C120 247 124 251 122 256C121 260 117 263 113 262C116 259 117 256 115 254C112 253 112 250 115 249Z"/><path data-highlight="round" d="M184 234C179 235 178 242 182 245C187 248 193 244 192 239C191 235 188 233 184 234Z"/><path data-highlight="comma" d="M197 248C202 246 206 250 204 255C203 259 199 262 195 261C198 258 199 255 197 253C194 252 194 249 197 248Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M153 285V290M153 290C148 298 139 296 137 291M153 290C158 298 168 297 171 291" class="detail" stroke="#344A52"/></g>
+        <path data-feature="cheeks" d="M78 282C85 278 92 279 97 283M207 282C214 278 222 279 227 283" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+      </g>
+      <g data-feature="twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail" stroke="#344A52"/></g>
+    </g><text x="300" y="590" text-anchor="middle" class="note">静静陪伴，先看清再行动。</text>
+  </g>
+  <g id="expression-delight" data-expression="delight" data-head-pose="lifted-tilt-left" class="label">
+    <text x="582" y="178" class="name">02 发现惊喜</text><text x="582" y="204" class="tag">DELIGHT / 叶耳上扬 · 眼睛睁圆</text>
+    <g transform="translate(665 220) scale(.72) rotate(-3 150 250)">
+      <g data-layer="body"><use href="#expression-master-body"/></g><g data-layer="ears" data-ear-pose="lifted-open" transform="rotate(-5 150 140)"><use href="#expression-master-ears"/></g>
+      <g data-layer="facial-features">
+        <g data-feature="brows"><path d="M91 207C101 198 115 198 125 204M176 203C188 196 202 199 209 207" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M108 220C91 220 84 238 88 256C92 276 108 284 123 272C137 261 134 238 123 226C119 222 114 220 108 220Z"/><path data-part="eye-right" d="M191 219C175 219 166 237 170 255C174 275 191 283 206 271C220 259 217 237 206 225C202 221 197 219 191 219Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M100 230C93 231 91 240 97 245C104 249 113 244 112 237C111 231 106 228 100 230Z"/><path data-highlight="comma" d="M116 251C123 248 129 253 126 260C124 266 118 269 112 267C117 263 119 258 115 256C111 255 111 252 116 251Z"/><path data-highlight="round" d="M183 229C176 230 174 239 180 244C187 248 196 243 195 236C194 230 189 227 183 229Z"/><path data-highlight="comma" d="M199 250C206 247 212 252 209 259C207 265 201 268 195 266C200 262 202 257 198 255C194 254 194 251 199 250Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M132 292C143 286 164 286 176 292C173 313 161 322 151 321C140 320 134 309 132 292Z" fill="#344A52"/><path d="M141 309C148 303 160 303 167 309C160 318 149 320 141 309Z" fill="#D99FB4"/></g>
+        <path data-feature="cheeks" d="M75 283C84 276 94 277 101 283M204 282C213 276 224 277 231 284" fill="none" stroke="#B28FB7" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+      </g>
+      <g data-feature="twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    </g><text x="800" y="590" text-anchor="middle" class="note">发现新线索，惊喜但不催促。</text>
+  </g>
+  <g id="expression-joy" data-expression="joy" data-head-pose="bounce-tilt-right" class="label">
+    <text x="1082" y="178" class="name">03 共鸣开心</text><text x="1082" y="204" class="tag">JOY / 笑芽眼 · 双叶外展</text>
+    <g transform="translate(1165 220) scale(.72) rotate(3 150 250)">
+      <g data-layer="body"><use href="#expression-master-body"/></g><g data-layer="ears" data-ear-pose="wide-cheer" transform="rotate(5 150 140)"><use href="#expression-master-ears"/></g>
+      <g data-layer="facial-features">
+        <g data-feature="brows"><path d="M90 211C101 201 116 201 127 209M174 208C186 199 201 201 211 211" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M90 252C98 224 121 222 132 248C120 239 104 240 90 252Z"/><path data-part="eye-right" d="M171 248C182 222 205 224 213 252C199 240 183 239 171 248Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M102 232C98 233 98 238 101 240C105 241 109 238 108 235C107 232 105 231 102 232Z"/><path data-highlight="comma" d="M116 233C121 231 125 234 123 238C122 241 119 243 115 242C118 240 119 237 116 236C114 236 114 234 116 233Z"/><path data-highlight="round" d="M187 232C183 233 183 238 186 240C190 241 194 238 193 235C192 232 190 231 187 232Z"/><path data-highlight="comma" d="M201 233C206 231 210 234 208 238C207 241 204 243 200 242C203 240 204 237 201 236C199 236 199 234 201 233Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M128 289C141 301 165 301 179 289C177 316 163 328 152 328C140 327 130 313 128 289Z" fill="#344A52"/><path d="M139 314C147 306 161 306 169 314C160 325 148 326 139 314Z" fill="#D99FB4"/></g>
+        <path data-feature="cheeks" d="M73 282C83 274 96 275 103 282M202 281C212 274 225 275 233 283" fill="none" stroke="#B28FB7" stroke-width="7" stroke-linecap="round" opacity=".62"/>
+      </g>
+      <g data-feature="twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    </g><text x="1300" y="590" text-anchor="middle" class="note">配对共鸣时，一起开心一下。</text>
+  </g>
+  <g id="expression-curious" data-expression="curious" data-head-pose="inquiring-tilt-left" class="label">
+    <text x="82" y="688" class="name">04 好奇倾听</text><text x="82" y="714" class="tag">CURIOUS / 一睁一眯 · 侧头倾听</text>
+    <g transform="translate(165 730) scale(.72) rotate(-6 150 250)">
+      <g data-layer="body"><use href="#expression-master-body"/></g><g data-layer="ears" data-ear-pose="asymmetric-listen" transform="rotate(-8 150 140)"><use href="#expression-master-ears"/></g>
+      <g data-layer="facial-features">
+        <g data-feature="brows"><path d="M90 207C100 198 114 198 124 204M178 214C188 210 199 211 207 216" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M107 220C91 220 85 237 89 255C93 274 108 282 122 271C135 260 133 238 122 226C118 222 113 220 107 220Z"/><path data-part="eye-right" d="M174 249C181 231 201 229 211 246C205 265 185 270 174 249Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M100 230C93 231 92 240 97 244C104 248 112 244 111 237C110 231 106 229 100 230Z"/><path data-highlight="comma" d="M116 251C123 248 128 253 126 259C124 265 118 268 113 266C117 263 119 258 115 256C112 255 112 252 116 251Z"/><path data-highlight="round" d="M185 238C181 238 179 243 182 246C186 249 191 246 190 242C190 239 188 237 185 238Z"/><path data-highlight="comma" d="M197 248C202 246 205 249 203 253C202 256 198 258 195 257C198 255 199 252 196 251C194 251 194 249 197 248Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M146 296C151 288 160 289 164 297C163 307 153 312 147 305C145 302 145 299 146 296Z" fill="#344A52"/><path d="M151 299C154 296 158 296 160 300" fill="none" stroke="#D99FB4" stroke-width="2.5" stroke-linecap="round"/></g>
+        <path data-feature="cheeks" d="M80 283C87 279 94 279 99 282M207 283C214 279 221 279 226 282" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".48"/>
+      </g>
+      <g data-feature="twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    </g><text x="300" y="1100" text-anchor="middle" class="note">歪头找一找，候选范围慢慢看。</text>
+  </g>
+  <g id="expression-encourage" data-expression="encourage" data-head-pose="supportive-nod" class="label">
+    <text x="582" y="688" class="name">05 温柔鼓励</text><text x="582" y="714" class="tag">ENCOURAGE / 轻点头 · 坚定但不皱眉</text>
+    <g transform="translate(665 730) scale(.72) rotate(2 150 250)">
+      <g data-layer="body"><use href="#expression-master-body"/></g><g data-layer="ears" data-ear-pose="supportive-lift" transform="rotate(-2 150 140)"><use href="#expression-master-ears"/></g>
+      <g data-layer="facial-features">
+        <g data-feature="brows"><path d="M92 214C103 214 114 211 124 207M176 207C186 211 197 214 208 214" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M91 246C99 227 120 229 128 248C124 265 104 271 94 258C91 254 90 250 91 246Z"/><path data-part="eye-right" d="M174 247C183 229 204 227 212 245C213 254 208 262 200 266C187 272 177 261 174 247Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M101 235C96 236 95 242 99 245C104 248 110 244 109 240C108 236 105 234 101 235Z"/><path data-highlight="comma" d="M115 248C120 246 124 250 122 255C121 259 117 261 113 260C116 258 117 254 115 253C112 252 112 249 115 248Z"/><path data-highlight="round" d="M187 234C182 235 181 241 185 244C190 247 196 243 195 239C194 235 191 233 187 234Z"/><path data-highlight="comma" d="M200 246C205 244 209 248 207 253C206 257 202 259 198 258C201 256 202 252 200 251C197 250 197 247 200 246Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M137 293C146 299 159 298 171 289C172 304 162 313 151 312C143 311 138 304 137 293Z" fill="#344A52"/><path d="M145 304C152 301 160 300 166 299" fill="none" stroke="#D99FB4" stroke-width="3" stroke-linecap="round"/></g>
+        <path data-feature="cheeks" d="M78 283C85 279 93 279 98 283M207 282C214 278 222 279 227 283" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".52"/>
+      </g>
+      <g data-feature="twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    </g><text x="800" y="1100" text-anchor="middle" class="note">没配对也没关系，再试一次。</text>
+  </g>
+  <g id="expression-rest" data-expression="rest" data-head-pose="restful-tilt-right" class="label">
+    <text x="1082" y="688" class="name">06 放松小憩</text><text x="1082" y="714" class="tag">REST / 半垂眼 · 叶耳放松</text>
+    <g transform="translate(1165 730) scale(.72) rotate(6 150 250)">
+      <g data-layer="body"><use href="#expression-master-body"/></g><g data-layer="ears" data-ear-pose="restful-low" transform="rotate(9 150 140)"><use href="#expression-master-ears"/></g>
+      <g data-layer="facial-features">
+        <g data-feature="brows"><path d="M94 218C103 215 114 215 122 218M179 218C188 215 198 215 206 218" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M91 246C102 239 117 239 128 247C125 260 115 265 105 263C96 261 91 255 91 246Z"/><path data-part="eye-right" d="M174 247C185 239 200 239 211 246C211 255 206 261 197 263C187 265 177 260 174 247Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M101 243C97 243 96 248 99 250C103 252 108 249 107 246C106 243 104 242 101 243Z"/><path data-highlight="comma" d="M115 251C119 250 122 252 121 255C120 258 117 259 114 258C116 257 117 254 115 254C113 253 113 252 115 251Z"/><path data-highlight="round" d="M185 243C181 243 180 248 183 250C187 252 192 249 191 246C190 243 188 242 185 243Z"/><path data-highlight="comma" d="M199 251C203 250 206 252 205 255C204 258 201 259 198 258C200 257 201 254 199 254C197 253 197 252 199 251Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M139 293C146 300 159 301 168 292" class="detail" stroke="#344A52"/></g>
+        <path data-feature="cheeks" d="M81 283C87 280 93 280 98 283M207 283C213 280 219 280 224 283" fill="none" stroke="#B28FB7" stroke-width="4" stroke-linecap="round" opacity=".42"/>
+      </g>
+      <g data-feature="twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    </g><text x="1300" y="1100" text-anchor="middle" class="note">歇一歇，记忆也在慢慢发芽。</text>
+  </g>
+  <g id="footer" class="label"><text x="800" y="1164" text-anchor="middle" class="note">母版身体与叶耳路径保持一致；闭眼不使用负向皱眉，休息与再试都保持温和支持。</text></g>
+</svg>

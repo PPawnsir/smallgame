@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="2100" viewBox="0 0 2500 2100" role="img" aria-labelledby="sTitle sDesc">
+  <title id="sTitle">记忆浮岛共鸣桌 · 四种闯关状态效果</title>
+  <desc id="sDesc">同一张记忆浮岛共鸣桌在 preview、playing、won、lost 四种闯关状态下的效果与响应式检查：同一桌布，仅前景层与边缘氛围变化，不遮卡片。</desc>
+  <defs>
+    <linearGradient id="table-base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FAF7FF"/><stop offset=".5" stop-color="#F1F5FF"/><stop offset="1" stop-color="#ECF8F3"/></linearGradient>
+    <linearGradient id="island-top" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="island-rock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.guide{fill:none;stroke:#81739F;stroke-width:2;stroke-dasharray:5 7;stroke-linecap:round}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.name{font-size:22px;font-weight:700}.note{font-size:13px;fill:#756E86}.tag{font-size:11px;fill:#55756D;letter-spacing:1px}.value{font-size:16px;font-weight:700}.bignum{font-size:26px;font-weight:700}
+    </style>
+    <g id="sv-twin" data-pair="two-buds">
+      <path data-bud="left" d="M-6 24C-28 20 -44 0 -36 -24C-16 -20 -2 -2 -4 22Z" fill="#55B698" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path data-bud="right" d="M8 20C10 -6 24 -24 46 -26C50 -4 32 20 12 26Z" fill="#8D7AAF" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path data-part="shared-stem" d="M1 34C0 22 0 12 1 0" fill="none" stroke="#344A52" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="sv-cloud">
+      <path d="M-80 22C-100 18 -102 -2 -84 -8C-70 -13 -58 -6 -54 4C-50 -12 -28 -22 -10 -14C2 -9 6 2 8 10C22 8 34 14 32 22C30 26 -70 26 -80 22Z" fill="#FFFFFF"/>
+    </g>
+    <g id="sv-cloud-small">
+      <path d="M-30 10C-44 8 -46 -4 -34 -8C-24 -11 -16 -4 -14 4C-4 2 4 6 2 10C0 12 -26 12 -30 10Z" fill="#FFFFFF"/>
+    </g>
+    <g id="sv-pebble">
+      <path d="M-10 0C-10 -7 -4 -11 3 -10C10 -9 13 -3 10 4C7 10 -1 11 -6 7C-10 4 -10 2 -10 0Z" fill="#B8A9D6" opacity=".85"/>
+    </g>
+    <g id="sv-island">
+      <path data-part="island-rock" d="M-44 26C-30 48 -14 62 0 78C14 62 30 48 44 26C26 36 12 38 0 38C-12 38 -26 36 -44 26Z" fill="url(#island-rock)" class="outline"/>
+      <path data-part="island-dome" d="M-84 8C-84 -32 -44 -60 0 -60C44 -60 84 -32 84 8C60 22 24 30 0 30C-24 30 -60 22 -84 8Z" fill="url(#island-top)" class="outline"/>
+      <path data-layer="shadow" d="M52 -22C70 -10 78 4 70 14C58 24 34 29 12 30C40 24 60 14 62 2C63 -8 58 -16 52 -22Z" fill="#6FAE9D" opacity=".2"/>
+      <path data-layer="lighting" d="M-54 -28C-60 -10 -60 10 -52 24" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+      <path class="detail" d="M-30 -52C-34 -60 -40 -64 -46 -64M-26 -50C-24 -58 -20 -64 -14 -66M28 -52C30 -60 36 -64 42 -62"/>
+    </g>
+    <symbol id="cloth-base" viewBox="0 0 900 1600">
+      <path data-part="table-cloth" d="M0 0H900V1600H0Z" fill="url(#table-base)"/>
+      <path data-part="safe-wash" d="M84 290H816Q830 290 830 304V1306Q830 1320 816 1320H84Q70 1320 70 1306V304Q70 290 84 290Z" fill="#F7FAFF" opacity=".7"/>
+      <use href="#sv-cloud" data-part="safe-cloud-far" transform="translate(250 600) scale(1.4)" opacity=".16"/>
+      <use href="#sv-cloud" data-part="safe-cloud-near" transform="translate(620 1000) scale(1.2)" opacity=".14"/>
+      <use href="#sv-cloud" data-part="cloud-l1" transform="translate(310 50)" opacity=".9"/>
+      <use href="#sv-cloud" data-part="cloud-l2" transform="translate(520 120) scale(.72)" opacity=".8"/>
+      <use href="#sv-cloud" data-part="cloud-l3" transform="translate(660 36) scale(.5)" opacity=".75"/>
+      <use href="#sv-cloud-small" data-part="cloud-small-l" transform="translate(215 178) scale(.9)" opacity=".8"/>
+      <use href="#sv-cloud-small" data-part="cloud-small-r" transform="translate(560 20) scale(.7)" opacity=".7"/>
+      <use href="#sv-island" data-part="island-top-left" transform="translate(140 130) scale(.95)"/>
+      <use href="#sv-island" data-part="island-top-right" transform="translate(760 100) scale(.6)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-top-left" transform="translate(252 40) scale(.55)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-top-right" transform="translate(648 40) scale(-.55 .55)"/>
+      <use href="#sv-pebble" data-part="pebble-t1" transform="translate(410 120)"/>
+      <use href="#sv-pebble" data-part="pebble-t2" transform="translate(430 195) scale(.7)"/>
+      <path data-part="cloud-bank-back" d="M0 1500C80 1470 160 1460 240 1476C320 1492 400 1500 480 1484C560 1468 640 1456 720 1472C800 1488 860 1482 900 1466V1600H0Z" fill="#FFFFFF" opacity=".55"/>
+      <path data-part="cloud-bank-front" d="M0 1526C70 1500 150 1492 230 1506C320 1522 420 1528 500 1512C590 1496 680 1486 760 1502C820 1514 870 1510 900 1498V1600H0Z" fill="#FFFFFF" opacity=".95"/>
+      <use href="#sv-island" data-part="island-bottom-right" transform="translate(720 1410) scale(.8)"/>
+      <use href="#sv-island" data-part="island-bottom-left" transform="translate(180 1460) scale(.5)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-bottom-left" transform="translate(170 1380) scale(.5)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-bottom-right" transform="translate(730 1380) scale(-.5 .5)"/>
+      <use href="#sv-cloud" data-part="cloud-b1" transform="translate(420 1390) scale(.85)" opacity=".85"/>
+      <use href="#sv-cloud-small" data-part="cloud-b2" transform="translate(540 1555) scale(.8)" opacity=".8"/>
+      <use href="#sv-pebble" data-part="pebble-b1" transform="translate(450 1365)"/>
+      <path data-part="side-wisp-left" d="M20 500C34 560 16 630 30 700C44 770 24 840 34 900" fill="none" stroke="#B8A9D6" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      <path data-part="side-wisp-right" d="M880 500C866 560 884 630 870 700C856 770 876 840 866 900" fill="none" stroke="#B8A9D6" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      <use href="#sv-cloud-small" data-part="cloud-side-left" transform="translate(6 1050) scale(.42)" opacity=".7"/>
+      <use href="#sv-cloud-small" data-part="cloud-side-right" transform="translate(894 1050) scale(.42)" opacity=".7"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-side-left" transform="translate(30 420) scale(.38)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-side-left-2" transform="translate(30 1220) scale(-.38 .38)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-side-right" transform="translate(870 420) scale(.38)"/>
+      <use href="#sv-twin" data-pair="two-buds" data-part="twin-side-right-2" transform="translate(870 1220) scale(-.38 .38)"/>
+    </symbol>
+    <symbol id="sv-card-back" viewBox="0 0 140 140">
+      <path d="M16 0H124Q140 0 140 16V124Q140 140 124 140H16Q0 140 0 124V16Q0 0 16 0Z" fill="#FFFFFF" stroke="#344A52" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M18 6H122Q134 6 134 18V32Q134 44 122 44H18Q6 44 6 32V18Q6 6 18 6Z" fill="#DDF7EA"/>
+      <use href="#sv-twin" data-pair="two-buds" transform="translate(70 86) scale(.5)"/>
+    </symbol>
+    <symbol id="sv-card-shell" viewBox="0 0 140 140">
+      <path d="M16 0H124Q140 0 140 16V124Q140 140 124 140H16Q0 140 0 124V16Q0 0 16 0Z" fill="#FFFFFF" stroke="#344A52" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M20 12H120Q128 12 128 20V120Q128 128 120 128H20Q12 128 12 120V20Q12 12 20 12Z" fill="none" stroke="#DED8E9" stroke-width="2"/>
+    </symbol>
+    <symbol id="sv-halo" viewBox="0 0 140 140">
+      <path d="M10 0H130Q140 0 140 10V130Q140 140 130 140H10Q0 140 0 130V10Q0 0 10 0Z" fill="none" stroke="#55B698" stroke-width="5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="sv-chip" viewBox="0 0 120 48">
+      <path d="M12 0H108Q120 0 120 12V36Q120 48 108 48H12Q0 48 0 36V12Q0 0 12 0Z" fill="#FFFFFF" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="sv-ring" viewBox="0 0 96 96">
+      <path d="M48 6C73.9 6 90 22.1 90 48C90 73.9 73.9 90 48 90C22.1 90 6 73.9 6 48C6 22.1 22.1 6 48 6Z" fill="#FFFFFF" stroke="#344A52" stroke-width="3.5"/>
+    </symbol>
+    <g id="sv-fruit-apple">
+      <path d="M0 -30C-22 -30 -34 -12 -30 10C-26 30 -12 42 0 42C12 42 26 30 30 10C34 -12 22 -30 0 -30Z" fill="#E5A0A5" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M0 -30C2 -38 6 -42 12 -46" fill="none" stroke="#6E6388" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M12 -42C24 -50 36 -46 38 -34C28 -28 16 -32 12 -42Z" fill="#B9E9D2" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-16 -12C-20 -4 -20 6 -16 14" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <g id="sv-fruit-pear">
+      <path d="M0 -38C-9 -38 -12 -30 -12 -22C-12 -10 -26 2 -26 18C-26 34 -12 44 0 44C12 44 26 34 26 18C26 2 12 -10 12 -22C12 -30 9 -38 0 -38Z" fill="#D9E6A3" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M0 -38C1 -44 3 -50 6 -54" fill="none" stroke="#6E6388" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M8 -48C18 -54 28 -50 30 -40C22 -36 12 -38 8 -48Z" fill="#B9E9D2" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-12 0C-15 6 -15 14 -12 20" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <g id="sv-fruit-grape">
+      <use href="#sv-berry" transform="translate(-15 -13)"/>
+      <use href="#sv-berry" transform="translate(15 -13)"/>
+      <use href="#sv-berry" transform="translate(0 -3)"/>
+      <use href="#sv-berry" transform="translate(-15 9)"/>
+      <use href="#sv-berry" transform="translate(15 9)"/>
+      <use href="#sv-berry" transform="translate(0 20)"/>
+      <path d="M0 -13C0 -22 1 -30 4 -36" fill="none" stroke="#6E6388" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M6 -34C16 -40 26 -36 28 -26C20 -22 10 -24 6 -34Z" fill="#B9E9D2" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <g id="sv-berry">
+      <path d="M0 -7C-6 -7 -9 -2 -7 3C-4 8 4 8 7 3C9 -2 6 -7 0 -7Z" fill="#A9CFA5" stroke="#344A52" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <symbol id="sv-mini-card-104" viewBox="0 0 104 100"><path d="M8 0H96Q104 0 104 8V92Q104 100 96 100H8Q0 100 0 92V8Q0 0 8 0Z" fill="#FFFFFF" stroke="#81739F" stroke-width="2"/></symbol>
+    <symbol id="sv-mini-card-68" viewBox="0 0 68 64"><path d="M6 0H62Q68 0 68 6V58Q68 64 62 64H6Q0 64 0 58V6Q0 0 6 0Z" fill="#FFFFFF" stroke="#81739F" stroke-width="2"/></symbol>
+    <symbol id="sv-mini-card-52" viewBox="0 0 52 48"><path d="M5 0H47Q52 0 52 5V43Q52 48 47 48H5Q0 48 0 43V5Q0 0 5 0Z" fill="#FFFFFF" stroke="#81739F" stroke-width="2"/></symbol>
+    <symbol id="sv-mini-card-40" viewBox="0 0 40 40"><path d="M5 0H35Q40 0 40 5V35Q40 40 35 40H5Q0 40 0 35V5Q0 0 5 0Z" fill="#FFFFFF" stroke="#81739F" stroke-width="2"/></symbol>
+  </defs>
+  <g id="sheet-background" data-layer="sheet-background">
+    <path d="M0 0H2500V2100H0Z" fill="#FFFFFF"/>
+  </g>
+  <g id="heading" class="label">
+    <text x="40" y="54" class="name">记忆浮岛共鸣桌 · 闯关状态效果</text>
+    <text x="40" y="82" class="tag">同一桌布 · preview / playing / won / lost / 响应式检查 · 仅视觉资产，不接入 miniprogram</text>
+  </g>
+  <g id="state-preview" data-state="preview" data-panel-rect="50 130 560 1020" class="label">
+    <use href="#cloth-base" data-layer="table" data-table="memory-island-table" x="50" y="130" width="560" height="996"/>
+    <g data-layer="state-overlay">
+      <g data-layer="hud" data-hud-state="preview">
+        <use href="#sv-chip" x="75" y="168" width="120" height="48"/>
+        <text x="135" y="199" text-anchor="middle" class="value">第 3 关</text>
+        <use href="#sv-ring" x="270" y="156" width="96" height="96"/>
+        <path d="M318 170C336.8 170 352 185.2 352 204C352 222.8 336.8 238 318 238C299.2 238 284 222.8 284 204" fill="none" stroke="#55B698" stroke-width="6" stroke-linecap="round"/>
+        <text x="318" y="214" text-anchor="middle" class="bignum">5</text>
+        <text x="318" y="148" text-anchor="middle" class="tag">预览倒计时</text>
+        <use href="#sv-chip" x="465" y="168" width="120" height="48"/>
+        <text x="525" y="199" text-anchor="middle" class="value">积分 0</text>
+      </g>
+      <g data-layer="cards" data-card-count="12" data-card-state="face-down">
+        <use href="#sv-card-back" x="104" y="320" width="140" height="140"/><use href="#sv-card-back" x="260" y="320" width="140" height="140"/><use href="#sv-card-back" x="416" y="320" width="140" height="140"/>
+        <use href="#sv-card-back" x="104" y="470" width="140" height="140"/><use href="#sv-card-back" x="260" y="470" width="140" height="140"/><use href="#sv-card-back" x="416" y="470" width="140" height="140"/>
+        <use href="#sv-card-back" x="104" y="620" width="140" height="140"/><use href="#sv-card-back" x="260" y="620" width="140" height="140"/><use href="#sv-card-back" x="416" y="620" width="140" height="140"/>
+        <use href="#sv-card-back" x="104" y="770" width="140" height="140"/><use href="#sv-card-back" x="260" y="770" width="140" height="140"/><use href="#sv-card-back" x="416" y="770" width="140" height="140"/>
+      </g>
+    </g>
+    <g data-layer="caption">
+      <text x="104" y="1136" class="name">preview · 预览态</text>
+      <text x="104" y="1164" class="note">全桌牌背 + 预览倒计时环；中央安静，注意力留给图案记忆。</text>
+      <text x="104" y="1188" class="note">牌背只留薄荷带与成对双生纹，不与正面水果争夺辨识度。</text>
+    </g>
+  </g>
+  <g id="state-playing" data-state="playing" data-panel-rect="655 130 560 1020" class="label">
+    <use href="#cloth-base" data-layer="table" data-table="memory-island-table" x="655" y="130" width="560" height="996"/>
+    <g data-layer="state-overlay">
+      <g data-layer="hud" data-hud-state="playing">
+        <use href="#sv-chip" x="680" y="168" width="120" height="48"/>
+        <text x="740" y="199" text-anchor="middle" class="value">第 3 关</text>
+        <use href="#sv-ring" x="875" y="156" width="96" height="96"/>
+        <path d="M923 170C941.8 170 957 185.2 957 204C957 222.8 941.8 238 923 238C904.2 238 889 222.8 889 204C889 185.2 904.2 170 923 170" fill="none" stroke="#55B698" stroke-width="6" stroke-linecap="round" opacity=".92" stroke-dasharray="330 82"/>
+        <text x="923" y="214" text-anchor="middle" class="bignum">42</text>
+        <text x="923" y="148" text-anchor="middle" class="tag">倒计时</text>
+        <use href="#sv-chip" x="1070" y="168" width="120" height="48"/>
+        <text x="1130" y="199" text-anchor="middle" class="value">积分 120</text>
+        <text x="923" y="276" text-anchor="middle" class="tag">步数 8 · 限时 60s</text>
+      </g>
+      <g data-layer="cards" data-card-count="12" data-card-state="mixed">
+        <use href="#sv-card-back" x="759" y="320" width="140" height="140"/><use href="#sv-card-back" x="1071" y="320" width="140" height="140"/>
+        <use href="#sv-card-back" x="759" y="620" width="140" height="140"/><use href="#sv-card-back" x="915" y="470" width="140" height="140"/><use href="#sv-card-back" x="1071" y="470" width="140" height="140"/>
+        <use href="#sv-card-back" x="915" y="620" width="140" height="140"/><use href="#sv-card-back" x="759" y="770" width="140" height="140"/><use href="#sv-card-back" x="915" y="770" width="140" height="140"/><use href="#sv-card-back" x="1071" y="770" width="140" height="140"/>
+        <g data-card-state="flipped" transform="rotate(-4 985 390)">
+          <use href="#sv-card-shell" x="915" y="320" width="140" height="140"/>
+          <use href="#sv-fruit-apple" transform="translate(985 390)"/>
+        </g>
+        <g data-card-state="matched">
+          <use href="#sv-card-shell" x="759" y="470" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(829 540)"/><use href="#sv-halo" x="759" y="470" width="140" height="140"/><use href="#sv-twin" data-pair="two-buds" transform="translate(877 488) scale(.3)"/>
+        </g>
+        <g data-card-state="matched">
+          <use href="#sv-card-shell" x="1071" y="620" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(1141 690)"/><use href="#sv-halo" x="1071" y="620" width="140" height="140"/><use href="#sv-twin" data-pair="two-buds" transform="translate(1189 638) scale(.3)"/>
+        </g>
+      </g>
+    </g>
+    <g data-layer="caption">
+      <text x="709" y="1136" class="name">playing · 闯关中</text>
+      <text x="709" y="1164" class="note">翻牌与配对高亮均为前景层；倒计时环与积分常驻可见。</text>
+      <text x="709" y="1188" class="note">配对成功 = 薄荷光环 + 双生纹角标，光环在外圈不遮图案。</text>
+    </g>
+  </g>
+  <g id="state-won" data-state="won" data-panel-rect="1260 130 560 1020" class="label">
+    <use href="#cloth-base" data-layer="table" data-table="memory-island-table" x="1260" y="130" width="560" height="996"/>
+    <g data-layer="state-overlay">
+      <g data-layer="celebration-confetti" data-zone="top">
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1268 142) scale(.3)"/>
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1808 146) scale(-.3 .3)"/>
+        <use href="#sv-pebble" transform="translate(1284 262) scale(.7)"/>
+        <use href="#sv-pebble" transform="translate(1790 268) scale(.6)"/>
+      </g>
+      <g data-layer="celebration-confetti" data-zone="bottom">
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1280 1000) scale(.3)"/>
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1420 1046) scale(-.3 .3)"/>
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1600 982) scale(.3)"/>
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1750 1032) scale(-.3 .3)"/>
+        <use href="#sv-cloud-small" transform="translate(1350 1080) scale(.8)" opacity=".8"/>
+        <use href="#sv-pebble" transform="translate(1540 1064) scale(.7)"/>
+      </g>
+      <g data-layer="hud" data-hud-state="won">
+        <path d="M1322 160H1598Q1610 160 1610 172V204Q1610 216 1598 216H1322Q1310 216 1310 204V172Q1310 160 1322 160Z" fill="#DDF7EA" stroke="#55B698" stroke-width="3.5" stroke-linejoin="round"/>
+        <text x="1460" y="196" text-anchor="middle" font-size="24" font-weight="700">闯关成功！</text>
+        <path d="M1300 200C1300 160 1340 132 1390 128" fill="none" stroke="#55B698" stroke-width="4" stroke-linecap="round"/>
+        <path d="M1620 200C1620 160 1580 132 1530 128" fill="none" stroke="#55B698" stroke-width="4" stroke-linecap="round"/>
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1294 116) scale(.35)"/>
+        <use href="#sv-twin" data-pair="two-buds" transform="translate(1626 116) scale(-.35 .35)"/>
+        <path data-part="hud-note-plate" d="M1328 222H1592Q1604 222 1604 234V246Q1604 258 1592 258H1328Q1316 258 1316 246V234Q1316 222 1328 222Z" fill="#FFFFFF" stroke="#DED8E9" stroke-width="2" stroke-linejoin="round" opacity=".92"/>
+        <text x="1460" y="244" text-anchor="middle" class="note">记忆共鸣完成 · 剩余时间奖励 +18s</text>
+        <use href="#sv-chip" x="1340" y="258" width="120" height="48"/>
+        <text x="1400" y="289" text-anchor="middle" class="value">积分 240</text>
+        <use href="#sv-chip" x="1560" y="258" width="120" height="48"/>
+        <text x="1620" y="289" text-anchor="middle" class="value">用时 42s</text>
+      </g>
+      <g data-layer="cards" data-card-count="12" data-card-state="matched">
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1314" y="320" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(1384 390)"/><use href="#sv-halo" x="1314" y="320" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1470" y="320" width="140" height="140"/><use href="#sv-fruit-pear" transform="translate(1540 390)"/><use href="#sv-halo" x="1470" y="320" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1626" y="320" width="140" height="140"/><use href="#sv-fruit-pear" transform="translate(1696 390)"/><use href="#sv-halo" x="1626" y="320" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1314" y="470" width="140" height="140"/><use href="#sv-fruit-pear" transform="translate(1384 540)"/><use href="#sv-halo" x="1314" y="470" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1470" y="470" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(1540 540)"/><use href="#sv-halo" x="1470" y="470" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1626" y="470" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(1696 540)"/><use href="#sv-halo" x="1626" y="470" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1314" y="620" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(1384 690)"/><use href="#sv-halo" x="1314" y="620" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1470" y="620" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(1540 690)"/><use href="#sv-halo" x="1470" y="620" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1626" y="620" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(1696 690)"/><use href="#sv-halo" x="1626" y="620" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1314" y="770" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(1384 840)"/><use href="#sv-halo" x="1314" y="770" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1470" y="770" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(1540 840)"/><use href="#sv-halo" x="1470" y="770" width="140" height="140"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1626" y="770" width="140" height="140"/><use href="#sv-fruit-pear" transform="translate(1696 840)"/><use href="#sv-halo" x="1626" y="770" width="140" height="140"/></g>
+      </g>
+    </g>
+    <g data-layer="caption">
+      <text x="1314" y="1136" class="name">won · 成功态</text>
+      <text x="1314" y="1164" class="note">双生纹彩带与浮岛庆祝只出现在边缘带，卡片全亮无遮挡。</text>
+      <text x="1314" y="1188" class="note">奖励结算为前景层文字，副文案带白底衬板防装饰描边横穿。</text>
+    </g>
+  </g>
+  <g id="state-lost" data-state="lost" data-panel-rect="1865 130 560 1020" class="label">
+    <use href="#cloth-base" data-layer="table" data-table="memory-island-table" x="1865" y="130" width="560" height="996"/>
+    <g data-layer="state-overlay">
+      <g data-layer="dusk-mist" data-zone="top" data-no-card-coverage="true">
+        <path d="M1865 236C1940 206 2020 200 2090 220C2160 240 2250 234 2425 204" fill="none" stroke="#B8A9D6" stroke-width="14" stroke-linecap="round" opacity=".25"/>
+        <path d="M1865 180C1950 154 2030 152 2100 170C2170 188 2300 180 2425 152" fill="none" stroke="#B8A9D6" stroke-width="12" stroke-linecap="round" opacity=".2"/>
+      </g>
+      <g data-layer="dusk-mist" data-zone="bottom" data-no-card-coverage="true">
+        <path d="M1865 1000C1950 970 2050 968 2130 990C2210 1012 2320 1005 2425 975" fill="none" stroke="#B8A9D6" stroke-width="16" stroke-linecap="round" opacity=".3"/>
+        <path d="M1865 1060C1960 1034 2060 1032 2140 1052C2220 1072 2330 1064 2425 1036" fill="none" stroke="#B8A9D6" stroke-width="12" stroke-linecap="round" opacity=".22"/>
+      </g>
+      <g data-layer="hud" data-hud-state="lost">
+        <path d="M1927 160H2203Q2215 160 2215 172V204Q2215 216 2203 216H1927Q1915 216 1915 204V172Q1915 160 1927 160Z" fill="#E4DCF2" stroke="#81739F" stroke-width="3.5" stroke-linejoin="round"/>
+        <text x="2065" y="196" text-anchor="middle" font-size="24" font-weight="700">差一点点</text>
+        <path data-part="hud-note-plate" d="M1933 222H2197Q2209 222 2209 234V246Q2209 258 2197 258H1933Q1921 258 1921 246V234Q1921 222 1933 222Z" fill="#FFFFFF" stroke="#DED8E9" stroke-width="2" stroke-linejoin="round" opacity=".92"/>
+        <text x="2065" y="244" text-anchor="middle" class="note">蒲瞳陪你再试一次 · 下一局步数重置</text>
+        <use href="#sv-chip" x="1930" y="258" width="120" height="48"/>
+        <text x="1990" y="289" text-anchor="middle" class="value">积分 60</text>
+        <use href="#sv-chip" x="2090" y="258" width="120" height="48"/>
+        <text x="2150" y="289" text-anchor="middle" class="value">已用 12 步</text>
+        <use href="#sv-ring" x="2270" y="216" width="72" height="72"/>
+        <path d="M2306 222C2315 222 2323 226 2329 232" fill="none" stroke="#B8A9D6" stroke-width="5" stroke-linecap="round"/>
+        <text x="2306" y="266" text-anchor="middle" class="bignum" font-size="20">00</text>
+        <text x="2306" y="206" text-anchor="middle" class="tag">倒计时</text>
+      </g>
+      <g data-layer="cards" data-card-count="12" data-card-state="revealed-no-filter">
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="1919" y="320" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(1989 390)"/></g>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="2075" y="320" width="140" height="140"/><use href="#sv-fruit-pear" transform="translate(2145 390)"/></g>
+        <use href="#sv-card-back" x="2231" y="320" width="140" height="140"/>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="1919" y="470" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(1989 540)"/><use href="#sv-halo" x="1919" y="470" width="140" height="140"/></g>
+        <use href="#sv-card-back" x="2075" y="470" width="140" height="140"/>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="2231" y="470" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(2301 540)"/></g>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="1919" y="620" width="140" height="140"/><use href="#sv-fruit-pear" transform="translate(1989 690)"/></g>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="2075" y="620" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(2145 690)"/></g>
+        <g data-card-state="matched"><use href="#sv-card-shell" x="2231" y="620" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(2301 690)"/><use href="#sv-halo" x="2231" y="620" width="140" height="140"/></g>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="1919" y="770" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(1989 840)"/></g>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="2075" y="770" width="140" height="140"/><use href="#sv-fruit-apple" transform="translate(2145 840)"/></g>
+        <g data-card-state="unmatched"><use href="#sv-card-shell" x="2231" y="770" width="140" height="140"/><use href="#sv-fruit-grape" transform="translate(2301 840)"/></g>
+      </g>
+    </g>
+    <g data-layer="caption">
+      <text x="1919" y="1136" class="name">lost · 差一点态</text>
+      <text x="1919" y="1164" class="note">边缘雾紫变浓营造暮色氛围，但不遮卡片、无灰暗滤镜。</text>
+      <text x="1919" y="1188" class="note">卡面保持原对比度；鼓励文案带白底衬板，不用挫败符号。</text>
+    </g>
+  </g>
+  <g id="responsive-check" data-layer="responsive-check" class="label">
+    <text x="50" y="1256" class="name">响应式检查 · 2～5列与最多 30 卡</text>
+    <text x="50" y="1282" class="tag">RESONSIVE / 中央可用面积与装饰边界 · 装饰不挤压棋盘、不横向溢出</text>
+    <g id="responsive-grid-2" data-columns="2" data-card-count="6" data-layout="narrow-large-cards">
+      <path d="M84 1310H296Q310 1310 310 1324V1626Q310 1640 296 1640H84Q70 1640 70 1626V1324Q70 1310 84 1310Z" class="guide"/>
+      <use href="#sv-mini-card-104" x="82" y="1322" width="104" height="100"/><use href="#sv-mini-card-104" x="194" y="1322" width="104" height="100"/>
+      <use href="#sv-mini-card-104" x="82" y="1430" width="104" height="100"/><use href="#sv-mini-card-104" x="194" y="1430" width="104" height="100"/>
+      <use href="#sv-mini-card-104" x="82" y="1538" width="104" height="100"/><use href="#sv-mini-card-104" x="194" y="1538" width="104" height="100"/>
+      <text x="70" y="1672" class="note">2列 × 3行 = 6卡（窄屏大卡）</text>
+      <text x="70" y="1696" class="tag">卡片大、易点；安全区充裕</text>
+    </g>
+    <g id="responsive-grid-3" data-columns="3" data-card-count="12" data-layout="standard-phone">
+      <path d="M394 1310H606Q620 1310 620 1324V1626Q620 1640 606 1640H394Q380 1640 380 1626V1324Q380 1310 394 1310Z" class="guide"/>
+      <use href="#sv-mini-card-68" x="388" y="1320" width="68" height="64"/><use href="#sv-mini-card-68" x="464" y="1320" width="68" height="64"/><use href="#sv-mini-card-68" x="540" y="1320" width="68" height="64"/>
+      <use href="#sv-mini-card-68" x="388" y="1392" width="68" height="64"/><use href="#sv-mini-card-68" x="464" y="1392" width="68" height="64"/><use href="#sv-mini-card-68" x="540" y="1392" width="68" height="64"/>
+      <use href="#sv-mini-card-68" x="388" y="1464" width="68" height="64"/><use href="#sv-mini-card-68" x="464" y="1464" width="68" height="64"/><use href="#sv-mini-card-68" x="540" y="1464" width="68" height="64"/>
+      <use href="#sv-mini-card-68" x="388" y="1536" width="68" height="64"/><use href="#sv-mini-card-68" x="464" y="1536" width="68" height="64"/><use href="#sv-mini-card-68" x="540" y="1536" width="68" height="64"/>
+      <text x="380" y="1672" class="note">3列 × 4行 = 12卡（标准手机）</text>
+      <text x="380" y="1696" class="tag">本状态稿采用的密度</text>
+    </g>
+    <g id="responsive-grid-4" data-columns="4" data-card-count="20" data-layout="wide-tablet">
+      <path d="M704 1310H916Q930 1310 930 1324V1626Q930 1640 916 1640H704Q690 1640 690 1626V1324Q690 1310 704 1310Z" class="guide"/>
+      <use href="#sv-mini-card-52" x="692" y="1318" width="52" height="48"/><use href="#sv-mini-card-52" x="750" y="1318" width="52" height="48"/><use href="#sv-mini-card-52" x="808" y="1318" width="52" height="48"/><use href="#sv-mini-card-52" x="866" y="1318" width="52" height="48"/>
+      <use href="#sv-mini-card-52" x="692" y="1372" width="52" height="48"/><use href="#sv-mini-card-52" x="750" y="1372" width="52" height="48"/><use href="#sv-mini-card-52" x="808" y="1372" width="52" height="48"/><use href="#sv-mini-card-52" x="866" y="1372" width="52" height="48"/>
+      <use href="#sv-mini-card-52" x="692" y="1426" width="52" height="48"/><use href="#sv-mini-card-52" x="750" y="1426" width="52" height="48"/><use href="#sv-mini-card-52" x="808" y="1426" width="52" height="48"/><use href="#sv-mini-card-52" x="866" y="1426" width="52" height="48"/>
+      <use href="#sv-mini-card-52" x="692" y="1480" width="52" height="48"/><use href="#sv-mini-card-52" x="750" y="1480" width="52" height="48"/><use href="#sv-mini-card-52" x="808" y="1480" width="52" height="48"/><use href="#sv-mini-card-52" x="866" y="1480" width="52" height="48"/>
+      <use href="#sv-mini-card-52" x="692" y="1534" width="52" height="48"/><use href="#sv-mini-card-52" x="750" y="1534" width="52" height="48"/><use href="#sv-mini-card-52" x="808" y="1534" width="52" height="48"/><use href="#sv-mini-card-52" x="866" y="1534" width="52" height="48"/>
+      <text x="690" y="1672" class="note">4列 × 5行 = 20卡（宽屏/平板）</text>
+      <text x="690" y="1696" class="tag">装饰带等比收窄，不压卡片</text>
+    </g>
+    <g id="responsive-grid-5" data-columns="5" data-card-count="30" data-layout="max-density">
+      <path d="M1014 1310H1226Q1240 1310 1240 1324V1626Q1240 1640 1226 1640H1014Q1000 1640 1000 1626V1324Q1000 1310 1014 1310Z" class="guide"/>
+      <use href="#sv-mini-card-40" x="998" y="1316" width="40" height="40"/><use href="#sv-mini-card-40" x="1044" y="1316" width="40" height="40"/><use href="#sv-mini-card-40" x="1090" y="1316" width="40" height="40"/><use href="#sv-mini-card-40" x="1136" y="1316" width="40" height="40"/><use href="#sv-mini-card-40" x="1182" y="1316" width="40" height="40"/>
+      <use href="#sv-mini-card-40" x="998" y="1362" width="40" height="40"/><use href="#sv-mini-card-40" x="1044" y="1362" width="40" height="40"/><use href="#sv-mini-card-40" x="1090" y="1362" width="40" height="40"/><use href="#sv-mini-card-40" x="1136" y="1362" width="40" height="40"/><use href="#sv-mini-card-40" x="1182" y="1362" width="40" height="40"/>
+      <use href="#sv-mini-card-40" x="998" y="1408" width="40" height="40"/><use href="#sv-mini-card-40" x="1044" y="1408" width="40" height="40"/><use href="#sv-mini-card-40" x="1090" y="1408" width="40" height="40"/><use href="#sv-mini-card-40" x="1136" y="1408" width="40" height="40"/><use href="#sv-mini-card-40" x="1182" y="1408" width="40" height="40"/>
+      <use href="#sv-mini-card-40" x="998" y="1454" width="40" height="40"/><use href="#sv-mini-card-40" x="1044" y="1454" width="40" height="40"/><use href="#sv-mini-card-40" x="1090" y="1454" width="40" height="40"/><use href="#sv-mini-card-40" x="1136" y="1454" width="40" height="40"/><use href="#sv-mini-card-40" x="1182" y="1454" width="40" height="40"/>
+      <use href="#sv-mini-card-40" x="998" y="1500" width="40" height="40"/><use href="#sv-mini-card-40" x="1044" y="1500" width="40" height="40"/><use href="#sv-mini-card-40" x="1090" y="1500" width="40" height="40"/><use href="#sv-mini-card-40" x="1136" y="1500" width="40" height="40"/><use href="#sv-mini-card-40" x="1182" y="1500" width="40" height="40"/>
+      <use href="#sv-mini-card-40" x="998" y="1546" width="40" height="40"/><use href="#sv-mini-card-40" x="1044" y="1546" width="40" height="40"/><use href="#sv-mini-card-40" x="1090" y="1546" width="40" height="40"/><use href="#sv-mini-card-40" x="1136" y="1546" width="40" height="40"/><use href="#sv-mini-card-40" x="1182" y="1546" width="40" height="40"/>
+      <text x="1000" y="1672" class="note">5列 × 6行 = 30卡（最大密度）</text>
+      <text x="1000" y="1696" class="tag">上上限：安全区仍留呼吸边距</text>
+    </g>
+    <g id="narrow-crop-strategy" data-viewport-width="375" data-viewport-height="667" data-scale="0.8" data-layer="narrow-crop-strategy">
+      <path d="M1340 1300H1640V1834H1340Z" fill="url(#table-base)"/>
+      <use href="#sv-cloud" transform="translate(1420 1330) scale(.5)" opacity=".9"/>
+      <use href="#sv-island" transform="translate(1390 1352) scale(.35)"/>
+      <use href="#sv-twin" data-pair="two-buds" transform="translate(1550 1330) scale(.3)"/>
+      <use href="#sv-ring" x="1354" y="1318" width="44" height="44"/>
+      <text x="1376" y="1346" text-anchor="middle" class="value" font-size="14">42</text>
+      <use href="#sv-chip" x="1408" y="1322" width="84" height="34"/>
+      <text x="1450" y="1344" text-anchor="middle" class="value" font-size="13">第 3 关</text>
+      <use href="#sv-chip" x="1500" y="1322" width="84" height="34"/>
+      <text x="1542" y="1344" text-anchor="middle" class="value" font-size="13">积分 120</text>
+      <use href="#sv-mini-card-104" x="1380" y="1400" width="104" height="100"/><use href="#sv-mini-card-104" x="1492" y="1400" width="104" height="100"/>
+      <use href="#sv-mini-card-104" x="1380" y="1508" width="104" height="100"/><use href="#sv-mini-card-104" x="1492" y="1508" width="104" height="100"/>
+      <use href="#sv-mini-card-104" x="1380" y="1616" width="104" height="100"/><use href="#sv-mini-card-104" x="1492" y="1616" width="104" height="100"/>
+      <path d="M1340 1770C1380 1755 1420 1750 1460 1760C1500 1770 1560 1765 1640 1750V1834H1340Z" fill="#FFFFFF" opacity=".9"/>
+      <use href="#sv-twin" data-pair="two-buds" transform="translate(1560 1790) scale(.3)"/>
+      <use href="#sv-pebble" transform="translate(1600 1810) scale(.7)"/>
+      <path data-part="side-wisp-cropped-left" d="M1318 1500C1330 1540 1322 1580 1332 1620" fill="none" stroke="#B8A9D6" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      <path data-part="side-wisp-cropped-right" d="M1662 1500C1650 1540 1658 1580 1648 1620" fill="none" stroke="#B8A9D6" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+      <path data-crop-mark="left" d="M1340 1480V1560" fill="none" stroke="#81739F" stroke-width="3" stroke-dasharray="4 4"/>
+      <path data-crop-mark="right" d="M1640 1480V1560" fill="none" stroke="#81739F" stroke-width="3" stroke-dasharray="4 4"/>
+      <text x="1352" y="1470" class="tag">裁切</text>
+      <text x="1602" y="1470" class="tag">裁切</text>
+      <path d="M1340 1300H1640V1834H1340Z" fill="none" stroke="#81739F" stroke-width="3" stroke-dasharray="8 6"/>
+      <text x="1490" y="1862" text-anchor="middle" class="note">视口 375×667（示意 0.8×）</text>
+      <g class="label">
+        <text x="1700" y="1330" class="name" font-size="18">窄屏裁切 / 缩放策略</text>
+        <text x="1700" y="1362" class="note">1. 窄屏裁切：左右装饰带（66px）整条裁掉；浮岛 / 云纹只保留不侵入安全区的部分。</text>
+        <text x="1700" y="1392" class="note">2. 缩放策略：桌布随视口等比缩放；列数随宽度 2→5 平滑增减，最小 2 列。</text>
+        <text x="1700" y="1422" class="note">3. 前景优先：倒计时 / 积分 / 卡片为独立前景层，永不只画在背景里。</text>
+        <text x="1700" y="1452" class="note">4. 防溢出：装饰带最大上 270 / 下 260；安全区 760×1030 不被挤压，无横向溢出。</text>
+        <text x="1700" y="1502" class="note">状态稿以 560×996 展示整桌；375 宽视口下同款桌布经裁切后仍完整承载 HUD、</text>
+        <text x="1700" y="1530" class="note">倒计时与 2 列卡片，装饰只剩上下带与残段侧纹。</text>
+      </g>
+    </g>
+  </g>
+  <g id="footer" class="label">
+    <text x="1250" y="2080" text-anchor="middle" class="note">四状态同一桌布，仅前景层与边缘氛围变化；本稿仅视觉资产，不接入 miniprogram，界面接入须另立卡并复用母版。</text>
+  </g>
+</svg>

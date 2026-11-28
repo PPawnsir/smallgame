@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卡片翻面预览 · design/canvas-assets/cards</title>
+<style>
+  body{font-family:'Microsoft YaHei','PingFang SC',Arial,sans-serif;margin:0;background:#F6F4F9;color:#344A52}
+  header{padding:18px 24px 6px}
+  header h1{font-size:20px;margin:0 0 4px}
+  header p{font-size:12px;color:#75708A;margin:0}
+  main{display:flex;flex-wrap:wrap;gap:16px;padding:10px 24px 30px;align-items:flex-start}
+  .stage-wrap{background:#fff;border:1px solid #DED8E9;border-radius:10px;padding:12px}
+  canvas#stage{display:block;width:920px;height:600px;background:#F6F4F9;border-radius:6px}
+  aside.controls{width:340px;display:flex;flex-direction:column;gap:14px}
+  .panel{background:#fff;border:1px solid #DED8E9;border-radius:10px;padding:12px 14px}
+  .panel h2{font-size:14px;margin:0 0 8px}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+  button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid #C9C2D8;border-radius:6px;background:#fff;color:#344A52;cursor:pointer}
+  button.primary{background:#55B698;border-color:#55B698;color:#fff;font-weight:700}
+  button.on{background:#55B698;border-color:#55B698;color:#fff}
+  input[type=range]{flex:1;accent-color:#55B698}
+  .t-label{font-size:12px;color:#75708A;min-width:70px;text-align:right}
+  .chk{font-size:13px;display:flex;align-items:center;gap:6px}
+  .fruits{display:flex;flex-wrap:wrap;gap:6px}
+  .fruits button{padding:3px 8px;font-size:12px}
+  .states{display:flex;gap:6px;flex-wrap:wrap}
+  .states button{padding:4px 10px;font-size:12px}
+  table.readout{width:100%;border-collapse:collapse;font-size:12px}
+  table.readout td{padding:2px 6px;border-bottom:1px dashed #EAE6F2}
+  table.readout td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:#55756D}
+  .foot{font-size:11px;color:#75708A;margin-top:4px}
+</style>
+</head>
+<body>
+<header>
+  <h1>卡片翻面程序时间轴预览（B · cards）</h1>
+  <p>播放 / 暂停 / 拖动时间轴 · 切换 15 水果与四类状态 · 中点精确换面（520ms / easeInOutCubic / 横缩 |cos|）· 减少动态对照 —— 全离线（preview-data.js 内嵌 data URI，无任何网络请求）</p>
+</header>
+<main>
+  <section class="stage-wrap"><canvas id="stage" width="920" height="600"></canvas></section>
+  <aside class="controls">
+    <div class="panel">
+      <h2>时间轴</h2>
+      <div class="row">
+        <button id="play" class="primary">播放</button>
+        <button id="reset">复位 0ms</button>
+        <button id="beforeMid">中点前一帧</button>
+        <button id="atMid">中点换面帧</button>
+      </div>
+      <div class="row">
+        <input type="range" id="timeline" min="0" max="520" step="1" value="0">
+        <span class="t-label" id="tLabel">0ms</span>
+      </div>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="reduced"> 减少动态 reducedMotion</label>
+        <label class="chk">翻面方向
+          <select id="startFace">
+            <option value="back" selected>背面 → 卡面</option>
+            <option value="front">卡面 → 背面</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>水果（15，复用原图）</h2>
+      <div class="fruits" id="fruits"></div>
+    </div>
+    <div class="panel">
+      <h2>状态覆盖层（SceneFrame 字段）</h2>
+      <div class="states" id="states">
+        <button data-state="none" class="on">无</button>
+        <button data-state="candidate">candidate 候选</button>
+        <button data-state="precise">precise 精准</button>
+        <button data-state="matched">matched 配对</button>
+        <button data-state="mismatch">mismatch 失配</button>
+      </div>
+      <div class="foot" id="stateNote">状态为独立语义覆盖层：ring 形状 + 图形符号 + 文字标签，不只靠颜色。</div>
+    </div>
+    <div class="panel">
+      <h2>姿势读数</h2>
+      <table class="readout" id="readout"></table>
+      <div class="foot">缩放永不为负（scaleX ≥ 0，中点宽度 0）；明暗 0.62–1 由时间推导。</div>
+    </div>
+  </aside>
+</main>
+<script src="preview-data.js"></script>
+<script src="motion.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

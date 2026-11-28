@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="316" viewBox="0 0 268 316" role="img" aria-label="记忆翻牌卡背双生纹">
+<title>卡背 · 深色双生纹（cardBackTop→cardBackBottom 145° + 双生点标）</title>
+<defs>
+<linearGradient id="back" x1="0.2132" y1="0.0904" x2="0.7868" y2="0.9096">
+<stop offset="0" stop-color="#527D88"/>
+<stop offset="1" stop-color="#345765"/>
+</linearGradient>
+<radialGradient id="hl" cx="0.22" cy="0.14" r="0.33">
+<stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+<stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="card"><rect x="2" y="2" width="264" height="312" rx="24" ry="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect x="2" y="2" width="264" height="312" rx="24" ry="24" fill="url(#back)"/>
+<rect x="2" y="2" width="264" height="312" rx="24" ry="24" fill="url(#hl)"/>
+<circle cx="134" cy="158" r="56" fill="none" stroke="#E8DEB4" stroke-opacity="0.18" stroke-width="2"/>
+<circle cx="119" cy="158" r="34" fill="none" stroke="#F2D89D" stroke-opacity="0.85" stroke-width="5"/>
+<circle cx="149" cy="158" r="34" fill="none" stroke="#F2D89D" stroke-opacity="0.85" stroke-width="5"/>
+<rect x="9" y="9" width="250" height="298" rx="17" ry="17" fill="none" stroke="#F0E2B5" stroke-opacity="0.32" stroke-width="2"/>
+</g>
+<rect x="2" y="2" width="264" height="312" rx="24" ry="24" fill="none" stroke="#345765" stroke-width="4" clip-path="url(#card)"/>
+</svg>

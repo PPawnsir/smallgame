@@ -1,0 +1,10 @@
+{
+  "deviceOrientation": "portrait",
+  "subpackages": [
+    {
+      "name": "canvas-runtime",
+      "root": "canvas-runtime",
+      "pages": []
+    }
+  ]
+}

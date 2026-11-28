@@ -1,0 +1,234 @@
+{
+  "schema": "memory-match.lab-visual-review.wechat-performance.v1",
+  "task": "task-mwu5d5td-5",
+  "batch": "wechat-capture-batch-1",
+  "generatedAt": "2026-11-24T08:25:13.160Z",
+  "startedAt": "2026-11-24T08:24:59.309Z",
+  "finishedAt": "2026-11-24T08:25:13.160Z",
+  "project": {
+    "appid": "wx1fffb68bc94665b0",
+    "appidFormal": true,
+    "compileType": "game",
+    "compileTypeGame": true
+  },
+  "captureChannel": "unavailable",
+  "automationChannel": {
+    "url": "ws://127.0.0.1:9420",
+    "reachable": true,
+    "toolInfo": {
+      "version": "2.02.2609250",
+      "SDKVersion": "3.18.0"
+    },
+    "appProbe": {
+      "ok": false,
+      "error": "timeout waiting for automator response"
+    },
+    "screenshotProbe": null,
+    "attempts": [
+      {
+        "method": "Tool.getInfo",
+        "ok": true
+      },
+      {
+        "method": "App.callFunction",
+        "ok": false,
+        "error": "timeout waiting for automator response"
+      }
+    ],
+    "transcript": [
+      {
+        "at": "2026-11-24T08:24:59.370Z",
+        "method": "Tool.getInfo",
+        "ok": true,
+        "detail": "{\"version\":\"2.02.2609250\",\"SDKVersion\":\"3.18.0\"}"
+      },
+      {
+        "at": "2026-11-24T08:25:09.381Z",
+        "method": "App.callFunction",
+        "ok": false,
+        "detail": "timeout waiting for automator response"
+      }
+    ],
+    "conclusion": "Tool.* 可达而 App.* 全部超时＝微信开发者工具自动化 App 层不可用（与 docs/WECHAT_ACCEPTANCE.md 2026-11-24 记录一致）；Tool.getInfo=OK(2.02.2609250)，App.callFunction=timeout waiting for automator response",
+    "note": "Tool.* 可达而 App.* 全部超时＝微信开发者工具自动化 App 层不可用（与 docs/WECHAT_ACCEPTANCE.md 2026-11-24 记录一致）"
+  },
+  "manualExport": {
+    "inbox": "_scratch/wechat-manual-inbox",
+    "available": false,
+    "reason": "_scratch/wechat-manual-inbox/manual-manifest.json 不存在（本轮无人工导出）",
+    "problems": [],
+    "declared": null
+  },
+  "baselinePlan": {
+    "sourceFile": "baseline-manifest.json",
+    "seed": 20261121,
+    "viewports": [
+      {
+        "width": 390,
+        "height": 844,
+        "rows": 21
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "rows": 21
+      }
+    ],
+    "alignment": "第 4 张 baseline-manifest.json 逐行 seed/level/pet/phase 期望（采集推进与 seedParity 比对共用同一来源）"
+  },
+  "seedParity": {
+    "status": "not-aligned",
+    "channel": "unavailable",
+    "baselineSeed": 20261121,
+    "rowsChecked": 0,
+    "reason": "无真实采集行可比对（采集通道不可用或采集失败）"
+  },
+  "pipelineSelfTest": {
+    "status": "passed",
+    "mode": "in-memory-synthetic-round-trip（确定性合成像素，非微信渲染，不落盘交付名文件）",
+    "rowsPerViewport": 21,
+    "viewports": [
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "contactSheet": {
+          "width": 390,
+          "height": 18670,
+          "rowPixelsVerified": 21
+        },
+        "comparisonSheet": {
+          "width": 788,
+          "height": 18670,
+          "labRowRegionsMatch": 21,
+          "syntheticRowRegionsMatch": 21
+        }
+      },
+      {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "contactSheet": {
+          "width": 320,
+          "height": 12874,
+          "rowPixelsVerified": 21
+        },
+        "comparisonSheet": {
+          "width": 648,
+          "height": 12874,
+          "labRowRegionsMatch": 21,
+          "syntheticRowRegionsMatch": 21
+        }
+      }
+    ],
+    "failureCount": 0,
+    "failures": []
+  },
+  "staleDeliverablesRemoved": [],
+  "performance": {
+    "source": "not-measured",
+    "reason": "自动化通道不可用（Tool.* 可达而 App.* 全部超时＝微信开发者工具自动化 App 层不可用（与 docs/WECHAT_ACCEPTANCE.md 2026-11-24 记录一致）；Tool.getInfo=OK(2.02.2609250)，App.callFunction=timeout waiting for automator response）；禁止以 Chrome/Node 数字冒充微信渲染帧",
+    "frameCount": null,
+    "p95Ms": null,
+    "maxMs": null
+  },
+  "imageLoadFailures": null,
+  "imageLoadFailuresReason": "自动通道不可用时为 null（真实微信运行时 resourceIssues 待通道恢复后采集；不以离线推断冒充）",
+  "rafActive": null,
+  "rafActiveReason": "同上：需游戏上下文可达后实测",
+  "packages": {
+    "measuredAt": "2026-11-24T08:25:09.411Z",
+    "method": "miniprogram/ 文件系统逐文件求和（静态包体事实，非模拟器读数）",
+    "mainPackage": {
+      "fileCount": 86,
+      "bytes": 1830872,
+      "mib": 1.746,
+      "limitBytes": 2097152,
+      "within2MiB": true
+    },
+    "subpackage": {
+      "name": "canvas-runtime",
+      "fileCount": 4,
+      "bytes": 1003937,
+      "files": [
+        "canvas-runtime\\assets\\pet-rig\\dou-hao-wei.atlas.png",
+        "canvas-runtime\\assets\\pet-rig\\pu-tong.atlas.png",
+        "canvas-runtime\\assets\\pet-rig\\tuan-yi-zai.atlas.png",
+        "canvas-runtime\\game.js"
+      ]
+    },
+    "atlasPngBytes": 1003694,
+    "audioBytes": 469831
+  },
+  "captures": {
+    "channel": "none",
+    "rows": [],
+    "seedParity": {
+      "status": "not-aligned",
+      "channel": "unavailable",
+      "baselineSeed": 20261121,
+      "rowsChecked": 0,
+      "reason": "无真实采集行可比对（采集通道不可用或采集失败）"
+    },
+    "contextProbe": null,
+    "driverProbe": null,
+    "driverAvailable": null,
+    "viewportFailures": [],
+    "reason": "无可用真实采集通道；minigame-*.png 与 comparison-*.png 保持不存在（不伪造），修复卡落地后重新采集"
+  },
+  "sheets": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "minigameSheet": "minigame-390x844.png",
+      "comparisonSheet": "comparison-390x844.png",
+      "status": "pending-recapture",
+      "reason": "采集通道不可用（Tool.* 可达而 App.* 全部超时＝微信开发者工具自动化 App 层不可用（与 docs/WECHAT_ACCEPTANCE.md 2026-11-24 记录一致）；Tool.getInfo=OK(2.02.2609250)，App.callFunction=timeout waiting for automator response）"
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "minigameSheet": "minigame-320x568.png",
+      "comparisonSheet": "comparison-320x568.png",
+      "status": "pending-recapture",
+      "reason": "采集通道不可用（Tool.* 可达而 App.* 全部超时＝微信开发者工具自动化 App 层不可用（与 docs/WECHAT_ACCEPTANCE.md 2026-11-24 记录一致）；Tool.getInfo=OK(2.02.2609250)，App.callFunction=timeout waiting for automator response）"
+    }
+  ],
+  "devices": {
+    "devtoolsSimulator": {
+      "executed": false,
+      "evidence": "未执行：Tool.* 可达而 App.* 全部超时＝微信开发者工具自动化 App 层不可用（与 docs/WECHAT_ACCEPTANCE.md 2026-11-24 记录一致）；Tool.getInfo=OK(2.02.2609250)，App.callFunction=timeout waiting for automator response"
+    },
+    "android": {
+      "executed": false,
+      "note": "本机无 adb 与 Android 真机；保留未执行，不填通过",
+      "p95Ms": null,
+      "maxMs": null,
+      "imageLoadFailures": null
+    },
+    "ios": {
+      "executed": false,
+      "note": "本机无 ideviceinfo 与 iOS 真机；保留未执行，不填通过",
+      "p95Ms": null,
+      "maxMs": null,
+      "imageLoadFailures": null
+    }
+  },
+  "preservedStatusQuoEvidence": [
+    "_scratch/wechat-minigame-final-screen.png（2026-11-24 10:43 微信开发者工具画面，现状证据）",
+    "_scratch/wechat-minigame-screen.png（同上，胜负弹层）",
+    "_scratch/wechat-minigame-playing-screen.png 与 wechat-minigame-playing-screen-2.png（同上，进行中画面）",
+    "design/lab-visual-review/lab-baseline-390x844.png 与 lab-baseline-320x568.png（第 4 张 Lab 基准，供对拍）"
+  ],
+  "visualReview": {
+    "status": "rejected",
+    "source": "用户 2026-11-24 手动体验正式反馈（主窗口干预转达）；详见 user-review.json",
+    "workerSelfApproval": false
+  }
+}

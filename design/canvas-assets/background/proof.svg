@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- proof.svg — 三主题精修背景 proof（scene-theme 富渲染静态终态 t=0，手作设计源） -->
+<!-- 粒子位置/透明度 = computeSceneAmbient(seed=20261121, t=0, 390×844) 逐元素一致； -->
+<!-- 地标几何与 miniprogram/components/canvas-stage/scene-theme.ts 富路径同公式。 -->
+<!-- 本文件为本批手作设计源：整合卡收编 generate.mjs 时重建 manifest 登记与 preview-data。 -->
+<!-- 细节放大 = 同一几何的局部 crop（translate+scale），取景框在主面板以金色虚线 ①②③ 标注。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="720" viewBox="0 0 1240 720">
+<defs>
+<linearGradient id="skyF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d9f2"/><stop offset="0.42" stop-color="#cfe8f5"/><stop offset="0.72" stop-color="#eaf6fd"/><stop offset="1" stop-color="#ffe9c4"/></linearGradient>
+<linearGradient id="skyM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2fbf5"/><stop offset="0.5" stop-color="#dcf5e8"/><stop offset="1" stop-color="#bfe6d2"/></linearGradient>
+<linearGradient id="skyS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0722"/><stop offset="0.45" stop-color="#1c1038"/><stop offset="0.78" stop-color="#2c1b4e"/><stop offset="1" stop-color="#45285e"/></linearGradient>
+<radialGradient id="pSunGlow"><stop offset="0" stop-color="#ffe9a8" stop-opacity="0.52"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+<radialGradient id="pSunCore"><stop offset="0" stop-color="#fff6c9" stop-opacity="0.75"/><stop offset="1" stop-color="#fff6c9" stop-opacity="0"/></radialGradient>
+<radialGradient id="pDust"><stop offset="0" stop-color="#fff3c4" stop-opacity="1"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient>
+<radialGradient id="pWarm"><stop offset="0" stop-color="#fff6d8" stop-opacity="0.2"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
+<linearGradient id="pShaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4" stop-opacity="1"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></linearGradient>
+<radialGradient id="pFirefly"><stop offset="0" stop-color="#ffe98a" stop-opacity="1"/><stop offset="1" stop-color="#ffe98a" stop-opacity="0"/></radialGradient>
+<linearGradient id="pGroundMint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7a58" stop-opacity="0"/><stop offset="1" stop-color="#2f7a58" stop-opacity="0.16"/></linearGradient>
+<radialGradient id="pMoonGlow"><stop offset="0" stop-color="#f6efdc" stop-opacity="0.32"/><stop offset="1" stop-color="#f6efdc" stop-opacity="0"/></radialGradient>
+<radialGradient id="pHorizon"><stop offset="0" stop-color="#6a4a7a" stop-opacity="0.16"/><stop offset="1" stop-color="#6a4a7a" stop-opacity="0"/></radialGradient>
+<linearGradient id="pBand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9e4ff" stop-opacity="0"/><stop offset="0.5" stop-color="#e9e4ff" stop-opacity="0.09"/><stop offset="1" stop-color="#e9e4ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="pGroundS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1233" stop-opacity="0"/><stop offset="0.4" stop-color="#1c1233" stop-opacity="0.85"/><stop offset="1" stop-color="#241540" stop-opacity="1"/></linearGradient>
+<linearGradient id="pTent" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#caa36b"/><stop offset="1" stop-color="#8f6b42"/></linearGradient>
+<radialGradient id="pGlow"><stop offset="0" stop-color="#f4c06a" stop-opacity="0.3"/><stop offset="1" stop-color="#f4c06a" stop-opacity="0"/></radialGradient>
+<radialGradient id="pFire"><stop offset="0" stop-color="#f4c06a" stop-opacity="0.26"/><stop offset="1" stop-color="#f4c06a" stop-opacity="0"/></radialGradient>
+<radialGradient id="pEmber"><stop offset="0" stop-color="#ffb257" stop-opacity="1"/><stop offset="1" stop-color="#ffb257" stop-opacity="0"/></radialGradient>
+<linearGradient id="pPlateTextLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.085"/></linearGradient>
+<linearGradient id="pPlateBoardLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.12" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="pPlateTextDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#180e30" stop-opacity="0.38"/><stop offset="1" stop-color="#180e30" stop-opacity="0.095"/></linearGradient>
+<linearGradient id="pPlateBoardDark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#180e30" stop-opacity="0"/><stop offset="0.12" stop-color="#180e30" stop-opacity="0.14"/><stop offset="0.88" stop-color="#180e30" stop-opacity="0.14"/><stop offset="1" stop-color="#180e30" stop-opacity="0"/></linearGradient>
+<linearGradient id="pRockFar" x1="0" y1="189.9" x2="0" y2="234.7" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0d6e8"/><stop offset="0.5" stop-color="#cfc0da"/><stop offset="1" stop-color="#b3a3c4"/></linearGradient>
+<linearGradient id="pRockMid" x1="0" y1="282.7" x2="0" y2="351" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cab4a6"/><stop offset="0.5" stop-color="#b39a8b"/><stop offset="1" stop-color="#8f776b"/></linearGradient>
+<linearGradient id="pRockNear" x1="0" y1="405.1" x2="0" y2="506.2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a5897a"/><stop offset="0.5" stop-color="#8d6e5c"/><stop offset="1" stop-color="#6b5245"/></linearGradient>
+<linearGradient id="pGrassFar" x1="0" y1="173.9" x2="0" y2="193.9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d3ecdd"/><stop offset="1" stop-color="#b7d9c0"/></linearGradient>
+<linearGradient id="pGrassMid" x1="0" y1="258.3" x2="0" y2="284.6" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a9dbbc"/><stop offset="1" stop-color="#8fc9a4"/></linearGradient>
+<linearGradient id="pGrassNear" x1="0" y1="369" x2="0" y2="407.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8fce9c"/><stop offset="1" stop-color="#6db887"/></linearGradient>
+<clipPath id="clipP"><rect x="0" y="0" width="390" height="844"/></clipPath>
+<clipPath id="clipD"><rect x="0" y="0" width="210" height="148" rx="6"/></clipPath>
+</defs>
+<rect x="0" y="0" width="1240" height="720" fill="#F6F4F9"/>
+<text x="40" y="44" font-size="24" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">三主题精修背景 · proof（scene-theme 富渲染静态终态 t=0）</text>
+<text x="40" y="68" font-size="12" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">seed=20261121 · 视口 390×844 · 渐变/贝塞尔/弧线/多层地标 · 粒子位置与透明度 = computeSceneAmbient(t=0) 逐元素一致 · 红虚线 = 棋盘/文字安全区（高对比粒子禁入）· 金虚线 = 细节取景框</text>
+
+<!-- ===================== 面板 1：浮岛晨光 ===================== -->
+<g transform="translate(40,100) scale(0.46)">
+<g clip-path="url(#clipP)">
+<rect x="0" y="0" width="390" height="844" fill="url(#skyF)"/>
+<circle cx="304.2" cy="109.7" r="66.3" fill="url(#pSunGlow)"/>
+<circle cx="304.2" cy="109.7" r="23.4" fill="url(#pSunCore)"/>
+<circle cx="304.2" cy="109.7" r="13.65" fill="#fffbe0"/>
+<!-- 远岛（大气透视最浅） -->
+<path d="M217.6,189.9 C222.4,179 237.4,173.3 249.6,173.9 C267.2,174.5 278.4,180.3 281.6,189.9 Z" fill="url(#pGrassFar)"/>
+<path d="M226.6,189.2 C230.4,180.3 243.2,176.5 252.8,174.1 C244.5,183.5 236.8,187.3 226.6,189.2 Z" fill="#d3ecdd" fill-opacity="0.5"/>
+<path d="M217.6,193.1 C226.6,207.5 235.5,219.3 244.5,227.7 C247.7,231.3 250.2,233.1 252.2,233.1 C257.3,225.7 265.6,215.5 274.6,205.9 C278.4,200.8 281.6,196.9 281.6,193.1 Z" fill="url(#pRockFar)"/>
+<path d="M252.2,233.1 C257.3,225.7 265.6,215.5 274.6,205.9 C278.4,200.8 281.6,196.9 281.6,193.1 L264.3,193.1 C262,207 257.8,221.8 252.2,233.1 Z" fill="#b3a3c4" fill-opacity="0.32"/>
+<path d="M237.4,196.9 C232.9,208.5 232.9,208.5 236.8,219.3" stroke="#9cc4ac" stroke-width="1.44" fill="none"/>
+<circle cx="236.8" cy="220.9" r="2.4" fill="#a8cdb6"/>
+<path d="M259.2,199.5 C263.1,211 263.1,211 259.9,222" stroke="#9cc4ac" stroke-width="1.44" fill="none"/>
+<circle cx="259.9" cy="223.6" r="2.4" fill="#a8cdb6"/>
+<!-- 云带（4 朵，t=0 精确位） -->
+<g fill="#ffffff" opacity="0.414"><circle cx="10.6" cy="58.3" r="29.7"/><circle cx="58.2" cy="34.5" r="38.7"/><circle cx="96.8" cy="49.3" r="29.7"/><circle cx="40.3" cy="61.3" r="26.8"/><circle cx="76" cy="62.7" r="25.3"/></g>
+<g fill="#ffffff" opacity="0.503"><circle cx="173.1" cy="107.5" r="28.5"/><circle cx="218.6" cy="84.7" r="37"/><circle cx="255.6" cy="99" r="28.5"/><circle cx="201.6" cy="110.4" r="25.6"/><circle cx="235.7" cy="111.8" r="24.2"/></g>
+<g fill="#ffffff" opacity="0.419"><circle cx="277.6" cy="53.3" r="25.8"/><circle cx="319" cy="32.6" r="33.6"/><circle cx="352.6" cy="45.6" r="25.8"/><circle cx="303.6" cy="55.9" r="23.3"/><circle cx="334.5" cy="57.2" r="22"/></g>
+<g fill="#ffffff" opacity="0.444"><circle cx="102.4" cy="193.3" r="33.8"/><circle cx="156.5" cy="166.3" r="43.9"/><circle cx="200.4" cy="183.2" r="33.8"/><circle cx="136.2" cy="196.7" r="30.4"/><circle cx="176.7" cy="198.3" r="28.7"/></g>
+<!-- 中岛 -->
+<path d="M21.45,282.7 C10,266.1 33.6,257.3 70.2,258.3 C97,259.3 114.1,268 119,282.7 Z" fill="url(#pGrassMid)"/>
+<path d="M35.1,282.7 C40.95,268.05 60.45,262.2 75.07,263.2 C62.4,272.9 50.7,278.8 35.1,282.7 Z" fill="#a9dbbc" fill-opacity="0.5"/>
+<path d="M21.45,287.6 C35.1,309.5 48.75,327.6 62.4,340.3 C67.3,345.6 71.2,348.5 74.1,348.5 C81.9,337.3 94.6,321.7 108.2,307.1 C114.1,299.3 119,293.4 119,287.6 Z" fill="url(#pRockMid)"/>
+<path d="M74.1,348.5 C81.9,337.3 94.6,321.7 108.2,307.1 C114.1,299.3 119,293.4 119,287.6 L92.7,287.6 C89.8,307.1 83.1,332.3 74.1,348.5 Z" fill="#8f776b" fill-opacity="0.32"/>
+<path d="M51.7,293.5 C44.8,311 44.8,311 50.7,327.6" stroke="#6faf8a" stroke-width="2.19" fill="none"/>
+<circle cx="50.7" cy="330" r="3.66" fill="#7cc49c"/>
+<path d="M84.8,297.4 C90.6,312 90.6,312 85.7,325.7" stroke="#6faf8a" stroke-width="2.19" fill="none"/>
+<circle cx="85.7" cy="328.1" r="3.66" fill="#7cc49c"/>
+<!-- 近岛（含小树） -->
+<path d="M208.65,405.1 C197.5,380.6 253.3,367.6 280.8,369 C320.4,370.5 345.6,383.4 352.95,405.1 Z" fill="url(#pGrassNear)"/>
+<path d="M228.7,403.7 C237.4,383.6 266.3,374.8 288,376.2 C269.3,390.3 251.2,399.3 228.7,403.7 Z" fill="#8fce9c" fill-opacity="0.5"/>
+<path d="M208.65,412.3 C228.9,444.8 249.1,471.5 269.3,491.2 C276.5,499.1 282.2,503.4 286.6,503.4 C298.1,486.9 316.9,465.2 337,441.2 C345.8,429.6 352.95,421 352.95,412.3 Z" fill="url(#pRockNear)"/>
+<path d="M286.6,503.4 C298.1,486.9 316.9,465.2 337,441.2 C345.8,429.6 352.95,421 352.95,412.3 L313.8,412.3 C309.3,442.5 300.6,476.4 286.6,503.4 Z" fill="#6b5245" fill-opacity="0.32"/>
+<path d="M253.3,421 C243.2,446.9 243.2,446.9 251.9,470.8" stroke="#4f9a6c" stroke-width="3.25" fill="none"/>
+<circle cx="251.9" cy="474.4" r="5.4" fill="#5fae85"/>
+<path d="M302.4,426.8 C311.1,448.5 311.1,448.5 303.8,468.7" stroke="#4f9a6c" stroke-width="3.25" fill="none"/>
+<circle cx="303.8" cy="472.3" r="5.4" fill="#5fae85"/>
+<path d="M273.6,393.6 Q272.1,380.6 275,371.9" stroke="#8d6e52" stroke-width="4.3" fill="none"/>
+<g fill="#4f9a6c" opacity="0.92"><circle cx="275" cy="364.7" r="12.3"/><circle cx="263.4" cy="370.4" r="9.4"/><circle cx="286.6" cy="369" r="8.7"/></g>
+<!-- 光尘（7 点，t=0 精确位/透明度） -->
+<circle cx="46" cy="402.7" r="5.4" fill="url(#pDust)" opacity="0.189"/>
+<circle cx="127.5" cy="236.7" r="9.9" fill="url(#pDust)" opacity="0.203"/>
+<circle cx="303.8" cy="439.6" r="5.1" fill="url(#pDust)" opacity="0.18"/>
+<circle cx="344.9" cy="316.7" r="9.3" fill="url(#pDust)" opacity="0.185"/>
+<circle cx="332.1" cy="133.4" r="11.2" fill="url(#pDust)" opacity="0.164"/>
+<circle cx="110.1" cy="465.8" r="8.6" fill="url(#pDust)" opacity="0.212"/>
+<circle cx="273.5" cy="273.7" r="8.3" fill="url(#pDust)" opacity="0.217"/>
+<!-- 漂浮叶（6 片，t=0 精确位/旋转/透明度；侧边/底带禁入安全区） -->
+<g transform="translate(4.2,366.2) rotate(68.8)"><path d="M0,-12.75 C9.44,-6.63 9.44,7.01 0,12.75 C-9.44,7.01 -9.44,-6.63 0,-12.75 Z" fill="#55B698" fill-opacity="0.596"/><path d="M0,-9.98 Q1.79,0 0,9.98" stroke="#2f6b55" stroke-width="1.28" fill="none" opacity="0.596"/></g>
+<g transform="translate(382.2,600.5) rotate(203.5)"><path d="M0,-11.65 C8.62,-6.06 8.62,6.4 0,11.65 C-8.62,6.4 -8.62,-6.06 0,-11.65 Z" fill="#F4C66D" fill-opacity="0.495"/><path d="M0,-9.12 Q1.63,0 0,9.12" stroke="#a87c2a" stroke-width="1.17" fill="none" opacity="0.495"/></g>
+<g transform="translate(316.7,790.9) rotate(348.2)"><path d="M0,-13.05 C9.66,-6.79 9.66,7.17 0,13.05 C-9.66,7.17 -9.66,-6.79 0,-13.05 Z" fill="#B9A8DA" fill-opacity="0.589"/><path d="M0,-10.22 Q1.84,0 0,10.22" stroke="#6f5e9c" stroke-width="1.31" fill="none" opacity="0.589"/></g>
+<g transform="translate(6.4,371.5) rotate(300.6)"><path d="M0,-11.3 C8.36,-5.88 8.36,6.22 0,11.3 C-8.36,6.22 -8.36,-5.88 0,-11.3 Z" fill="#55B698" fill-opacity="0.623"/><path d="M0,-8.85 Q1.58,0 0,8.85" stroke="#2f6b55" stroke-width="1.13" fill="none" opacity="0.623"/></g>
+<g transform="translate(379.7,584.3) rotate(5.7)"><path d="M0,-11.25 C8.33,-5.85 8.33,6.19 0,11.25 C-8.33,6.19 -8.33,-5.85 0,-11.25 Z" fill="#F4C66D" fill-opacity="0.636"/><path d="M0,-8.81 Q1.58,0 0,8.81" stroke="#a87c2a" stroke-width="1.13" fill="none" opacity="0.636"/></g>
+<g transform="translate(298.7,754.8) rotate(57.3)"><path d="M0,-11.65 C8.62,-6.06 8.62,6.4 0,11.65 C-8.62,6.4 -8.62,-6.06 0,-11.65 Z" fill="#B9A8DA" fill-opacity="0.702"/><path d="M0,-9.12 Q1.63,0 0,9.12" stroke="#6f5e9c" stroke-width="1.17" fill="none" opacity="0.702"/></g>
+<!-- 安全区稳定底板（文字/棋盘，不随时间变化） -->
+<rect x="23.4" y="33.8" width="343.2" height="126.6" fill="url(#pPlateTextLight)"/>
+<rect x="39" y="202.6" width="312" height="455.8" fill="url(#pPlateBoardLight)"/>
+<!-- 安全区叠加（棋盘/文字） -->
+<rect x="39" y="202.6" width="312" height="455.8" fill="rgba(216,60,60,0.05)" stroke="#D85A5A" stroke-width="4.3" stroke-dasharray="10 7"/>
+<rect x="23.4" y="33.8" width="343.2" height="126.6" fill="rgba(216,60,60,0.05)" stroke="#D85A5A" stroke-width="4.3" stroke-dasharray="10 7"/>
+</g>
+</g>
+<rect x="40" y="100" width="179.4" height="388.2" fill="none" stroke="#B9B3C9" stroke-width="1.5" rx="4"/>
+<!-- ① 取景框：近岛局部 crop (192,348)–(360,512) -->
+<rect x="128.3" y="260.1" width="77.3" height="75.4" fill="rgba(217,160,54,0.10)" stroke="#D9A036" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="112" y="258" font-size="14" font-weight="bold" fill="#B07E1E" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">①</text>
+<text x="40" y="512" font-size="14" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">浮岛晨光 · 390×844</text>
+<text x="40" y="528" font-size="10" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">floating-island</text>
+<text x="40" y="544" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">晨空 4 段渐变 · 太阳光晕（径向渐变）</text>
+<text x="40" y="559" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">三层浮岛：草穹顶 / 倒锥岩底 / 垂藤</text>
+<text x="40" y="574" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">近岛小树 · 云带×4（96/120s 双循环）</text>
+<text x="40" y="589" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">光尘×7（9s 呼吸）· 漂浮叶×6</text>
+<text x="40" y="604" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">漂浮叶 15/18/21s 自旋 · 安全区禁入</text>
+
+<!-- ===================== 面板 2：薄荷林地 ===================== -->
+<g transform="translate(280,100) scale(0.46)">
+<g clip-path="url(#clipP)">
+<rect x="0" y="0" width="390" height="844" fill="url(#skyM)"/>
+<circle cx="70.2" cy="84.4" r="132.6" fill="url(#pWarm)"/>
+<!-- 远景林线（双排贝塞尔树冠拱） -->
+<path d="M0,181.4 C12.3,156.1 27.9,144.3 55.7,177.3 C68,144.3 83.6,144.3 111.4,175.5 C123.7,159.5 139.3,159.5 167.1,177.9 C179.8,139.2 195.4,139.2 222.9,174.7 C235.1,152.7 250.7,152.7 278.6,176.8 C290.8,146 306.5,146 334.3,175.7 C346.6,157.8 362.2,157.8 390,177.6 L390,299.2 L0,299.2 Z" fill="#a9cfba" fill-opacity="0.8"/>
+<path d="M0,227.9 C12.3,194.1 27.9,204.3 55.7,222.5 C68,204.3 83.6,204.3 111.4,224.1 C123.7,189.1 139.3,189.1 167.1,221.7 C179.8,202.6 195.4,202.6 222.9,223.8 C235.1,185.7 250.7,185.7 278.6,221.1 C290.8,206 306.5,206 334.3,224.4 C346.6,195.8 362.2,195.8 390,222.8 L390,346.1 L0,346.1 Z" fill="#93c2a8" fill-opacity="0.9"/>
+<!-- 透光光柱（斜射梯形 + 渐隐；t=0 呼吸相位） -->
+<g transform="translate(93.6,42.2) rotate(-29.8)" opacity="0.182"><path d="M-11.7,0 L11.7,0 L32.3,388.2 L-32.3,388.2 Z" fill="url(#pShaft)"/></g>
+<g transform="translate(214.5,25.3) rotate(-29.8)" opacity="0.198"><path d="M-13.6,0 L13.6,0 L37.3,388.2 L-37.3,388.2 Z" fill="url(#pShaft)"/></g>
+<!-- 中景树×5（树干 + 双色三层林冠 + 根影；林冠 16s 摆动 t=0 位） -->
+<path d="M30.7,337.6 L35.3,269 L42.7,269 L47.3,337.6 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="39" cy="250.1" r="35.5"/><circle cx="13" cy="271.4" r="26"/><circle cx="67.4" cy="266.1" r="23.6"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="31.9" cy="245.4" r="23.6"/><circle cx="10.6" cy="261.9" r="16.5"/></g>
+<ellipse cx="39" cy="337.6" rx="56.7" ry="11.8" fill="#4f9a6c" fill-opacity="0.18"/>
+<path d="M107.8,354.5 L112.4,278.6 L121.6,278.6 L126.2,354.5 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="117" cy="257.7" r="39.2"/><circle cx="88.2" cy="281.2" r="28.8"/><circle cx="148.4" cy="274.7" r="26.2"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="109.1" cy="252.4" r="26.2"/><circle cx="85.5" cy="270.8" r="18.3"/></g>
+<ellipse cx="117" cy="354.5" rx="62.8" ry="13.1" fill="#4f9a6c" fill-opacity="0.18"/>
+<path d="M192.8,337.6 L197.8,254.4 L207.8,254.4 L212.8,337.6 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="202.8" cy="231.5" r="43.1"/><circle cx="170.7" cy="257.3" r="31.6"/><circle cx="237.1" cy="250.1" r="28.7"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="194.2" cy="225.7" r="28.7"/><circle cx="168.3" cy="245.8" r="20.1"/></g>
+<ellipse cx="202.8" cy="337.6" rx="68.9" ry="14.4" fill="#4f9a6c" fill-opacity="0.18"/>
+<path d="M280.4,354.5 L285,285.9 L292.2,285.9 L296.8,354.5 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="288.6" cy="267" r="35.5"/><circle cx="262.6" cy="288.2" r="26"/><circle cx="317" cy="283" r="23.6"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="281.5" cy="262.3" r="23.6"/><circle cx="257.6" cy="278.8" r="16.5"/></g>
+<ellipse cx="288.6" cy="354.5" rx="56.7" ry="11.8" fill="#4f9a6c" fill-opacity="0.18"/>
+<path d="M350.6,337.6 L355.2,261.7 L364.4,261.7 L369,337.6 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="358.8" cy="235.4" r="39.2"/><circle cx="327.2" cy="258.9" r="28.8"/><circle cx="389.2" cy="252.4" r="26.2"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="350.9" cy="230.1" r="26.2"/><circle cx="337.3" cy="248.5" r="18.3"/></g>
+<ellipse cx="358.8" cy="337.6" rx="62.8" ry="13.1" fill="#4f9a6c" fill-opacity="0.18"/>
+<!-- 雾带×3（横向拉伸并集，34s 漂移 t=0 位；低对比允许掠过安全区） -->
+<g fill="#ffffff" opacity="0.232"><ellipse cx="149.8" cy="116.5" rx="120.6" ry="16.9"/><ellipse cx="196.7" cy="126.6" rx="134" ry="16.9"/><ellipse cx="243.6" cy="109.8" rx="107.2" ry="16.9"/></g>
+<g fill="#ffffff" opacity="0.216"><ellipse cx="115.2" cy="269" rx="127.8" ry="17.9"/><ellipse cx="164.9" cy="279.6" rx="142" ry="17.9"/><ellipse cx="214.7" cy="261.9" rx="113.6" ry="17.9"/></g>
+<g fill="#ffffff" opacity="0.273"><ellipse cx="181.2" cy="463.2" rx="128.7" ry="18"/><ellipse cx="231.3" cy="473.9" rx="143" ry="18"/><ellipse cx="281.4" cy="456.1" rx="114.4" ry="18"/></g>
+<!-- 萤火×8（4.2s 呼吸明灭 t=0 位/透明度） -->
+<circle cx="344.3" cy="166.4" r="12.6" fill="url(#pFirefly)" opacity="0.167"/>
+<circle cx="65.7" cy="445.6" r="10.8" fill="url(#pFirefly)" opacity="0.099"/>
+<circle cx="242.2" cy="351.9" r="11.9" fill="url(#pFirefly)" opacity="0.109"/>
+<circle cx="359.7" cy="463.2" r="13" fill="url(#pFirefly)" opacity="0.101"/>
+<circle cx="292.5" cy="498.9" r="8.3" fill="url(#pFirefly)" opacity="0.088"/>
+<circle cx="101.9" cy="484.4" r="13.7" fill="url(#pFirefly)" opacity="0.114"/>
+<circle cx="212.7" cy="367" r="13.7" fill="url(#pFirefly)" opacity="0.249"/><circle cx="212.7" cy="367" r="2.3" fill="#fff7c4" opacity="0.4"/>
+<circle cx="75.7" cy="208" r="11.9" fill="url(#pFirefly)" opacity="0.13"/>
+<!-- 前景叶×4（深薄荷大叶，边带禁入安全区） -->
+<g transform="translate(10,479.7) rotate(28.6)"><path d="M0,-14.55 C10.77,-7.57 10.77,8.01 0,14.55 C-10.77,8.01 -10.77,-7.57 0,-14.55 Z" fill="#2f7a58" fill-opacity="0.622"/><path d="M0,-11.37 Q2.03,0 0,11.37" stroke="#1d4f38" stroke-width="1.46" fill="none" opacity="0.622"/></g>
+<g transform="translate(382.4,394.5) rotate(47)"><path d="M0,-16.25 C12.03,-8.45 12.03,8.94 0,16.25 C-12.03,8.94 -12.03,-8.45 0,-16.25 Z" fill="#2f7a58" fill-opacity="0.376"/><path d="M0,-12.68 Q2.28,0 0,12.68" stroke="#1d4f38" stroke-width="1.63" fill="none" opacity="0.376"/></g>
+<g transform="translate(210.7,777.6) rotate(329.5)"><path d="M0,-17.1 C12.65,-8.89 12.65,9.41 0,17.1 C-12.65,9.41 -12.65,-8.89 0,-17.1 Z" fill="#2f7a58" fill-opacity="0.409"/><path d="M0,-13.34 Q2.4,0 0,13.34" stroke="#1d4f38" stroke-width="1.71" fill="none" opacity="0.409"/></g>
+<g transform="translate(98.9,767.4) rotate(20.1)"><path d="M0,-17 C12.58,-8.84 12.58,9.35 0,17 C-12.58,9.35 -12.58,-8.84 0,-17 Z" fill="#2f7a58" fill-opacity="0.567"/><path d="M0,-13.26 Q2.38,0 0,13.26" stroke="#1d4f38" stroke-width="1.7" fill="none" opacity="0.567"/></g>
+<!-- 地面薄暮渐变 -->
+<rect x="0" y="675.2" width="390" height="168.8" fill="url(#pGroundMint)"/>
+<!-- 安全区稳定底板 + 叠加 -->
+<rect x="23.4" y="33.8" width="343.2" height="126.6" fill="url(#pPlateTextLight)"/>
+<rect x="39" y="202.6" width="312" height="455.8" fill="url(#pPlateBoardLight)"/>
+<rect x="39" y="202.6" width="312" height="455.8" fill="rgba(216,60,60,0.05)" stroke="#D85A5A" stroke-width="4.3" stroke-dasharray="10 7"/>
+<rect x="23.4" y="33.8" width="343.2" height="126.6" fill="rgba(216,60,60,0.05)" stroke="#D85A5A" stroke-width="4.3" stroke-dasharray="10 7"/>
+</g>
+</g>
+<rect x="280" y="100" width="179.4" height="388.2" fill="none" stroke="#B9B3C9" stroke-width="1.5" rx="4"/>
+<!-- ② 取景框：林冠萤火局部 crop (140,185)–(310,372) -->
+<rect x="344.4" y="185.1" width="78.2" height="86.0" fill="rgba(217,160,54,0.10)" stroke="#D9A036" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="328" y="183" font-size="14" font-weight="bold" fill="#B07E1E" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">②</text>
+<text x="280" y="512" font-size="14" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">薄荷林地 · 390×844</text>
+<text x="280" y="528" font-size="10" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">mint-forest</text>
+<text x="280" y="544" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">远景双排林线（贝塞尔树冠拱）</text>
+<text x="280" y="559" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">中景树×5：树干 + 三层双色林冠</text>
+<text x="280" y="574" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">雾带×3（34s 漂移，低对比 ≤0.55）</text>
+<text x="280" y="589" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">透光×2 · 萤火×8（4.2s 明灭）</text>
+<text x="280" y="604" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">前景叶×4 · 地面薄暮渐变</text>
+
+<!-- ===================== 面板 3：星夜营地 ===================== -->
+<g transform="translate(520,100) scale(0.46)">
+<g clip-path="url(#clipP)">
+<rect x="0" y="0" width="390" height="844" fill="url(#skyS)"/>
+<circle cx="195" cy="523.3" r="214.5" fill="url(#pHorizon)"/>
+<!-- 星带辉光（对角带） -->
+<g transform="translate(195,278.5) rotate(-13.7)"><rect x="-195" y="-59.1" width="390" height="118.1" fill="url(#pBand)"/></g>
+<!-- 星点×42（t=0 精确位/透明度；六颗四芒钻面） -->
+<g fill="#e9e4ff">
+<circle cx="111.3" cy="299.9" r="1.1" opacity="0.44"/><circle cx="197.8" cy="288.8" r="1.9" opacity="0.424"/><circle cx="236.9" cy="203" r="1.2" opacity="0.496"/>
+<circle cx="249.6" cy="403.8" r="1.4" opacity="0.327"/><circle cx="343.9" cy="204.9" r="1.8" opacity="0.354"/><circle cx="158.7" cy="239.4" r="2" opacity="0.423"/>
+<circle cx="169" cy="254.2" r="1.4" opacity="0.422"/><circle cx="213.1" cy="211.9" r="1.1" opacity="0.387"/><circle cx="196.7" cy="475.8" r="2.1" opacity="0.303"/>
+<circle cx="314.6" cy="213.2" r="2.1" opacity="0.402"/><circle cx="77.7" cy="335.9" r="1.9" opacity="0.426"/><circle cx="254.9" cy="211.8" r="2.2" opacity="0.378"/>
+<circle cx="353.6" cy="220.1" r="2" opacity="0.37"/><circle cx="120.2" cy="259.2" r="1.2" opacity="0.442"/><circle cx="247.4" cy="325.4" r="1.9" opacity="0.451"/>
+<circle cx="318.8" cy="187.8" r="1.5" opacity="0.429"/><circle cx="143.8" cy="296.3" r="2.1" opacity="0.331"/><circle cx="31.4" cy="340.4" r="2.1" opacity="0.281"/>
+<circle cx="368.8" cy="183.6" r="1.7" opacity="0.461"/><circle cx="328.8" cy="429.4" r="1.8" opacity="0.423"/><circle cx="165" cy="281.9" r="1.2" opacity="0.291"/>
+<circle cx="30.7" cy="344.8" r="1.8" opacity="0.427"/><circle cx="212.9" cy="279.1" r="1.4" opacity="0.355"/><circle cx="297.2" cy="220.5" r="1.2" opacity="0.413"/>
+<circle cx="246.7" cy="273.4" r="1.4" opacity="0.319"/><circle cx="367.5" cy="168.8" r="1.2" opacity="0.423"/><circle cx="41.5" cy="277.2" r="2.4" opacity="0.331"/>
+<circle cx="78.6" cy="259" r="1.5" opacity="0.349"/><circle cx="39.8" cy="208.5" r="2.3" opacity="0.322"/><circle cx="190.4" cy="262.2" r="1.2" opacity="0.444"/>
+<circle cx="13.6" cy="300.7" r="2.1" opacity="0.36"/><circle cx="287.5" cy="236.9" r="1.4" opacity="0.476"/><circle cx="308.2" cy="183.6" r="1.1" opacity="0.548"/>
+<circle cx="202.9" cy="390.5" r="2.2" opacity="0.31"/><circle cx="87.5" cy="420.9" r="1.4" opacity="0.34"/><circle cx="104.8" cy="254.5" r="1.2" opacity="0.374"/>
+<circle cx="138.7" cy="273.3" r="1.8" opacity="0.419"/><circle cx="339.9" cy="177.4" r="2.2" opacity="0.419"/><circle cx="185.4" cy="467.6" r="1" opacity="0.355"/>
+<circle cx="206.6" cy="308.3" r="1.3" opacity="0.43"/><circle cx="180.6" cy="234.9" r="1.4" opacity="0.316"/><circle cx="151.1" cy="250" r="1.4" opacity="0.448"/>
+</g>
+<g fill="#e9e4ff" opacity="0.9">
+<path d="M249.6,399.2 L250.6,403.8 L249.6,408.4 L248.6,403.8 Z"/>
+<path d="M77.7,331.2 L78.9,335.9 L77.7,340.6 L76.5,335.9 Z"/>
+<path d="M31.4,335.7 L32.6,340.4 L31.4,345.1 L30.2,340.4 Z"/>
+<path d="M246.7,269.1 L247.9,273.4 L246.7,277.7 L245.5,273.4 Z"/>
+<path d="M287.5,232.3 L288.7,236.9 L287.5,241.5 L286.3,236.9 Z"/>
+<path d="M185.4,463.1 L186.4,467.6 L185.4,472.1 L184.4,467.6 Z"/>
+</g>
+<!-- 月亮（满月 + 环形山 + 光晕） -->
+<circle cx="312" cy="118.2" r="50.7" fill="url(#pMoonGlow)"/>
+<circle cx="312" cy="118.2" r="16.4" fill="#f6efdc"/>
+<g fill="#b9ad8f" fill-opacity="0.35"><circle cx="306.5" cy="111.4" r="3.1"/><circle cx="315.9" cy="128.4" r="2.3"/><circle cx="318.2" cy="108.1" r="2"/></g>
+<!-- 远山（两重剪影，近山带雪线） -->
+<path d="M0,337.6 L23.4,312.3 C35.1,280.7 50.7,274.3 62.4,274.3 C70.2,283.8 78,312.3 97.5,328.1 C89.7,300.7 105.3,295.4 117,295.4 C124.8,303.2 132.6,320.7 152.1,331.3 C171,269.2 186.6,261.6 198.3,261.6 C206.1,273 213.9,307.2 233.4,326.2 C218.4,291.9 234,287 245.7,287 C253.5,294.1 261.3,317.4 280.8,330 C284.7,276.7 300.3,270.1 312,270.1 C319.8,280.2 327.6,310.6 347.1,326 C343.2,303.4 358.8,299.6 370.5,299.6 C378.3,305.3 386.1,322.4 390,328.1 L390,506.6 L0,506.6 Z" fill="#2e2052"/>
+<path d="M0,396.7 L23.4,371.4 C35.1,339.8 50.7,333.4 62.4,333.4 C70.2,342.9 78,371.4 97.5,387.2 C89.7,359.8 105.3,354.5 117,354.5 C124.8,362.3 132.6,379.8 152.1,390.4 C171,328.3 186.6,320.7 198.3,320.7 C206.1,332.1 213.9,366.3 233.4,385.3 C218.4,351 234,346.1 245.7,346.1 C253.5,353.2 261.3,376.5 280.8,389.1 C284.7,335.8 300.3,329.2 312,329.2 C319.8,339.3 327.6,369.7 347.1,385.1 C343.2,362.5 358.8,358.7 370.5,358.7 C378.3,364.4 386.1,381.5 390,387.2 L390,565.7 L0,565.7 Z" fill="#241744"/>
+<g fill="#cfc4ff" fill-opacity="0.22">
+<path d="M62.4,333.4 L67.1,344.5 L60.8,343.4 Z"/><path d="M117,354.5 L121.7,364.3 L115.4,363.3 Z"/><path d="M198.3,320.7 L203.6,333.4 L196.3,332.2 Z"/>
+<path d="M245.7,346.1 L250.4,356.4 L244.1,355.4 Z"/><path d="M312,329.2 L317.3,341.3 L309.8,340.1 Z"/><path d="M370.5,358.7 L374.8,367.8 L368.9,366.9 Z"/>
+</g>
+<!-- 地面渐变 -->
+<rect x="0" y="607.7" width="390" height="236.3" fill="url(#pGroundS)"/>
+<!-- 轻烟×3（上升烟团 t=0 位） -->
+<g fill="#cfd4e6" opacity="0.163"><ellipse cx="188.2" cy="757.8" rx="11.9" ry="13.6"/><ellipse cx="202.4" cy="752.1" rx="9.6" ry="10.9"/><ellipse cx="195.9" cy="763" rx="8.5" ry="9.7"/></g>
+<g fill="#cfd4e6" opacity="0.19"><ellipse cx="196" cy="758.9" rx="14" ry="15.9"/><ellipse cx="212.7" cy="752.2" rx="11.2" ry="12.8"/><ellipse cx="205.1" cy="764.9" rx="10" ry="11.4"/></g>
+<g fill="#cfd4e6" opacity="0.166"><ellipse cx="199.4" cy="748.2" rx="14.4" ry="16.3"/><ellipse cx="216.5" cy="741.4" rx="11.5" ry="13.1"/><ellipse cx="208.7" cy="754.4" rx="10.3" ry="11.7"/></g>
+<!-- 帐篷（渐变帐身/暗门/脊线拉绳/门口暖光） -->
+<circle cx="66.3" cy="747" r="11.7" fill="url(#pGlow)"/>
+<path d="M37.05,759.6 C53,709.8 61,683.4 66.3,679.4 C72.75,683.4 83.85,713 95.55,759.6 Z" fill="url(#pTent)"/>
+<path d="M58.9,759.6 L66.3,715.7 L73.8,759.6 Z" fill="#17102b"/>
+<path d="M37.05,759.6 C61,683.4 66.3,679.4 66.3,679.4" stroke="#6e4f2f" stroke-width="1.2" fill="none"/>
+<path d="M66.3,679.4 L26.8,759.6 M66.3,679.4 L104.3,759.6" stroke="#6e4f2f" stroke-width="1.2" fill="none"/>
+<!-- 篝火（石圈/交叉木柴/三层贝塞尔火焰/光晕） -->
+<circle cx="202.8" cy="780.9" r="62.4" fill="url(#pFire)"/>
+<g fill="#4a3d5e"><circle cx="183.1" cy="801.2" r="4.3"/><circle cx="194.5" cy="804.5" r="3.5"/><circle cx="202.8" cy="805.4" r="3.9"/><circle cx="211.1" cy="804.5" r="3.5"/><circle cx="221.9" cy="801.2" r="4.3"/></g>
+<path d="M189.1,801.2 L216.5,787.7 M216.5,801.2 L189.1,787.7" stroke="#5d3f26" stroke-width="4.7" stroke-linecap="round" fill="none"/>
+<path d="M194.2,787.7 C194.2,768.7 199.2,758.7 202.8,745.5 C206.4,758.7 211.4,768.7 211.4,787.7 Z" fill="#f2823f"/>
+<path d="M196.95,787.7 C196.95,774 200.8,766.4 202.8,757.3 C204.8,766.4 208.65,774 208.65,787.7 Z" fill="#f6a94a"/>
+<path d="M199.7,787.7 C199.7,780.1 201.9,776.5 202.8,770.8 C203.7,776.5 205.9,780.1 205.9,787.7 Z" fill="#ffe9b0"/>
+<!-- 火星×6（上升明灭 t=0 位；顶点不越棋盘安全区底边） -->
+<circle cx="198" cy="795.4" r="3.1" fill="url(#pEmber)" opacity="0.792"/>
+<circle cx="200.6" cy="790.1" r="4.7" fill="url(#pEmber)" opacity="0.817"/>
+<circle cx="208.8" cy="793.5" r="4.9" fill="url(#pEmber)" opacity="0.781"/>
+<circle cx="212.9" cy="795.4" r="3.9" fill="url(#pEmber)" opacity="0.833"/>
+<circle cx="197" cy="792.7" r="4.4" fill="url(#pEmber)" opacity="0.847"/>
+<circle cx="200.1" cy="794.1" r="2.9" fill="url(#pEmber)" opacity="0.809"/>
+<!-- 安全区稳定底板（深色纱）+ 叠加 -->
+<rect x="23.4" y="33.8" width="343.2" height="126.6" fill="url(#pPlateTextDark)"/>
+<rect x="39" y="202.6" width="312" height="455.8" fill="url(#pPlateBoardDark)"/>
+<rect x="39" y="202.6" width="312" height="455.8" fill="rgba(216,60,60,0.05)" stroke="#D85A5A" stroke-width="4.3" stroke-dasharray="10 7"/>
+<rect x="23.4" y="33.8" width="343.2" height="126.6" fill="rgba(216,60,60,0.05)" stroke="#D85A5A" stroke-width="4.3" stroke-dasharray="10 7"/>
+</g>
+</g>
+<rect x="520" y="100" width="179.4" height="388.2" fill="none" stroke="#B9B3C9" stroke-width="1.5" rx="4"/>
+<!-- ③ 取景框：篝火局部 crop (150,715)–(260,825) -->
+<rect x="589" y="428.9" width="50.6" height="50.6" fill="rgba(217,160,54,0.10)" stroke="#D9A036" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="573" y="427" font-size="14" font-weight="bold" fill="#E8C063" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">③</text>
+<text x="520" y="512" font-size="14" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">星夜营地 · 390×844</text>
+<text x="520" y="528" font-size="10" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">starry-camp</text>
+<text x="520" y="544" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">星空 4 段渐变 · 星带辉光 · 满月环形山</text>
+<text x="520" y="559" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">远山双剪影（近山雪线）· 帐篷暖光</text>
+<text x="520" y="574" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">篝火：石圈 / 交叉木柴 / 三层火焰</text>
+<text x="520" y="589" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">星点×42（2.6s 明灭）· 火星×6 上升</text>
+<text x="520" y="604" font-size="10.5" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">帐篷暗门/拉绳 · 轻烟×3 上升</text>
+
+<!-- ===================== 细节放大（右列：真实局部 crop + scale，非重绘） ===================== -->
+<text x="760" y="112" font-size="14" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">细节放大（真实局部 crop + scale，取景框见主面板金虚线 ①②③）</text>
+
+<!-- ① 浮岛晨光 · 近岛局部：crop (192,348)–(360,512)，×0.9 -->
+<g transform="translate(760,124)">
+<rect x="0" y="0" width="210" height="148" fill="#ffffff" stroke="#B9B3C9" stroke-width="1.5" rx="6"/>
+<g clip-path="url(#clipD)">
+<g transform="translate(-143.4,-313.0) scale(0.9)">
+<rect x="0" y="0" width="390" height="844" fill="url(#skyF)"/>
+<!-- 近岛（与主面板同一几何） -->
+<path d="M208.65,405.1 C197.5,380.6 253.3,367.6 280.8,369 C320.4,370.5 345.6,383.4 352.95,405.1 Z" fill="url(#pGrassNear)"/>
+<path d="M228.7,403.7 C237.4,383.6 266.3,374.8 288,376.2 C269.3,390.3 251.2,399.3 228.7,403.7 Z" fill="#8fce9c" fill-opacity="0.5"/>
+<path d="M208.65,412.3 C228.9,444.8 249.1,471.5 269.3,491.2 C276.5,499.1 282.2,503.4 286.6,503.4 C298.1,486.9 316.9,465.2 337,441.2 C345.8,429.6 352.95,421 352.95,412.3 Z" fill="url(#pRockNear)"/>
+<path d="M286.6,503.4 C298.1,486.9 316.9,465.2 337,441.2 C345.8,429.6 352.95,421 352.95,412.3 L313.8,412.3 C309.3,442.5 300.6,476.4 286.6,503.4 Z" fill="#6b5245" fill-opacity="0.32"/>
+<path d="M253.3,421 C243.2,446.9 243.2,446.9 251.9,470.8" stroke="#4f9a6c" stroke-width="3.25" fill="none"/>
+<circle cx="251.9" cy="474.4" r="5.4" fill="#5fae85"/>
+<path d="M302.4,426.8 C311.1,448.5 311.1,448.5 303.8,468.7" stroke="#4f9a6c" stroke-width="3.25" fill="none"/>
+<circle cx="303.8" cy="472.3" r="5.4" fill="#5fae85"/>
+<path d="M273.6,393.6 Q272.1,380.6 275,371.9" stroke="#8d6e52" stroke-width="4.3" fill="none"/>
+<g fill="#4f9a6c" opacity="0.92"><circle cx="275" cy="364.7" r="12.3"/><circle cx="263.4" cy="370.4" r="9.4"/><circle cx="286.6" cy="369" r="8.7"/></g>
+<!-- 光尘（区域内 t=0 位） -->
+<circle cx="303.8" cy="439.6" r="5.1" fill="url(#pDust)" opacity="0.18"/>
+<circle cx="110.1" cy="465.8" r="8.6" fill="url(#pDust)" opacity="0.212"/>
+<!-- 棋盘安全区稳定底板（真实场景层，随 crop 保留） -->
+<rect x="39" y="202.6" width="312" height="455.8" fill="url(#pPlateBoardLight)"/>
+</g>
+</g>
+<!-- 特征标注 -->
+<g font-size="9.5" fill="#4A4055" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="4" y="14">小树</text><text x="4" y="46">草穹顶</text><text x="168" y="58">暗面</text><text x="168" y="84">光尘</text><text x="130" y="144">垂藤叶尖</text><text x="4" y="132">倒锥岩底</text>
+</g>
+<g stroke="#A08040" stroke-width="0.9">
+<path d="M28,11 L80,10" fill="none"/><path d="M38,43 L50,41" fill="none"/><path d="M166,61 L155,73" fill="none"/><path d="M166,81 L134,80" fill="none"/><path d="M128,140 L128,118" fill="none"/><path d="M36,129 L50,118" fill="none"/>
+</g>
+<text x="184" y="143" font-size="8" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">×0.9</text>
+</g>
+<text x="984" y="146" font-size="12" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">① 浮岛晨光 · 近岛局部</text>
+<text x="984" y="162" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">草穹顶双层 + 倒锥岩底 + 暗面</text>
+<text x="984" y="178" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">垂藤叶尖 + 小树 + 光尘（t=0 位）</text>
+<text x="984" y="194" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">crop (192,348)–(360,512) · ×0.9</text>
+
+<!-- ② 薄荷林地 · 林冠萤火局部：crop (140,185)–(310,372)，×0.79 -->
+<g transform="translate(760,282)">
+<rect x="0" y="0" width="210" height="148" fill="#ffffff" stroke="#B9B3C9" stroke-width="1.5" rx="6"/>
+<g clip-path="url(#clipD)">
+<g transform="translate(-73.05,-146.41) scale(0.7914)">
+<rect x="0" y="0" width="390" height="844" fill="url(#skyM)"/>
+<circle cx="70.2" cy="84.4" r="132.6" fill="url(#pWarm)"/>
+<!-- 远景林线（与主面板同一几何） -->
+<path d="M0,181.4 C12.3,156.1 27.9,144.3 55.7,177.3 C68,144.3 83.6,144.3 111.4,175.5 C123.7,159.5 139.3,159.5 167.1,177.9 C179.8,139.2 195.4,139.2 222.9,174.7 C235.1,152.7 250.7,152.7 278.6,176.8 C290.8,146 306.5,146 334.3,175.7 C346.6,157.8 362.2,157.8 390,177.6 L390,299.2 L0,299.2 Z" fill="#a9cfba" fill-opacity="0.8"/>
+<path d="M0,227.9 C12.3,194.1 27.9,204.3 55.7,222.5 C68,204.3 83.6,204.3 111.4,224.1 C123.7,189.1 139.3,189.1 167.1,221.7 C179.8,202.6 195.4,202.6 222.9,223.8 C235.1,185.7 250.7,185.7 278.6,221.1 C290.8,206 306.5,206 334.3,224.4 C346.6,195.8 362.2,195.8 390,222.8 L390,346.1 L0,346.1 Z" fill="#93c2a8" fill-opacity="0.9"/>
+<!-- 透光光柱 -->
+<g transform="translate(214.5,25.3) rotate(-29.8)" opacity="0.198"><path d="M-13.6,0 L13.6,0 L37.3,388.2 L-37.3,388.2 Z" fill="url(#pShaft)"/></g>
+<!-- 中景树×3（区域内：树 2/3/4，与主面板同一几何） -->
+<path d="M107.8,354.5 L112.4,278.6 L121.6,278.6 L126.2,354.5 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="117" cy="257.7" r="39.2"/><circle cx="88.2" cy="281.2" r="28.8"/><circle cx="148.4" cy="274.7" r="26.2"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="109.1" cy="252.4" r="26.2"/><circle cx="85.5" cy="270.8" r="18.3"/></g>
+<ellipse cx="117" cy="354.5" rx="62.8" ry="13.1" fill="#4f9a6c" fill-opacity="0.18"/>
+<path d="M192.8,337.6 L197.8,254.4 L207.8,254.4 L212.8,337.6 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="202.8" cy="231.5" r="43.1"/><circle cx="170.7" cy="257.3" r="31.6"/><circle cx="237.1" cy="250.1" r="28.7"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="194.2" cy="225.7" r="28.7"/><circle cx="168.3" cy="245.8" r="20.1"/></g>
+<ellipse cx="202.8" cy="337.6" rx="68.9" ry="14.4" fill="#4f9a6c" fill-opacity="0.18"/>
+<path d="M280.4,354.5 L285,285.9 L292.2,285.9 L296.8,354.5 Z" fill="#7d5f45"/>
+<g fill="#4f9a6c" opacity="0.95"><circle cx="288.6" cy="267" r="35.5"/><circle cx="262.6" cy="288.2" r="26"/><circle cx="317" cy="283" r="23.6"/></g>
+<g fill="#9edcb4" opacity="0.65"><circle cx="281.5" cy="262.3" r="23.6"/><circle cx="257.6" cy="278.8" r="16.5"/></g>
+<ellipse cx="288.6" cy="354.5" rx="56.7" ry="11.8" fill="#4f9a6c" fill-opacity="0.18"/>
+<!-- 雾带（第二带，t=0 位） -->
+<g fill="#ffffff" opacity="0.216"><ellipse cx="115.2" cy="269" rx="127.8" ry="17.9"/><ellipse cx="164.9" cy="279.6" rx="142" ry="17.9"/><ellipse cx="214.7" cy="261.9" rx="113.6" ry="17.9"/></g>
+<!-- 萤火（区域内 t=0 位/透明度） -->
+<circle cx="242.2" cy="351.9" r="11.9" fill="url(#pFirefly)" opacity="0.109"/>
+<circle cx="212.7" cy="367" r="13.7" fill="url(#pFirefly)" opacity="0.249"/><circle cx="212.7" cy="367" r="2.3" fill="#fff7c4" opacity="0.4"/>
+<!-- 棋盘安全区稳定底板（真实场景层） -->
+<rect x="39" y="202.6" width="312" height="455.8" fill="url(#pPlateBoardLight)"/>
+</g>
+</g>
+<!-- 特征标注 -->
+<g font-size="9.5" fill="#4A4055" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="4" y="16">三层林冠</text><text x="168" y="70">雾带</text><text x="4" y="94">树干</text><text x="4" y="126">根影</text><text x="150" y="142">萤火×2</text>
+</g>
+<g stroke="#A08040" stroke-width="0.9">
+<path d="M36,18 L52,30" fill="none"/><path d="M166,68 L148,68" fill="none"/><path d="M26,92 L76,92" fill="none"/><path d="M24,124 L58,122" fill="none"/><path d="M148,138 L124,133" fill="none"/>
+</g>
+<text x="184" y="143" font-size="8" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">×0.79</text>
+</g>
+<text x="984" y="304" font-size="12" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">② 薄荷林地 · 林冠萤火局部</text>
+<text x="984" y="320" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">树干 + 三层双色林冠 + 根影</text>
+<text x="984" y="336" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">雾带 + 萤火×2（t=0 透明度 0.25/0.11）</text>
+<text x="984" y="352" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">crop (140,185)–(310,372) · ×0.79</text>
+
+<!-- ③ 星夜营地 · 篝火局部：crop (150,715)–(260,825)，×1.34 -->
+<g transform="translate(760,440)">
+<rect x="0" y="0" width="210" height="148" fill="#241540" stroke="#B9B3C9" stroke-width="1.5" rx="6"/>
+<g clip-path="url(#clipD)">
+<g transform="translate(-169.7,-958.1) scale(1.34)">
+<rect x="0" y="0" width="390" height="844" fill="url(#skyS)"/>
+<circle cx="195" cy="523.3" r="214.5" fill="url(#pHorizon)"/>
+<rect x="0" y="607.7" width="390" height="236.3" fill="url(#pGroundS)"/>
+<!-- 轻烟×3（t=0 位） -->
+<g fill="#cfd4e6" opacity="0.163"><ellipse cx="188.2" cy="757.8" rx="11.9" ry="13.6"/><ellipse cx="202.4" cy="752.1" rx="9.6" ry="10.9"/><ellipse cx="195.9" cy="763" rx="8.5" ry="9.7"/></g>
+<g fill="#cfd4e6" opacity="0.19"><ellipse cx="196" cy="758.9" rx="14" ry="15.9"/><ellipse cx="212.7" cy="752.2" rx="11.2" ry="12.8"/><ellipse cx="205.1" cy="764.9" rx="10" ry="11.4"/></g>
+<g fill="#cfd4e6" opacity="0.166"><ellipse cx="199.4" cy="748.2" rx="14.4" ry="16.3"/><ellipse cx="216.5" cy="741.4" rx="11.5" ry="13.1"/><ellipse cx="208.7" cy="754.4" rx="10.3" ry="11.7"/></g>
+<!-- 篝火（光晕/石圈/交叉木柴/三层贝塞尔火焰/火星，与主面板同一几何） -->
+<circle cx="202.8" cy="780.9" r="62.4" fill="url(#pFire)"/>
+<g fill="#4a3d5e"><circle cx="183.1" cy="801.2" r="4.3"/><circle cx="194.5" cy="804.5" r="3.5"/><circle cx="202.8" cy="805.4" r="3.9"/><circle cx="211.1" cy="804.5" r="3.5"/><circle cx="221.9" cy="801.2" r="4.3"/></g>
+<path d="M189.1,801.2 L216.5,787.7 M216.5,801.2 L189.1,787.7" stroke="#5d3f26" stroke-width="4.7" stroke-linecap="round" fill="none"/>
+<path d="M194.2,787.7 C194.2,768.7 199.2,758.7 202.8,745.5 C206.4,758.7 211.4,768.7 211.4,787.7 Z" fill="#f2823f"/>
+<path d="M196.95,787.7 C196.95,774 200.8,766.4 202.8,757.3 C204.8,766.4 208.65,774 208.65,787.7 Z" fill="#f6a94a"/>
+<path d="M199.7,787.7 C199.7,780.1 201.9,776.5 202.8,770.8 C203.7,776.5 205.9,780.1 205.9,787.7 Z" fill="#ffe9b0"/>
+<!-- 火星×6（t=0 位） -->
+<circle cx="198" cy="795.4" r="3.1" fill="url(#pEmber)" opacity="0.792"/>
+<circle cx="200.6" cy="790.1" r="4.7" fill="url(#pEmber)" opacity="0.817"/>
+<circle cx="208.8" cy="793.5" r="4.9" fill="url(#pEmber)" opacity="0.781"/>
+<circle cx="212.9" cy="795.4" r="3.9" fill="url(#pEmber)" opacity="0.833"/>
+<circle cx="197" cy="792.7" r="4.4" fill="url(#pEmber)" opacity="0.847"/>
+<circle cx="200.1" cy="794.1" r="2.9" fill="url(#pEmber)" opacity="0.809"/>
+</g>
+</g>
+<!-- 特征标注 -->
+<g font-size="9.5" fill="#E3DCFA" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="152" y="34">轻烟</text><text x="4" y="46">三层火焰</text><text x="152" y="100">火星×6</text><text x="4" y="112">交叉木柴</text><text x="156" y="128">石圈</text>
+</g>
+<g stroke="#C9B8F0" stroke-width="0.9">
+<path d="M150,38 L126,42" fill="none"/><path d="M32,50 L86,55" fill="none"/><path d="M150,100 L118,103" fill="none"/><path d="M34,110 L78,107" fill="none"/><path d="M154,124 L130,120" fill="none"/>
+</g>
+<text x="182" y="143" font-size="8" fill="#b9a8e8" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">×1.34</text>
+</g>
+<text x="984" y="462" font-size="12" font-weight="bold" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">③ 星夜营地 · 篝火局部</text>
+<text x="984" y="478" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">三层火焰 + 交叉木柴 + 石圈</text>
+<text x="984" y="494" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">火星×6 + 轻烟×3（t=0 位）</text>
+<text x="984" y="510" font-size="11" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">crop (150,715)–(260,825) · ×1.34</text>
+
+<!-- ===================== 图例 ===================== -->
+<rect x="760" y="612" width="440" height="84" fill="#ffffff" stroke="#DED8E9" rx="8"/>
+<text x="772" y="634" font-size="11" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">同源纪律：seed=20261121；云/雾/烟 ≤0.55、光尘/萤火 ≤0.26（低对比可掠过安全区）；</text>
+<text x="772" y="650" font-size="11" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">漂浮叶/火星 ≥0.35 高对比 → 禁入棋盘/文字安全区（淡出兜底）；</text>
+<text x="772" y="666" font-size="11" fill="#344A52" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">reducedMotion = 同一渲染源 t=0 静态终态；金虚线 = 取景框，红虚线 = 棋盘/文字安全区。</text>
+<text x="772" y="684" font-size="10" fill="#75708A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">本 proof 为手作设计源：收编 generate.mjs 与 manifest 登记由最终整合卡重建。</text>
+</svg>

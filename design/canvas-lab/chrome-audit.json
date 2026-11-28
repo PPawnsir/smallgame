@@ -1,0 +1,2582 @@
+{
+  "schema": "memory-match.canvas-lab.chrome-audit.v1",
+  "status": "passed",
+  "ok": true,
+  "labOnly": true,
+  "productionWriteback": false,
+  "miniprogramImplemented": false,
+  "migration": {
+    "browserTechnicalAuditPassed": true,
+    "userDecisionRequired": true,
+    "statement": "浏览器 OK 后才由用户决定是否迁移；本卡未实装小程序。"
+  },
+  "fileUrl": "file:///D:/smallprocess/apps/memory-match/design/canvas-lab/index.html",
+  "seed": 20261121,
+  "browser": {
+    "product": "Chrome/157.0.8103.51",
+    "protocol": "真实 Chrome DevTools Protocol",
+    "httpServer": false,
+    "pointer": "Input.dispatchMouseEvent mousePressed/mouseReleased",
+    "autoplayPolicyOverride": false
+  },
+  "generatedIndex": {
+    "file": "index.html",
+    "bytes": 5621439,
+    "sha256": "9d34fc8bd96b81906c976735444a5b6e1377802694d19b810b44d915779413f0"
+  },
+  "assetIntegrity": {
+    "schema": "memory-match.canvas-lab.asset-preview.v1",
+    "domains": [
+      "pet-rig",
+      "cards",
+      "hints",
+      "background"
+    ],
+    "assets": 36,
+    "reusedSources": 23,
+    "ids": 162,
+    "verifiedFiles": 90
+  },
+  "thresholds": {
+    "minimumSamples": 30,
+    "p95Ms": 16.7,
+    "maxMs": 50
+  },
+  "checks": [
+    {
+      "name": "file:// 单文件启动；首次真实手势前零 Audio 实例/零自动播放",
+      "ok": true
+    },
+    {
+      "name": "真实指针：预览期锁盘，固定 seed/390×844@2 启动",
+      "ok": true,
+      "seed": 20261121
+    },
+    {
+      "name": "真实指针：L1 完整配对→胜利结算→解锁 L2",
+      "ok": true,
+      "moves": 2,
+      "finalScore": 455
+    },
+    {
+      "name": "营地真实兑换并自动携带蒲瞳",
+      "ok": true,
+      "fragmentsBefore": 40,
+      "fragmentsAfter": 0
+    },
+    {
+      "name": "营地继续下一关：L2 预览与携带状态",
+      "ok": true
+    },
+    {
+      "name": "选关/锁关/重开及结算下一关全部走真实原生控件",
+      "ok": true
+    },
+    {
+      "name": "三宠技能逐一真实施放/演出/收尾：pu-tong",
+      "ok": true,
+      "level": 2,
+      "effectKind": "candidates"
+    },
+    {
+      "name": "三宠技能逐一真实施放/演出/收尾：dou-hao-wei",
+      "ok": true,
+      "level": 6,
+      "effectKind": "direction"
+    },
+    {
+      "name": "三宠技能逐一真实施放/演出/收尾：tuan-yi-zai",
+      "ok": true,
+      "level": 6,
+      "effectKind": "reveal"
+    },
+    {
+      "name": "PetRig 真实资产接入：manifest+3 atlas data URI+motion.js 全部注入生成页",
+      "ok": true,
+      "pets": [
+        "dou-hao-wei",
+        "pu-tong",
+        "tuan-yi-zai"
+      ],
+      "parts": [
+        9,
+        10,
+        17
+      ]
+    },
+    {
+      "name": "PetRig 演出中切宠：epoch 守卫清旧姿势/旧 RAF；reduced 采样静态终态",
+      "ok": true,
+      "from": "pu-tong",
+      "to": "tuan-yi-zai",
+      "reducedMotionTerminal": {
+        "phase": "active",
+        "timeMs": 1200
+      }
+    },
+    {
+      "name": "三宠 PetRig 真实部件演出：casting/active/resolve 与棋盘同帧同步、非静态整图、reduced终态、resolve停表",
+      "ok": true,
+      "pets": [
+        {
+          "petId": "pu-tong",
+          "effectKind": "candidates",
+          "casting": true,
+          "activeParts": 9,
+          "activeDistinctSignatures": 31,
+          "activeFrames": 31,
+          "resolve": true,
+          "resolveSettled": true
+        },
+        {
+          "petId": "dou-hao-wei",
+          "effectKind": "direction",
+          "casting": true,
+          "activeParts": 17,
+          "activeDistinctSignatures": 30,
+          "activeFrames": 30,
+          "resolve": true,
+          "resolveSettled": true
+        },
+        {
+          "petId": "tuan-yi-zai",
+          "effectKind": "reveal",
+          "casting": true,
+          "activeParts": 10,
+          "activeDistinctSignatures": 31,
+          "activeFrames": 31,
+          "resolve": true,
+          "resolveSettled": true
+        }
+      ],
+      "reducedMotionTerminal": true,
+      "switchEpochCleanup": true,
+      "activeScreenshot": "canvas-lab-pet-rig-active-1440x900.png",
+      "atlasScheme": "data:image/png;base64（三宠各一份，帧源去重预载）"
+    },
+    {
+      "name": "三宠卡片联动多时刻：真实effect/phase/timestamp、九时刻差异、安全区、reduced静态语义、epoch",
+      "ok": true,
+      "pets": [
+        {
+          "petId": "pu-tong",
+          "epoch": 7
+        },
+        {
+          "petId": "dou-hao-wei",
+          "epoch": 8
+        },
+        {
+          "petId": "tuan-yi-zai",
+          "epoch": 9
+        }
+      ],
+      "screenshots": [
+        "canvas-lab-pet-rig-polish-1440x900.png",
+        "canvas-lab-card-choreography-1440x900.png"
+      ]
+    },
+    {
+      "name": "棋盘提示三宠联动大预览：真实fixture/LabClock确定性九时刻/安全区/命中/reduced/epoch/键盘ARIA/共享控制/大舞台布局(≥280×600·适应窗口·参数折叠置下)",
+      "ok": true,
+      "pets": [
+        {
+          "petId": "pu-tong",
+          "epoch": 1,
+          "effectKind": "candidates"
+        },
+        {
+          "petId": "dou-hao-wei",
+          "epoch": 2,
+          "effectKind": "direction"
+        },
+        {
+          "petId": "tuan-yi-zai",
+          "epoch": 3,
+          "effectKind": "reveal"
+        }
+      ],
+      "screenshot": "canvas-lab-hint-choreography-1440x900.png",
+      "controlsRouted": true,
+      "keyboardRoving": true,
+      "tabLifecycle": true,
+      "layout": {
+        "stageMin": {
+          "width": 280,
+          "height": 600
+        },
+        "measured": {
+          "width": 286,
+          "height": 618
+        },
+        "fitted": {
+          "width": 236,
+          "height": 510
+        },
+        "switcherInview": true,
+        "phaseInview": true,
+        "paramsBelowStage": true,
+        "paramsCollapsible": true,
+        "fitToggle": true,
+        "zoomRouted": true
+      }
+    },
+    {
+      "name": "真假足迹关卡原型：罗盘蓄力→真假路径逐格展开→真实指针追踪/排除→演完揭示→真实选择真/假路径→普通胜负·无额外惩罚·无生产存档污染·双跑确定性",
+      "ok": true,
+      "level": 6,
+      "pathCount": 3,
+      "trueChoice": "match",
+      "falseChoice": "mismatch",
+      "resourceImpact": {
+        "energyDelta": 0,
+        "moveDelta": 0
+      },
+      "storageWrites": 0,
+      "inPageDeterminism": true,
+      "screenshot": "canvas-lab-direction-prototype-1440x900.png"
+    },
+    {
+      "name": "真实前后台与演出中重开：旧 RAF 全部失效/取消，无旧帧复活",
+      "ok": true
+    },
+    {
+      "name": "真实翻面中间帧：首翻 25% 旧面/75% 新面、卡宽塌缩、像素换面、终态=GameState",
+      "ok": true,
+      "cardId": "card-14",
+      "durationMs": 520,
+      "samples": 33,
+      "quarter": {
+        "progress": 0.251,
+        "face": "back",
+        "scaleX": 0.98,
+        "meanLum": 84.5
+      },
+      "threeQuarter": {
+        "progress": 0.764,
+        "face": "front",
+        "scaleX": 0.986,
+        "meanLum": 221.2
+      },
+      "scaleXRange": [
+        0.068,
+        1
+      ],
+      "settledMeanLum": 223.7,
+      "gameState": {
+        "isFlipped": true
+      }
+    },
+    {
+      "name": "失配盖回 front→back：中点换面回背面、卡宽塌缩、终态=GameState（isFlipped=false）",
+      "ok": true,
+      "cardId": "card-14",
+      "samples": 34,
+      "quarter": {
+        "progress": 0.256,
+        "face": "front",
+        "meanLum": 217.4
+      },
+      "threeQuarter": {
+        "progress": 0.737,
+        "face": "back",
+        "meanLum": 77.5
+      },
+      "scaleXMin": 0.116,
+      "settledMeanLum": 75.4,
+      "gameState": {
+        "isFlipped": false
+      }
+    },
+    {
+      "name": "翻面真实中间帧冻结复核：~54% 保留已渲染帧（非摆拍）后解冻走完",
+      "ok": true,
+      "file": null,
+      "pose": {
+        "progress": 0.564,
+        "scaleX": 0.504,
+        "face": "front"
+      },
+      "freeze": "host.stop() 停表 + 拦 resume，画布保留真实渲染帧",
+      "isFlipped": true
+    },
+    {
+      "name": "reducedMotion 真实首翻无中间帧：单帧终态、零翻面条目、无连续 RAF",
+      "ok": true,
+      "cardId": "card-6",
+      "poseSamples": 0,
+      "renderedFramesDelta": 1,
+      "isFlipped": true
+    },
+    {
+      "name": "三一级/二级 Tab 与大预览：真实键盘、PetRig图集、慢放逐帧拖动、三域入口、旧iframe零RAF、状态恢复",
+      "ok": true,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "defaultTab": "game",
+      "detailPreview": {
+        "width": 1401,
+        "height": 558,
+        "atlasVisible": true,
+        "atlasWidth": 1024,
+        "role": "tabpanel",
+        "labelledBy": "detail-tab-pet-rig"
+      },
+      "restored": {
+        "domain": "pet-rig",
+        "ready": true,
+        "error": null,
+        "timeMs": 458.3000000000001,
+        "durationMs": 2400,
+        "playing": true,
+        "speed": 0.5,
+        "zoom": 1,
+        "pendingRaf": 1,
+        "phase": "idle",
+        "reducedMotion": false,
+        "serial": 7
+      }
+    },
+    {
+      "name": "动态背景三场景真实合成：scene/ambientMotion入帧、像素差异、安全区、reduced对照、隐藏零RAF返回恢复",
+      "ok": true,
+      "ids": [
+        "floating-island",
+        "mint-forest",
+        "starry-camp"
+      ],
+      "signatures": [
+        {
+          "id": "floating-island",
+          "signature": 1176039
+        },
+        {
+          "id": "mint-forest",
+          "signature": 1149237
+        },
+        {
+          "id": "starry-camp",
+          "signature": 914550
+        }
+      ],
+      "ambientRaf": 3,
+      "hiddenRaf": 0,
+      "reducedMotionPixelsEqual": [
+        true,
+        true,
+        true
+      ],
+      "safeAreaToggle": true,
+      "stateRestored": true
+    },
+    {
+      "name": "共鸣0.5×演示：真实首翻+能量+usePetSkill，casting→active→resolve与active实图",
+      "ok": true,
+      "cardId": "card-0",
+      "timeScale": 0.5,
+      "energyBeforeSkill": 1,
+      "energyAfterUse": 0,
+      "effectKind": "direction",
+      "phases": [
+        "casting",
+        "active",
+        "resolve"
+      ],
+      "activeScreenshot": null,
+      "resolveTimeScale": 0.5,
+      "resolveRigPhase": "resolve",
+      "resolveEffectRetained": "direction",
+      "flip": {
+        "samples": 64,
+        "wallDurationMs": 1038.2,
+        "scaledDurationMs": 518.8,
+        "earlyFace": "back",
+        "lateFace": "front",
+        "minScaleX": 0.009
+      },
+      "resolved": true
+    },
+    {
+      "name": "真实录制双跑：指纹/检查点/棋盘/胜利完全一致",
+      "ok": true,
+      "source": "真实指针 L1 配对序列录制为 tapCard 意图；ReplayRunner 两次全新时钟/存档",
+      "seed": 20261121,
+      "events": 4,
+      "frames": 187,
+      "fingerprintRun1": "fnv1a32:c7234b58",
+      "fingerprintRun2": "fnv1a32:c7234b58",
+      "checkpoints": 4,
+      "identical": true,
+      "status": "won"
+    },
+    {
+      "name": "慢放翻牌演示真实生效：用户手势开启动画+降速0.5+重开局真实首翻中间帧+状态横幅切换",
+      "ok": true,
+      "cardId": "card-0",
+      "timeScale": 0.5,
+      "samples": 48,
+      "banner": {
+        "before": "动画已关闭（减少动态）",
+        "after": "动画已开启 · 520ms"
+      },
+      "systemReducedRespected": true,
+      "gestureOnly": true,
+      "early": {
+        "progress": 0,
+        "face": "back",
+        "scaleX": 1
+      },
+      "late": {
+        "progress": 0.529,
+        "face": "front",
+        "scaleX": 0.258
+      },
+      "isFlipped": true
+    },
+    {
+      "name": "time/moves 失败之一：真实指针 6 次失配触发 moves 失败",
+      "ok": true,
+      "moves": 6
+    },
+    {
+      "name": "time/moves 失败之二：CDP 虚拟时钟推进 31s 触发 time 失败",
+      "ok": true,
+      "virtualAdvanceMs": 31000
+    },
+    {
+      "name": "320×568、390×844 与 DPR 1/2/3 真实 backing store；三域与三场景系统减少动态生效",
+      "ok": true,
+      "presets": [
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "dpr": 1,
+          "width": 390,
+          "height": 844,
+          "cardPreviewWidth": 920,
+          "cardPreviewDpr": 1
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "dpr": 2,
+          "width": 780,
+          "height": 1688,
+          "cardPreviewWidth": 1840,
+          "cardPreviewDpr": 2
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "dpr": 3,
+          "width": 1170,
+          "height": 2532,
+          "cardPreviewWidth": 2760,
+          "cardPreviewDpr": 3
+        },
+        {
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "dpr": 2,
+          "horizontalOverflow": false
+        }
+      ]
+    },
+    {
+      "name": "生产 13 音频逐条真实播放/时间前进/零播放错误，13 条解码时长通过",
+      "ok": true,
+      "ids": [
+        "bgm-floating-morning",
+        "ui-tap",
+        "card-flip",
+        "match",
+        "mismatch",
+        "win",
+        "redeem",
+        "putong-cast",
+        "putong-active",
+        "douhaowei-cast",
+        "douhaowei-active",
+        "tuanyizai-cast",
+        "tuanyizai-active"
+      ]
+    },
+    {
+      "name": "真实帧耗时达到阈值",
+      "ok": true,
+      "samples": 2227,
+      "p95Ms": 1,
+      "maxMs": 31.300000071525574
+    },
+    {
+      "name": "零外部网络/零资源失败/零页面异常/Canvas 图片零失败",
+      "ok": true,
+      "requests": 388
+    }
+  ],
+  "completeFlow": {
+    "firstWin": {
+      "level": 1,
+      "status": "won",
+      "failureReason": null,
+      "moves": 2,
+      "score": 225,
+      "resonanceEnergy": 1,
+      "hintUsed": false,
+      "selectedIds": [],
+      "hintIds": [],
+      "skillEffect": null,
+      "skillPhase": "idle",
+      "previewRemainingSeconds": 0,
+      "elapsedSeconds": 0,
+      "cards": [
+        {
+          "id": "card-0",
+          "symbol": "🍎",
+          "isMatched": true,
+          "isFlipped": true
+        },
+        {
+          "id": "card-1",
+          "symbol": "🍎",
+          "isMatched": true,
+          "isFlipped": true
+        },
+        {
+          "id": "card-3",
+          "symbol": "🍐",
+          "isMatched": true,
+          "isFlipped": true
+        },
+        {
+          "id": "card-2",
+          "symbol": "🍐",
+          "isMatched": true,
+          "isFlipped": true
+        }
+      ],
+      "progress": {
+        "unlockedLevel": 2
+      },
+      "petMeta": {
+        "version": 1,
+        "fragments": 40,
+        "ownedPetIds": [],
+        "activePetId": null,
+        "firstClearClaimedLevels": [
+          1
+        ],
+        "rewardBestScores": {
+          "1": 455
+        }
+      },
+      "roundReward": {
+        "won": true,
+        "level": 1,
+        "awardedFragments": 40,
+        "firstClear": true,
+        "bestScoreRewarded": false
+      },
+      "finalScore": 455,
+      "settled": true,
+      "showResult": true,
+      "showLevelSelect": false,
+      "showPetCollection": false,
+      "petCollectionMode": "atlas",
+      "reducedMotion": false,
+      "hidden": false,
+      "stage": {
+        "running": true,
+        "destroyed": false,
+        "scheduled": true
+      },
+      "stageMetrics": {
+        "imageLoads": 11,
+        "imageFailures": 0,
+        "renderedFrames": 49,
+        "lastImageLoadMs": 9.800000071525574,
+        "lastFrameMs": 0.7000000476837158,
+        "maxFrameMs": 7
+      },
+      "lastFrameError": null,
+      "epoch": 3,
+      "config": {
+        "level": 1,
+        "label": "第 1 关",
+        "rows": 2,
+        "columns": 2,
+        "pairCount": 2,
+        "timeLimitSeconds": 30,
+        "moveLimit": 6,
+        "previewSeconds": 2
+      }
+    },
+    "secondWin": {
+      "moves": 2,
+      "finalScore": 455
+    }
+  },
+  "skills": [
+    {
+      "petId": "pu-tong",
+      "effectKind": "candidates",
+      "level": 2,
+      "anchorId": "card-4",
+      "casting": true,
+      "active": true,
+      "resolved": true
+    },
+    {
+      "petId": "dou-hao-wei",
+      "effectKind": "direction",
+      "level": 6,
+      "anchorId": "card-10",
+      "casting": true,
+      "active": true,
+      "resolved": true
+    },
+    {
+      "petId": "tuan-yi-zai",
+      "effectKind": "reveal",
+      "level": 6,
+      "anchorId": "card-10",
+      "casting": true,
+      "active": true,
+      "resolved": true
+    }
+  ],
+  "petRigLive": {
+    "pets": [
+      {
+        "petId": "pu-tong",
+        "effectKind": "candidates",
+        "casting": true,
+        "activeParts": 9,
+        "activeDistinctSignatures": 31,
+        "activeFrames": 31,
+        "resolve": true,
+        "resolveSettled": true
+      },
+      {
+        "petId": "dou-hao-wei",
+        "effectKind": "direction",
+        "casting": true,
+        "activeParts": 17,
+        "activeDistinctSignatures": 30,
+        "activeFrames": 30,
+        "resolve": true,
+        "resolveSettled": true
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "effectKind": "reveal",
+        "casting": true,
+        "activeParts": 10,
+        "activeDistinctSignatures": 31,
+        "activeFrames": 31,
+        "resolve": true,
+        "resolveSettled": true
+      }
+    ],
+    "composite": null,
+    "injected": {
+      "pets": [
+        "dou-hao-wei",
+        "pu-tong",
+        "tuan-yi-zai"
+      ],
+      "parts": [
+        9,
+        10,
+        17
+      ]
+    },
+    "reducedMotionTerminal": true,
+    "switchEpochCleanup": {
+      "from": "pu-tong",
+      "to": "tuan-yi-zai"
+    }
+  },
+  "choreography": {
+    "pets": [
+      {
+        "petId": "pu-tong",
+        "effectKind": "candidates",
+        "epoch": 7,
+        "moments": [
+          {
+            "phase": "casting",
+            "moment": "early",
+            "progress": 0.17961538466123994,
+            "sha256": "39be317eb7fefdc8a3d32cb45f321ac18eae04dff302066873c444139e3ebec5",
+            "destRect": {
+              "x": 153.65317209858478,
+              "y": 159.65317209858478,
+              "width": 82.69365580283042,
+              "height": 82.69365580283042
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":0.928343073603757,\"y\":0.928343073603757},\"opacity\":0.8656432630070443},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":-8.694243768396412,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-6.269981059671263,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":6.269981059671263,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":385.7607210501174},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":388.7607210501174},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":112.93015384684107},\"rotate\":0,\"scale\":{\"x\":1.0235661538438632,\"y\":0.9764338461561368},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":144.62573052028176},\"rotate\":-1.791423159906075,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-175.37426947971824},\"rotate\":-1.791423159906075,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "mid",
+            "progress": 0.6107692308150525,
+            "sha256": "8ec071b03d0490c43d3504c309ec8e60a060868b18a79e5e5a55ed85733e2c43",
+            "destRect": {
+              "x": 152.87508590404803,
+              "y": 158.87508590404803,
+              "width": 84.24982819190396,
+              "height": 84.24982819190396
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":0.849434990693072,\"y\":0.849434990693072},\"opacity\":0.71769060754951},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":-13.996922001274974,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-13.174438314356198,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":13.174438314356198,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":383.2948434591585},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":386.2948434591585},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":108.02485598831582},\"rotate\":0,\"scale\":{\"x\":1.0399171467056139,\"y\":0.960082853294386},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":138.7076243019804},\"rotate\":-3.7641252326731998,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-181.2923756980196},\"rotate\":-3.7641252326731998,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "late",
+            "progress": 0.9424038461079572,
+            "sha256": "29de1457fb250ad0c6c755e815ea27771827e5a4ac6b61715024dc9d9f0c9cc6",
+            "destRect": {
+              "x": 154.3344808290126,
+              "y": 160.3344808290126,
+              "width": 81.33103834197482,
+              "height": 81.33103834197482
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":0.8400305703515466,\"y\":0.8400305703515466},\"opacity\":0.70005731940915},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":-9.022281597337223,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-13.997325094239667,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":13.997325094239667,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":383.0009553234858},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":386.0009553234858},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":109.98584705946914},\"rotate\":0,\"scale\":{\"x\":1.0300707647026544,\"y\":0.9699292352973456},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":138.002292776366},\"rotate\":-3.9992357412113333,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-181.997707223634},\"rotate\":-3.9992357412113333,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "early",
+            "progress": 0.10441489361068346,
+            "sha256": "40bf0e25671a9c1792aa096e2dd616f109760802bf1c339da3e11f5f9365ace0",
+            "destRect": {
+              "x": 154.06141860467457,
+              "y": 160.06141860467457,
+              "width": 81.87716279065084,
+              "height": 81.87716279065084
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":0.9994535774819436,\"y\":0.9994535774819436},\"opacity\":0.9989982253835633},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":1.8054777078637085,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-0.47356618231554576,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":0.47356618231554576,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":387.74500282490703},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":390.74500282490703},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":119.55026953246387},\"rotate\":0.14991015584537695,\"scale\":{\"x\":1.0009994010389691,\"y\":0.9990005989610308},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":149.45032942856696},\"rotate\":0.2998203116907539,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-170.54967057143304},\"rotate\":0.2998203116907539,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "mid",
+            "progress": 0.5112765957319967,
+            "sha256": "2de03f9d4b195bd3bd96bf9380ffe00c9dde4a254ef7efbba79e4e672e995c55",
+            "destRect": {
+              "x": 152.7612047074029,
+              "y": 158.7612047074029,
+              "width": 84.47759058519419,
+              "height": 84.47759058519419
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":0.9360312936005792,\"y\":0.9360312936005792},\"opacity\":0.8827240382677287},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":7.216147202147248,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-12.999770567986673,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":12.999770567986673,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":381.00018354561064},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":384.00018354561064},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":111.02212665698752},\"rotate\":2.994468335753119,\"scale\":{\"x\":1.0198893667150624,\"y\":0.9801106332849376},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":139.0276583212344},\"rotate\":5.988936671506238,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-180.9723416787656},\"rotate\":5.988936671506238,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "late",
+            "progress": 0.8781117020895722,
+            "sha256": "23ee33eeacd37999e027cfe7f338ac9a285909cd087d6178914310c09db069c8",
+            "destRect": {
+              "x": 153.9626232549501,
+              "y": 159.9626232549501,
+              "width": 82.07475349009981,
+              "height": 82.07475349009981
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":0.8808692151249353,\"y\":0.8808692151249353},\"opacity\":0.7815935610623814},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":4.43930335682081,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-8.289738374978443,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":8.289738374978443,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":384.76820930001725},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":387.76820930001725},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":114.82585221639162},\"rotate\":2.043536945902095,\"scale\":{\"x\":1.0008707389180418,\"y\":0.9991292610819581},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":143.78231527048953},\"rotate\":4.08707389180419,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-176.21768472951047},\"rotate\":4.08707389180419,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "early",
+            "progress": 0.10941666667328617,
+            "sha256": "1c45845fd4cbdaeb4e034c896673d52f0bebf6e185bac6122b1b229279ac234c",
+            "destRect": {
+              "x": 155.02037333339263,
+              "y": 161.02037333339263,
+              "width": 79.95925333321472,
+              "height": 79.95925333321472
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":-0.7472968384461023,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-4.373648419223051,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":4.373648419223051,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":388},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":391},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":112.57019532265386},\"rotate\":0,\"scale\":{\"x\":1.0145788280640768,\"y\":0.9854211719359232},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":150},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.5466188676020802},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-170},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.4533811323979198}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "mid",
+            "progress": 0.5106111110912267,
+            "sha256": "7a449c88203d1a0df95a8d5994c98a2d56426ebca0f3317a39cb26b02d01d3fd",
+            "destRect": {
+              "x": 158.6150755553774,
+              "y": 164.6150755553774,
+              "width": 72.76984888924522,
+              "height": 72.76984888924522
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":-9.993388414363288,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-8.996694207181644,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":8.996694207181644,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":388},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":391},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":110.00183655156576},\"rotate\":0,\"scale\":{\"x\":1.0299889806906055,\"y\":0.9700110193093945},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":150},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.003306715766603685},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-170},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.9966932842333963}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "late",
+            "progress": 0.8783333333001752,
+            "sha256": "4110c26cd47f562f8f20436ab5d581876d9d80dc79ecd9eccd1473ab7ea80e3b",
+            "destRect": {
+              "x": 161.90986666636957,
+              "y": 167.90986666636957,
+              "width": 66.18026666726087,
+              "height": 66.18026666726087
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":178,\"height\":42},\"pivot\":{\"x\":88,\"y\":20},\"translate\":{\"x\":150,\"y\":463},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":182,\"y\":0,\"width\":64,\"height\":63},\"pivot\":{\"x\":196,\"y\":31},\"translate\":{\"x\":133,\"y\":306},\"rotate\":-0.19764111178075439,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-left\",\"zIndex\":20,\"sourceRect\":{\"x\":250,\"y\":0,\"width\":107,\"height\":139},\"pivot\":{\"x\":333,\"y\":116},\"translate\":{\"x\":-108,\"y\":23},\"rotate\":-0.1778770006026793,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"ear-right\",\"zIndex\":20,\"sourceRect\":{\"x\":361,\"y\":0,\"width\":127,\"height\":132},\"pivot\":{\"x\":376,\"y\":99},\"translate\":{\"x\":-113,\"y\":49},\"rotate\":0.1778770006026793,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":492,\"y\":0,\"width\":67,\"height\":75},\"pivot\":{\"x\":526,\"y\":21},\"translate\":{\"x\":-325,\"y\":388},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":563,\"y\":0,\"width\":57,\"height\":68},\"pivot\":{\"x\":587,\"y\":20},\"translate\":{\"x\":-301,\"y\":391},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":215,\"height\":316},\"pivot\":{\"x\":728,\"y\":156},\"translate\":{\"x\":-490,\"y\":119.80235888821925},\"rotate\":0,\"scale\":{\"x\":1.0005929233353423,\"y\":0.9994070766646578},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":843,\"y\":0,\"width\":171,\"height\":161},\"pivot\":{\"x\":927,\"y\":113},\"translate\":{\"x\":-688,\"y\":150},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":320,\"width\":184,\"height\":192},\"pivot\":{\"x\":90,\"y\":433},\"translate\":{\"x\":149,\"y\":-170},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          }
+        ],
+        "reducedStatic": true,
+        "safeArea": true,
+        "hitPreserved": true
+      },
+      {
+        "petId": "dou-hao-wei",
+        "effectKind": "direction",
+        "epoch": 8,
+        "moments": [
+          {
+            "phase": "casting",
+            "moment": "early",
+            "progress": 0.1867000000000469,
+            "sha256": "525102c08999d6bc7ec0ad4b1b78a5b413808117f08c9bbc0fe3f73a145d46ed",
+            "destRect": {
+              "x": 153.61732076252667,
+              "y": 159.61732076252667,
+              "width": 82.76535847494667,
+              "height": 82.76535847494667
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1.0569432488597534,\"y\":1.0284716244298768},\"opacity\":0.8932314083879622},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-11.353591272445247,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":-11.353591272445247,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":11.353591272445247,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":294.13537183224076},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":294.13537183224076},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":11.135371832240756},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":11.135371832240756},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-264.11362898937574},\"rotate\":0,\"scale\":{\"x\":1.0491883643616018,\"y\":0.9409739627660778},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-181.08116356383982},\"rotate\":3.9350691489281444,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-554.5444453363572},\"rotate\":-1.8481484454523724,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-197,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-247,\"y\":-844},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-815},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-11.353591272445247,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":294.13537183224076},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":294.13537183224076},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":11.135371832240756},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":11.135371832240756},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "footprintsLanded": "0/0"
+          },
+          {
+            "phase": "casting",
+            "moment": "mid",
+            "progress": 0.5937192307234419,
+            "sha256": "b9483925728de6484062690c75ce70d1c22f03f16841dfd5da47c0c9a31dc529",
+            "destRect": {
+              "x": 152.84262068833124,
+              "y": 158.84262068833124,
+              "width": 84.31475862333751,
+              "height": 84.31475862333751
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1.0720781414624443,\"y\":1.0347187609749628},\"opacity\":0.8579218585375556},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-16.988271528950218,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":-15.617669705593887,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":15.617669705593887,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":294.4718760974963},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":294.4718760974963},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":11.471876097496287},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":11.471876097496287},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-263.6293981766437},\"rotate\":0,\"scale\":{\"x\":1.0480883485279695,\"y\":0.9462939817664366},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-180.19116514720307},\"rotate\":4.2470678822375545,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-560.1952517436939},\"rotate\":-3.7317505812313017,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-197,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-247,\"y\":-844},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-815},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-16.988271528950218,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":294.4718760974963},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":294.4718760974963},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":11.471876097496287},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":11.471876097496287},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "footprintsLanded": "0/0"
+          },
+          {
+            "phase": "casting",
+            "moment": "late",
+            "progress": 0.9553538460393051,
+            "sha256": "6e6bbc7094bbd49e189f7c3d0955b46cd4d33c73a1ef80eb979fe17b007e7063",
+            "destRect": {
+              "x": 154.41158285742705,
+              "y": 160.41158285742705,
+              "width": 81.17683428514589,
+              "height": 81.17683428514589
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1.050029297858092,\"y\":1.0200195319053948},\"opacity\":0.8799707021419079},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-17.888759695056436,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":-15.933255817033862,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":15.933255817033862,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":293.0019531905395},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":293.0019531905395},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":10.001953190539476},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":10.001953190539476},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-263.04449612197743},\"rotate\":0,\"scale\":{\"x\":1.0496662790851694,\"y\":0.9503337209148306},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-181.02224806098872},\"rotate\":2.988875969505644,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-560.9989320930725},\"rotate\":-3.9996440310241805,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-197,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-247,\"y\":-844},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-815},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-17.888759695056436,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":293.0019531905395},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":293.0019531905395},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":10.001953190539476},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":10.001953190539476},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "footprintsLanded": "0/0"
+          },
+          {
+            "phase": "active",
+            "moment": "early",
+            "progress": 0.10571808510004747,
+            "sha256": "3a71e984271d93d94208cdf9799e5d155cb65951b8bfc745ac4c2dec10dc063d",
+            "destRect": {
+              "x": 154.05398228099455,
+              "y": 160.05398228099455,
+              "width": 81.8920354380109,
+              "height": 81.8920354380109
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":392.0337167402673},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":18.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":21.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":21.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":287.0337167402673},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":287.0337167402673},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":4.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":4.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-275.9662832597327},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-190.96628325973268},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-549},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-196.31623931509353,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":0.9863247863018707,\"y\":0.9863247863018707},\"opacity\":0.2905982910852467},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-4.102564109438777,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":2.0512820547193886,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":98.0256410273597,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-246.31623931509353,\"y\":-842.7350427396259},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-816.0256410273597},\"rotate\":1.0256410273596943,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":18.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":287.0337167402673},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":287.0337167402673},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":4.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":4.033716740267337},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-4.102564109438777,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":98.0256410273597,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.34188034245323146}]",
+            "footprintsLanded": "0/0"
+          },
+          {
+            "phase": "active",
+            "moment": "mid",
+            "progress": 0.5106914893363632,
+            "sha256": "f5fed890d2811f84b33c9a05f91ba1771b1f0b9b75d58944fe091646bfdb6845",
+            "destRect": {
+              "x": 152.76108294540353,
+              "y": 158.76108294540353,
+              "width": 84.47783410919293,
+              "height": 84.47783410919293
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-271},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-186},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-549},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-175.98342509086768,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":0.8655690523625598,\"y\":0.8977016516356183},\"opacity\":0.5991712545433843},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-7.099449454793898,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":-11.86137124817487,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":119.81988989095878,\"y\":-658.2132599273059},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-225.1801101090412,\"y\":-856.443094763744},\"rotate\":-1.6066299636529267,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-813.0095593159508},\"rotate\":0.005735589570462274,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-7.099449454793898,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":119.81988989095878,\"y\":-658.2132599273059},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1}]",
+            "footprintsLanded": "0/0"
+          },
+          {
+            "phase": "active",
+            "moment": "late",
+            "progress": 0.8681914893300231,
+            "sha256": "50bc307a3456a820a691090400b6563f0eb6ca96a5be81f45c0e1238e72f0d08",
+            "destRect": {
+              "x": 153.90747692023942,
+              "y": 159.90747692023942,
+              "width": 82.18504615952116,
+              "height": 82.18504615952116
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-271},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-186},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-549},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-156.0329317928351,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1.0783534103582455,\"y\":0.9991437733862877},\"opacity\":0.9470361386448419},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-10.910260733248851,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":4.3602304054324,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":137.9670682071649,\"y\":-650.0658635856702},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-207.02634543426808,\"y\":-839.1448998884744},\"rotate\":0.019759075701053508,\"scale\":{\"x\":1.0496706820716493,\"y\":0.9503293179283508},\"opacity\":1},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-813.307053117932},\"rotate\":0.15352655896601777,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-10.910260733248851,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":137.9670682071649,\"y\":-650.0658635856702},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1}]",
+            "footprintsLanded": "1/1"
+          },
+          {
+            "phase": "resolve",
+            "moment": "early",
+            "progress": 0.1135000000198771,
+            "sha256": "e6391c3a36a132b7aadfb638f0145ba19645acd1fc6f3b0aaddb6b58b8778808",
+            "destRect": {
+              "x": 155.0569600001781,
+              "y": 161.0569600001781,
+              "width": 79.8860799996438,
+              "height": 79.8860799996438
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1.037987241439026,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-7.597448287805228,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":-6.837703459024705,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":6.837703459024705,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-265.7207655136584},\"rotate\":0,\"scale\":{\"x\":1.030389793151221,\"y\":0.9696102068487791},\"opacity\":0.7597448287805227},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-182.96102068487792},\"rotate\":2.279234486341568,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-549},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-184.83132417853778,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1.0048051034243894,\"y\":0.9951948965756104},\"opacity\":0.1922041369755818},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-1.681786198536341,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":-0.961020684877909,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":109.16867582146223,\"y\":-653.7597448287805},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-233.31183452097673,\"y\":-843.519489657561},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-815},\"rotate\":0.4805103424389545,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-7.597448287805228,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7597448287805227},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":-1.681786198536341,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":109.16867582146223,\"y\":-653.7597448287805},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.24025517121947726}]",
+            "footprintsLanded": "1/1"
+          },
+          {
+            "phase": "resolve",
+            "moment": "mid",
+            "progress": 0.509888888855797,
+            "sha256": "6bed1c3d0115db515add5db60a64618669821340531dadcde3dca25e4d520ad7",
+            "destRect": {
+              "x": 158.60860444414794,
+              "y": 164.60860444414794,
+              "width": 72.78279111170411,
+              "height": 72.78279111170411
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1.0110875770818428,\"y\":0.9782611453697079},\"opacity\":1},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-3.6639802340077257,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":-3.314383198906567,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":3.314383198906567,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292.3695859027281},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292.3695859027281},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9.36958590272809},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9.36958590272809},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-271.2608281945438},\"rotate\":0,\"scale\":{\"x\":1.024565286342427,\"y\":0.9754347136575731},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-185.95120889469652},\"rotate\":0.9159950585019314,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-549},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0.7282643171213485},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-195.62706645473236,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":98.37293354526764,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-244.94059968209854,\"y\":-844},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-815},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-3.6639802340077257,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292.3695859027281},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292.3695859027281},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9.36958590272809},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9.36958590272809},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":98.37293354526764,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "footprintsLanded": "1/1"
+          },
+          {
+            "phase": "resolve",
+            "moment": "late",
+            "progress": 0.8730277777380575,
+            "sha256": "25b52d48255d6d2519e24b8313acdb798c800a239bfb731a8a378dfc4a6c5c40",
+            "destRect": {
+              "x": 161.862328888533,
+              "y": 167.862328888533,
+              "width": 66.27534222293401,
+              "height": 66.27534222293401
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":353,\"height\":85},\"pivot\":{\"x\":175,\"y\":56},\"translate\":{\"x\":66,\"y\":397},\"rotate\":0,\"scale\":{\"x\":1.0022383429208497,\"y\":1},\"opacity\":1},{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-3.9978402093918,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-left\",\"zIndex\":20,\"sourceRect\":{\"x\":568,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":680,\"y\":107},\"translate\":{\"x\":-548,\"y\":26},\"rotate\":-2.998303021664986,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"fin-right\",\"zIndex\":20,\"sourceRect\":{\"x\":694,\"y\":0,\"width\":122,\"height\":123},\"pivot\":{\"x\":706,\"y\":107},\"translate\":{\"x\":-354,\"y\":26},\"rotate\":2.998303021664986,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292.074611430695},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292.074611430695},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9.074611430694993},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9.074611430694993},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":212,\"y\":327,\"width\":357,\"height\":351},\"pivot\":{\"x\":390,\"y\":500},\"translate\":{\"x\":-149,\"y\":-272.0235196062739},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":573,\"y\":327,\"width\":260,\"height\":177},\"pivot\":{\"x\":703,\"y\":432},\"translate\":{\"x\":-462,\"y\":-186},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":0,\"y\":682,\"width\":256,\"height\":224},\"pivot\":{\"x\":128,\"y\":795},\"translate\":{\"x\":113,\"y\":-549},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-shadow\",\"zIndex\":1,\"sourceRect\":{\"x\":260,\"y\":682,\"width\":377,\"height\":51},\"pivot\":{\"x\":446,\"y\":706},\"translate\":{\"x\":-196.9761278225942,\"y\":-264},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-fins\",\"zIndex\":21,\"sourceRect\":{\"x\":815,\"y\":682,\"width\":183,\"height\":101},\"pivot\":{\"x\":915,\"y\":731},\"translate\":{\"x\":-540,\"y\":-648},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97.0238721774058,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-body\",\"zIndex\":41,\"sourceRect\":{\"x\":320,\"y\":930,\"width\":392,\"height\":269},\"pivot\":{\"x\":507,\"y\":1060},\"translate\":{\"x\":-246.96419173389128,\"y\":-844},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-head\",\"zIndex\":51,\"sourceRect\":{\"x\":716,\"y\":930,\"width\":126,\"height\":141},\"pivot\":{\"x\":799,\"y\":1000},\"translate\":{\"x\":-377,\"y\":-815},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": "[{\"id\":\"tail\",\"zIndex\":10,\"sourceRect\":{\"x\":357,\"y\":0,\"width\":207,\"height\":323},\"pivot\":{\"x\":405,\"y\":311},\"translate\":{\"x\":-75,\"y\":23},\"rotate\":-3.9978402093918,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-left\",\"zIndex\":30,\"sourceRect\":{\"x\":820,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":871,\"y\":106},\"translate\":{\"x\":-763,\"y\":292.074611430695},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-rear-right\",\"zIndex\":30,\"sourceRect\":{\"x\":920,\"y\":0,\"width\":96,\"height\":132},\"pivot\":{\"x\":994,\"y\":106},\"translate\":{\"x\":-591,\"y\":292.074611430695},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-left\",\"zIndex\":30,\"sourceRect\":{\"x\":0,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":55,\"y\":438},\"translate\":{\"x\":123,\"y\":9.074611430694993},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-front-right\",\"zIndex\":30,\"sourceRect\":{\"x\":106,\"y\":327,\"width\":102,\"height\":132},\"pivot\":{\"x\":155,\"y\":438},\"translate\":{\"x\":151,\"y\":9.074611430694993},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-side-tail\",\"zIndex\":11,\"sourceRect\":{\"x\":641,\"y\":682,\"width\":170,\"height\":244},\"pivot\":{\"x\":776,\"y\":895},\"translate\":{\"x\":-629,\"y\":-656},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-side-feet\",\"zIndex\":31,\"sourceRect\":{\"x\":0,\"y\":930,\"width\":316,\"height\":176},\"pivot\":{\"x\":161,\"y\":1059},\"translate\":{\"x\":97.0238721774058,\"y\":-654},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "footprintsLanded": "1/1"
+          }
+        ],
+        "reducedStatic": true,
+        "safeArea": true,
+        "hitPreserved": true
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "effectKind": "reveal",
+        "epoch": 9,
+        "moments": [
+          {
+            "phase": "casting",
+            "moment": "early",
+            "progress": 0.18076923072336426,
+            "sha256": "5573fcae5f8c54b69798553602fe1b8d043eb5ee0e25a7a85e0e857290f8d27f",
+            "destRect": {
+              "x": 153.64729797246642,
+              "y": 159.64729797246642,
+              "width": 82.70540405506715,
+              "height": 82.70540405506715
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":407},\"rotate\":0,\"scale\":{\"x\":0.9044510757010967,\"y\":0.9044510757010967},\"opacity\":0.8089021514021935},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-21.020763345758724,\"scale\":{\"x\":1.057329354579342,\"y\":1.057329354579342},\"opacity\":1},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":21.020763345758724,\"scale\":{\"x\":1.057329354579342,\"y\":1.057329354579342},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-455,\"y\":325.1335322710329},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-440,\"y\":325.1335322710329},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":126,\"y\":-266.7329354579342},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-109,\"y\":-138},\"rotate\":-2.866467728967099,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-304,\"y\":-160.4021868445905},\"rotate\":-1.800728948196833,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-574,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-601,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "mid",
+            "progress": 0.5719230768543079,
+            "sha256": "41c5b719684806e8bc9dec7a56a53be042bf7aef478d97bdad3578cdfe79aef2",
+            "destRect": {
+              "x": 152.8088043996122,
+              "y": 158.8088043996122,
+              "width": 84.38239120077557,
+              "height": 84.38239120077557
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":407},\"rotate\":0,\"scale\":{\"x\":0.9236612113287842,\"y\":0.9236612113287842},\"opacity\":0.848087444755406},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-14.41256719579049,\"scale\":{\"x\":1.0233606498600674,\"y\":1.0233606498600674},\"opacity\":1},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":14.41256719579049,\"scale\":{\"x\":1.0233606498600674,\"y\":1.0233606498600674},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-455,\"y\":325.96174889510814},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-440,\"y\":325.96174889510814},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":126,\"y\":-265.07650220978377},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-109,\"y\":-138},\"rotate\":0.4426233426621802,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-304,\"y\":-166.05865960560004},\"rotate\":-3.686219868533347,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-574,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-601,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "late",
+            "progress": 0.9673076922389625,
+            "sha256": "8beaf9156ff26a3c3e343133d87fa89931827d1314b74f938ecb5f7f172f78c8",
+            "destRect": {
+              "x": 154.4831511485468,
+              "y": 160.4831511485468,
+              "width": 81.0336977029064,
+              "height": 81.0336977029064
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":407},\"rotate\":0,\"scale\":{\"x\":0.8798031116842511,\"y\":0.8798031116842511},\"opacity\":0.7797374822456682},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-19.026251775433188,\"scale\":{\"x\":1.0401640735964575,\"y\":1.0401640735964575},\"opacity\":1},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":19.026251775433188,\"scale\":{\"x\":1.0401640735964575,\"y\":1.0401640735964575},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-455,\"y\":323.99671852807086},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-440,\"y\":323.99671852807086},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":126,\"y\":-268.0098444157874},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-109,\"y\":-138},\"rotate\":-2.006562943858297,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-304,\"y\":-166.99958070664277},\"rotate\":-3.999860235547594,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-574,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-601,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "early",
+            "progress": 0.1092553191489292,
+            "sha256": "f0e337762a3b9698cefcb89a23ce1d22243098c39d2b7c89758c9361110da1ce",
+            "destRect": {
+              "x": 154.03385122586175,
+              "y": 160.03385122586175,
+              "width": 81.93229754827651,
+              "height": 81.93229754827651
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":417.18867713673257},\"rotate\":0,\"scale\":{\"x\":0.9522405759215661,\"y\":0.9522405759215661},\"opacity\":0.9522405759215661},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-11.965542952642625,\"scale\":{\"x\":1.0797702863509508,\"y\":1.0797702863509508},\"opacity\":1},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":11.965542952642625,\"scale\":{\"x\":1.0797702863509508,\"y\":1.0797702863509508},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-458.4864379577257,\"y\":352.82534863596993},\"rotate\":0,\"scale\":{\"x\":0.9172169982640479,\"y\":0.9172169982640479},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-435.6220527928102,\"y\":352.82534863596993},\"rotate\":0,\"scale\":{\"x\":0.9172169982640479,\"y\":0.9172169982640479},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":126.23879712039216,\"y\":-248.34375261921502},\"rotate\":0,\"scale\":{\"x\":0.9172169982640479,\"y\":0.9172169982640479},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-108.76120287960784,\"y\":-125.34375261921501},\"rotate\":0,\"scale\":{\"x\":0.9172169982640479,\"y\":0.9172169982640479},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-303.7612028796078,\"y\":-142.34375261921502},\"rotate\":0,\"scale\":{\"x\":0.9172169982640479,\"y\":0.9172169982640479},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-574,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":0.8822877312366025,\"y\":0.8822877312366025},\"opacity\":0.1591980802614464},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-601,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":0.8822877312366025,\"y\":0.8822877312366025},\"opacity\":0.1591980802614464}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "mid",
+            "progress": 0.5096808510511456,
+            "sha256": "6e1025e91137e6ab19ebd11461e2646e81460d06273ed0163d5c27fe3625fc00",
+            "destRect": {
+              "x": 152.76088790106877,
+              "y": 158.76088790106877,
+              "width": 84.47822419786243,
+              "height": 84.47822419786243
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":465.5924055728776},\"rotate\":0,\"scale\":{\"x\":0.6118481114575518,\"y\":0.6118481114575518},\"opacity\":0.5236962229151036},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-476.4777847910171,\"y\":477.44430417965816},\"rotate\":0,\"scale\":{\"x\":0.4659626590559261,\"y\":0.4659626590559261},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-412.9222152089829,\"y\":477.44430417965816},\"rotate\":0,\"scale\":{\"x\":0.4659626590559261,\"y\":0.4659626590559261},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":127.5,\"y\":-186.6297465169515},\"rotate\":0,\"scale\":{\"x\":0.4659626590559261,\"y\":0.4659626590559261},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-107.5,\"y\":-63.6297465169515},\"rotate\":0,\"scale\":{\"x\":0.4659626590559261,\"y\":0.4659626590559261},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-302.5,\"y\":-80.6297465169515},\"rotate\":0,\"scale\":{\"x\":0.4659626590559261,\"y\":0.4659626590559261},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-577.0087906629876,\"y\":-198.00879066298765},\"rotate\":-0.021976657469094718,\"scale\":{\"x\":1.020219766574691,\"y\":1.020219766574691},\"opacity\":1},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-595.0131859944814,\"y\":-199.99120933701235},\"rotate\":4.978023342530905,\"scale\":{\"x\":1.069780233425309,\"y\":1.069780233425309},\"opacity\":1}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "late",
+            "progress": 0.8710904255129092,
+            "sha256": "cf5a3e62cbbd2e9453668be2e7df4e2ea6c1a9861ab5b6f31816dc8e5fcb6e2d",
+            "destRect": {
+              "x": 153.9235168522868,
+              "y": 159.9235168522868,
+              "width": 82.15296629542635,
+              "height": 82.15296629542635
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":470.46001007753944},\"rotate\":0,\"scale\":{\"x\":0.7005868547807361,\"y\":0.7005868547807361},\"opacity\":0.7184004031015774},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-475.4554661291979,\"y\":481.16800806203156},\"rotate\":0,\"scale\":{\"x\":0.47319735080106834,\"y\":0.47319735080106834},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-413.9445338708021,\"y\":481.16800806203156},\"rotate\":0,\"scale\":{\"x\":0.47319735080106834,\"y\":0.47319735080106834},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":127.5,\"y\":-183.62399395347634},\"rotate\":0,\"scale\":{\"x\":0.47319735080106834,\"y\":0.47319735080106834},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-107.5,\"y\":-60.623993953476344},\"rotate\":0,\"scale\":{\"x\":0.47319735080106834,\"y\":0.47319735080106834},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-302.5,\"y\":-77.62399395347634},\"rotate\":0,\"scale\":{\"x\":0.47319735080106834,\"y\":0.47319735080106834},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-582.8719818604291,\"y\":-199.46799546510726},\"rotate\":-2.339977325536271,\"scale\":{\"x\":1.0440398639532176,\"y\":1.0440398639532176},\"opacity\":1},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-592.9359909302145,\"y\":-199.53200453489274},\"rotate\":2.128018139570983,\"scale\":{\"x\":1.0359601360467825,\"y\":1.0359601360467825},\"opacity\":1}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "early",
+            "progress": 0.10566666669315762,
+            "sha256": "5eb01a6513219865627157a02ee19e3bc237b5f660e647737c5339df0b946bba",
+            "destRect": {
+              "x": 154.98677333357068,
+              "y": 160.98677333357068,
+              "width": 80.02645333285862,
+              "height": 80.02645333285862
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":468.28182048122136},\"rotate\":0,\"scale\":{\"x\":0.6592273072183201,\"y\":0.6592273072183201},\"opacity\":0.6238909734741975},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-14.563640962442683,\"scale\":{\"x\":1.0509727433685494,\"y\":1.0509727433685494},\"opacity\":0.7281820481221342},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":14.563640962442683,\"scale\":{\"x\":1.0509727433685494,\"y\":1.0509727433685494},\"opacity\":0.7281820481221342},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-476.38354589143205,\"y\":481.5099475102119},\"rotate\":0,\"scale\":{\"x\":0.471845461443664,\"y\":0.471845461443664},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-413.0436359037557,\"y\":481.5099475102119},\"rotate\":0,\"scale\":{\"x\":0.471845461443664,\"y\":0.471845461443664},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":127.5,\"y\":-183.6745436150229},\"rotate\":0,\"scale\":{\"x\":0.471845461443664,\"y\":0.471845461443664},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-107.5,\"y\":-60.67454361502293},\"rotate\":0,\"scale\":{\"x\":0.471845461443664,\"y\":0.471845461443664},\"opacity\":1},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-302.5,\"y\":-77.67454361502293},\"rotate\":0,\"scale\":{\"x\":0.471845461443664,\"y\":0.471845461443664},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-577.4020761202626,\"y\":-198.7010380601313},\"rotate\":-1.3608304481050437,\"scale\":{\"x\":1.044226989563414,\"y\":1.044226989563414},\"opacity\":0.34020761202626093},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-597.5979238797374,\"y\":-198.7010380601313},\"rotate\":1.3608304481050437,\"scale\":{\"x\":1.044226989563414,\"y\":1.044226989563414},\"opacity\":0.34020761202626093}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "mid",
+            "progress": 0.5109444444510801,
+            "sha256": "256e4eb9da5954142c542d44bbf255aeb4b2185bc2a0dadee8f20c5e53da035d",
+            "destRect": {
+              "x": 158.61806222228168,
+              "y": 164.61806222228168,
+              "width": 72.76387555543664,
+              "height": 72.76387555543664
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":461.17515580365523},\"rotate\":0,\"scale\":{\"x\":0.8906613064598377,\"y\":0.8804959798448782},\"opacity\":0.8601653266149594},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-9.200789588890933,\"scale\":{\"x\":1.0165691726031687,\"y\":1.0165691726031687},\"opacity\":1},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":9.200789588890933,\"scale\":{\"x\":1.0165691726031687,\"y\":1.0165691726031687},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-455.0834973223311,\"y\":328.5945466869549},\"rotate\":0,\"scale\":{\"x\":0.9980174151775263,\"y\":0.9980174151775263},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-439.8951517641961,\"y\":328.5945466869549},\"rotate\":0,\"scale\":{\"x\":0.9980174151775263,\"y\":0.9980174151775263},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":126,\"y\":-265.3735477416065},\"rotate\":0,\"scale\":{\"x\":1.0139008040310244,\"y\":0.9860991959689757},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-109,\"y\":-142.50350755507165},\"rotate\":0,\"scale\":{\"x\":1.0150116918502388,\"y\":0.9849883081497611},\"opacity\":0.7505845925119428},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-303.9942810053198,\"y\":-154.69689328194875},\"rotate\":0,\"scale\":{\"x\":0.9980174151775263,\"y\":0.9980174151775263},\"opacity\":0},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-574,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-601,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "late",
+            "progress": 0.879583333313478,
+            "sha256": "56c4036a634c09714c9be8f99a87e8c29dbc695c0feeeaf8810ce779b49e565b",
+            "destRect": {
+              "x": 161.92106666648877,
+              "y": 167.92106666648877,
+              "width": 66.15786666702247,
+              "height": 66.15786666702247
+            },
+            "baseSide": 64,
+            "partsSignature": "[{\"id\":\"shadow\",\"zIndex\":0,\"sourceRect\":{\"x\":0,\"y\":0,\"width\":316,\"height\":83},\"pivot\":{\"x\":158,\"y\":53},\"translate\":{\"x\":90,\"y\":407},\"rotate\":0,\"scale\":{\"x\":1.0020362245751624,\"y\":1},\"opacity\":0.9959275508496754},{\"id\":\"wing-left\",\"zIndex\":20,\"sourceRect\":{\"x\":320,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":452,\"y\":60},\"translate\":{\"x\":-284,\"y\":54},\"rotate\":-10.930592505835047,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"wing-right\",\"zIndex\":20,\"sourceRect\":{\"x\":472,\"y\":0,\"width\":148,\"height\":267},\"pivot\":{\"x\":488,\"y\":60},\"translate\":{\"x\":-160,\"y\":54},\"rotate\":10.930592505835047,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-left\",\"zIndex\":30,\"sourceRect\":{\"x\":624,\"y\":0,\"width\":79,\"height\":90},\"pivot\":{\"x\":658,\"y\":20},\"translate\":{\"x\":-455,\"y\":328.194006952578},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"foot-right\",\"zIndex\":30,\"sourceRect\":{\"x\":707,\"y\":0,\"width\":74,\"height\":86},\"pivot\":{\"x\":738,\"y\":20},\"translate\":{\"x\":-440,\"y\":328.194006952578},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"body\",\"zIndex\":40,\"sourceRect\":{\"x\":0,\"y\":271,\"width\":258,\"height\":375},\"pivot\":{\"x\":122,\"y\":462},\"translate\":{\"x\":126,\"y\":-262.5520556206237},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"head\",\"zIndex\":50,\"sourceRect\":{\"x\":262,\"y\":271,\"width\":191,\"height\":150},\"pivot\":{\"x\":357,\"y\":339},\"translate\":{\"x\":-109,\"y\":-138},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"expression-joy\",\"zIndex\":51,\"sourceRect\":{\"x\":457,\"y\":271,\"width\":190,\"height\":204},\"pivot\":{\"x\":552,\"y\":356},\"translate\":{\"x\":-304,\"y\":-155},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":1},{\"id\":\"pose-ring-wing-left\",\"zIndex\":25,\"sourceRect\":{\"x\":651,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":823,\"y\":477},\"translate\":{\"x\":-574,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0},{\"id\":\"pose-ring-wing-right\",\"zIndex\":25,\"sourceRect\":{\"x\":839,\"y\":271,\"width\":184,\"height\":413},\"pivot\":{\"x\":850,\"y\":477},\"translate\":{\"x\":-601,\"y\":-197},\"rotate\":0,\"scale\":{\"x\":1,\"y\":1},\"opacity\":0}]",
+            "stepSignature": null,
+            "footprintsLanded": null
+          }
+        ],
+        "reducedStatic": true,
+        "safeArea": true,
+        "hitPreserved": true
+      }
+    ],
+    "rigComposite": {
+      "file": "canvas-lab-pet-rig-polish-1440x900.png",
+      "bytes": 1039700,
+      "sha256": "251aa98098d5947d147157b4e635569c6ef63b7af78cc79db58ebb624eba7b76",
+      "width": 1440,
+      "height": 4840,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "dou-hao-wei",
+        "tuan-yi-zai"
+      ],
+      "moments": [
+        "casting/active/resolve × early/mid/late",
+        "reduced static"
+      ],
+      "composition": "真实 Page.captureScreenshot 舞台 crop 多时刻经 Chrome Canvas 3列合成"
+    },
+    "cardComposite": {
+      "file": "canvas-lab-card-choreography-1440x900.png",
+      "bytes": 1562717,
+      "sha256": "d84a1f55c794095b237c914e734d317a0865a44d4bc98a11c5b308b11d7b129e",
+      "width": 1440,
+      "height": 7248,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "pu-tong",
+        "dou-hao-wei",
+        "tuan-yi-zai"
+      ],
+      "moments": [
+        "casting/active/resolve × early/mid/late",
+        "reduced static"
+      ],
+      "composition": "真实 Page.captureScreenshot 舞台 crop 多时刻经 Chrome Canvas 3列合成"
+    },
+    "timeScaleForCapture": 0.25
+  },
+  "hintChoreography": {
+    "pets": [
+      {
+        "petId": "pu-tong",
+        "effectKind": "candidates",
+        "epoch": 1,
+        "fixtureReal": true,
+        "reducedStatic": true,
+        "safeArea": true,
+        "hitPreserved": true,
+        "moments": [
+          {
+            "phase": "casting",
+            "moment": "early",
+            "progress": 0.08076923076923077,
+            "sha256": "cb87579808b13ad3d7c3c7c9d9de04545dc724a38df36b59c753b25afcfe6e1a",
+            "destRect": {
+              "x": 154.19802269528245,
+              "y": 160.19802269528245,
+              "width": 81.60395460943512,
+              "height": 81.60395460943512
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "mid",
+            "progress": 0.4807692307692308,
+            "sha256": "a88cf2d31383aaa3506558e0ac829a24ea00f89b73d4a13ae86a5f72481c442a",
+            "destRect": {
+              "x": 152.76350293589124,
+              "y": 158.76350293589124,
+              "width": 84.47299412821754,
+              "height": 84.47299412821754
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "late",
+            "progress": 0.8384615384615385,
+            "sha256": "359417e826711faa7fdd93b80accc5737d15abaa5f5786eba9748ceb5dde3ce4",
+            "destRect": {
+              "x": 153.7469118465742,
+              "y": 159.7469118465742,
+              "width": 82.50617630685161,
+              "height": 82.50617630685161
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "early",
+            "progress": 0.0797872340425532,
+            "sha256": "7d6854a30255b8bdcee3325af1f2cea7ae060f67e388c84fb9fed6c6095e8bc8",
+            "destRect": {
+              "x": 154.2037585776841,
+              "y": 160.2037585776841,
+              "width": 81.59248284463179,
+              "height": 81.59248284463179
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "mid",
+            "progress": 0.4797872340425532,
+            "sha256": "76a9271427c640d26dfa52a8a00770a22c9dbb98adce240bf23d464ab244e5d3",
+            "destRect": {
+              "x": 152.76386969320578,
+              "y": 158.76386969320578,
+              "width": 84.47226061358843,
+              "height": 84.47226061358843
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "late",
+            "progress": 0.8404255319148937,
+            "sha256": "db4ba8824b6cafce609e3c9eac46214eaa1cc06718d18a289550b0b3d57cc97c",
+            "destRect": {
+              "x": 153.75728303004155,
+              "y": 159.75728303004155,
+              "width": 82.48543393991687,
+              "height": 82.48543393991687
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "early",
+            "progress": 0.08,
+            "sha256": "f2dd87ec3a0aa8af786c57391e58826b87148010d04a1119d7f31d4512876888",
+            "destRect": {
+              "x": 154.7568,
+              "y": 160.7568,
+              "width": 80.4864,
+              "height": 80.4864
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "mid",
+            "progress": 0.48,
+            "sha256": "3af7d9c6340a53d5a147df309a036cdc029b946104afee70e21faa7330188e20",
+            "destRect": {
+              "x": 158.3408,
+              "y": 164.3408,
+              "width": 73.3184,
+              "height": 73.3184
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "late",
+            "progress": 0.84,
+            "sha256": "0f5eda5ad02aeb8a158636441c07afa818d8a97ee16c9e1ab450daffaa779793",
+            "destRect": {
+              "x": 161.5664,
+              "y": 167.5664,
+              "width": 66.8672,
+              "height": 66.8672
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          }
+        ]
+      },
+      {
+        "petId": "dou-hao-wei",
+        "effectKind": "direction",
+        "epoch": 2,
+        "fixtureReal": true,
+        "reducedStatic": true,
+        "safeArea": true,
+        "hitPreserved": true,
+        "moments": [
+          {
+            "phase": "casting",
+            "moment": "early",
+            "progress": 0.08076923076923077,
+            "sha256": "79d8ba4fdee96fd1c90bb66fb8269bfb0487df483ea59ee662830369bc6d06c6",
+            "destRect": {
+              "x": 154.19802269528245,
+              "y": 160.19802269528245,
+              "width": 81.60395460943512,
+              "height": 81.60395460943512
+            },
+            "baseSide": 64,
+            "footprintsLanded": "0/0/0"
+          },
+          {
+            "phase": "casting",
+            "moment": "mid",
+            "progress": 0.4807692307692308,
+            "sha256": "8399ef6b9d931b1b2e02babb6b2074083f1ecabeece2d44771ea61bd1c63bc36",
+            "destRect": {
+              "x": 152.76350293589124,
+              "y": 158.76350293589124,
+              "width": 84.47299412821754,
+              "height": 84.47299412821754
+            },
+            "baseSide": 64,
+            "footprintsLanded": "0/0/0"
+          },
+          {
+            "phase": "casting",
+            "moment": "late",
+            "progress": 0.8384615384615385,
+            "sha256": "902614fb8b4328464e8b2742d5060f8b1d9a579d0020334837c72286798613cc",
+            "destRect": {
+              "x": 153.7469118465742,
+              "y": 159.7469118465742,
+              "width": 82.50617630685161,
+              "height": 82.50617630685161
+            },
+            "baseSide": 64,
+            "footprintsLanded": "0/0/0"
+          },
+          {
+            "phase": "active",
+            "moment": "early",
+            "progress": 0.0797872340425532,
+            "sha256": "d42cdeea0af29a0d9b08e81e002e09b40ad73b5734df614bd173399f4a83185e",
+            "destRect": {
+              "x": 154.2037585776841,
+              "y": 160.2037585776841,
+              "width": 81.59248284463179,
+              "height": 81.59248284463179
+            },
+            "baseSide": 64,
+            "footprintsLanded": "0/0/0"
+          },
+          {
+            "phase": "active",
+            "moment": "mid",
+            "progress": 0.4797872340425532,
+            "sha256": "4d092410daea904ee85fc78c8e04467117da66f31e4a9a5dc1b67a8deae83dbd",
+            "destRect": {
+              "x": 152.76386969320578,
+              "y": 158.76386969320578,
+              "width": 84.47226061358843,
+              "height": 84.47226061358843
+            },
+            "baseSide": 64,
+            "footprintsLanded": "3/3/2"
+          },
+          {
+            "phase": "active",
+            "moment": "late",
+            "progress": 0.8404255319148937,
+            "sha256": "02278db21a427c4ee19f31314628dbec307be8559748bc93f41e1dcc0259abc4",
+            "destRect": {
+              "x": 153.75728303004155,
+              "y": 159.75728303004155,
+              "width": 82.48543393991687,
+              "height": 82.48543393991687
+            },
+            "baseSide": 64,
+            "footprintsLanded": "5/5/3"
+          },
+          {
+            "phase": "resolve",
+            "moment": "early",
+            "progress": 0.08,
+            "sha256": "4385ffe613efe7aff3083af3de46686a0ab819673b8241e792bf5371ca929abf",
+            "destRect": {
+              "x": 154.7568,
+              "y": 160.7568,
+              "width": 80.4864,
+              "height": 80.4864
+            },
+            "baseSide": 64,
+            "footprintsLanded": "6/6/4"
+          },
+          {
+            "phase": "resolve",
+            "moment": "mid",
+            "progress": 0.48,
+            "sha256": "6a71bea19a8366bccac1221ac7d070824dfb571b2aaa4082aa0648397617ef39",
+            "destRect": {
+              "x": 158.3408,
+              "y": 164.3408,
+              "width": 73.3184,
+              "height": 73.3184
+            },
+            "baseSide": 64,
+            "footprintsLanded": "6/6/4"
+          },
+          {
+            "phase": "resolve",
+            "moment": "late",
+            "progress": 0.84,
+            "sha256": "e7779d5ed97a5c6227d54f7a8a2db6f1dff3e773691fbe1fccee525a5f55fe5e",
+            "destRect": {
+              "x": 161.5664,
+              "y": 167.5664,
+              "width": 66.8672,
+              "height": 66.8672
+            },
+            "baseSide": 64,
+            "footprintsLanded": "6/6/4"
+          }
+        ]
+      },
+      {
+        "petId": "tuan-yi-zai",
+        "effectKind": "reveal",
+        "epoch": 3,
+        "fixtureReal": true,
+        "reducedStatic": true,
+        "safeArea": true,
+        "hitPreserved": true,
+        "moments": [
+          {
+            "phase": "casting",
+            "moment": "early",
+            "progress": 0.08076923076923077,
+            "sha256": "24c1bd05e4d8aebf25a624dea58d0a78b16f0fc07bdc7a4c31ee445d7d7446de",
+            "destRect": {
+              "x": 154.19802269528245,
+              "y": 160.19802269528245,
+              "width": 81.60395460943512,
+              "height": 81.60395460943512
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "mid",
+            "progress": 0.4807692307692308,
+            "sha256": "7a9c7040b1f8b7b289d264e33b4fb81589d968e433f2aa38e0461de182a128e1",
+            "destRect": {
+              "x": 152.76350293589124,
+              "y": 158.76350293589124,
+              "width": 84.47299412821754,
+              "height": 84.47299412821754
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "casting",
+            "moment": "late",
+            "progress": 0.8384615384615385,
+            "sha256": "54f3b19a27c13e65876222141bee679f066df25c7207da6e2e629db0056998b1",
+            "destRect": {
+              "x": 153.7469118465742,
+              "y": 159.7469118465742,
+              "width": 82.50617630685161,
+              "height": 82.50617630685161
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "early",
+            "progress": 0.0797872340425532,
+            "sha256": "1cd1cc21a377deadc32abf16ac081555a8fc0194eb72484fe615de89d583d929",
+            "destRect": {
+              "x": 154.2037585776841,
+              "y": 160.2037585776841,
+              "width": 81.59248284463179,
+              "height": 81.59248284463179
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "mid",
+            "progress": 0.4797872340425532,
+            "sha256": "215e35c8d1104ae9b634c5706c802521c3bb8d4d2458fe179d8cdb3a96988530",
+            "destRect": {
+              "x": 152.76386969320578,
+              "y": 158.76386969320578,
+              "width": 84.47226061358843,
+              "height": 84.47226061358843
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "active",
+            "moment": "late",
+            "progress": 0.8404255319148937,
+            "sha256": "b19a6c10a0fd21e7e1422a1f1571b590b95eda346304ff3e2828447c6c732de9",
+            "destRect": {
+              "x": 153.75728303004155,
+              "y": 159.75728303004155,
+              "width": 82.48543393991687,
+              "height": 82.48543393991687
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "early",
+            "progress": 0.08,
+            "sha256": "7ca1d4fdd7c2fdd0e31281561371930e757a59adc399f4a250c3140fe2c9d1df",
+            "destRect": {
+              "x": 154.7568,
+              "y": 160.7568,
+              "width": 80.4864,
+              "height": 80.4864
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "mid",
+            "progress": 0.48,
+            "sha256": "65062a629f8a3317e7c008d3ee7911785572efe9321880e158b09ef7cd5d6a9c",
+            "destRect": {
+              "x": 158.3408,
+              "y": 164.3408,
+              "width": 73.3184,
+              "height": 73.3184
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          },
+          {
+            "phase": "resolve",
+            "moment": "late",
+            "progress": 0.84,
+            "sha256": "5b82401606c94692991243d7c066ca8199e72df529628d24958096d01591994c",
+            "destRect": {
+              "x": 161.5664,
+              "y": 167.5664,
+              "width": 66.8672,
+              "height": 66.8672
+            },
+            "baseSide": 64,
+            "footprintsLanded": null
+          }
+        ]
+      }
+    ],
+    "composite": {
+      "file": "canvas-lab-hint-choreography-1440x900.png",
+      "bytes": 1094328,
+      "sha256": "6156fb56a1eeadcf09cdf3aa99c8fefa5f3644ca37e48ab162b2da777eaba779",
+      "width": 1440,
+      "height": 9132,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "pu-tong",
+        "dou-hao-wei",
+        "tuan-yi-zai"
+      ],
+      "moments": [
+        "casting/active/resolve × early/mid/late",
+        "reduced static"
+      ],
+      "header": {
+        "label": "棋盘提示三宠联动大预览 · 默认布局 1440×900 · 默认滚动位置（大舞台 + 三宠切换工具栏 + 相位 + 适应窗口）",
+        "cssWidth": 1440,
+        "cssHeight": 900,
+        "rows": 2,
+        "composition": "首部 2 行为真实 Page.captureScreenshot 整面板 viewport（默认布局证据）"
+      },
+      "composition": "真实 Page.captureScreenshot 舞台 crop 多时刻经 Chrome Canvas 3列合成"
+    },
+    "layout": {
+      "stageMin": {
+        "width": 280,
+        "height": 600
+      },
+      "measured": {
+        "width": 286,
+        "height": 618
+      },
+      "fitted": {
+        "width": 236,
+        "height": 510
+      },
+      "switcherInview": true,
+      "phaseInview": true,
+      "paramsBelowStage": true,
+      "paramsCollapsible": true,
+      "fitToggle": true,
+      "zoomRouted": true
+    },
+    "controlsRouted": true,
+    "keyboardRoving": true,
+    "tabLifecycle": true
+  },
+  "directionLabChoice": {
+    "level": 6,
+    "pathCount": 3,
+    "trueChoice": {
+      "outcome": "match",
+      "resourceImpact": {
+        "energyDelta": 0,
+        "moveDelta": 0
+      }
+    },
+    "falseChoice": {
+      "outcome": "mismatch",
+      "resourceImpact": {
+        "energyDelta": 0,
+        "moveDelta": 0
+      }
+    },
+    "timerNotPaused": true,
+    "notForcedToChoose": true,
+    "storageWrites": 0,
+    "inPageDeterminism": true,
+    "revealAfterPerformance": true,
+    "trueEndpointIsPartner": true,
+    "composite": {
+      "file": "canvas-lab-direction-prototype-1440x900.png",
+      "bytes": 1426960,
+      "sha256": "f2924bf1aafe07be2077d6e86c639614cfba628674151c9bccfb45b67897c469",
+      "width": 1440,
+      "height": 4710,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "L6 真假足迹 · 罗盘蓄力（performing）· 三条路径待展开 · 计时不暂停",
+        "路径逐格展开 · 真实指针点中脚印格=追踪（逗号尾尾迹回应沿选中足迹）",
+        "演完揭示 · 真路径 fp-0 高亮（其余压暗）· 揭示后才可分辨真假",
+        "真实选择真路径 · 第二张卡=同伴 → 普通配对成功（额外能量/步数 0/0）",
+        "真实选择假路径 · 第二张卡=假路径终点 → 普通失配真实盖回（额外能量/步数 0/0）"
+      ],
+      "composition": "真假足迹原型：真实 Page.captureScreenshot 整面板 viewport 经 Chrome Canvas 纵向合成"
+    },
+    "labOnly": true,
+    "productionWriteback": false
+  },
+  "flip": {
+    "durationMs": 520,
+    "clock": "源码级 frameForState 帧时钟 frameNow（win.performance.now，与 RAF 同钟）；生成层零字符串补丁",
+    "firstFlip": {
+      "cardId": "card-14",
+      "samples": 33,
+      "quarter": {
+        "progress": 0.251,
+        "face": "back",
+        "scaleX": 0.98,
+        "meanLum": 84.5
+      },
+      "threeQuarter": {
+        "progress": 0.764,
+        "face": "front",
+        "scaleX": 0.986,
+        "meanLum": 221.2
+      },
+      "scaleXRange": [
+        0.068,
+        1
+      ],
+      "settledMeanLum": 223.7,
+      "isFlipped": true
+    },
+    "coverBack": {
+      "cardId": "card-14",
+      "samples": 34,
+      "quarter": {
+        "progress": 0.256,
+        "face": "front",
+        "meanLum": 217.4
+      },
+      "threeQuarter": {
+        "progress": 0.737,
+        "face": "back",
+        "meanLum": 77.5
+      },
+      "scaleXMin": 0.116,
+      "settledMeanLum": 75.4,
+      "isFlipped": false
+    },
+    "reducedMotion": {
+      "cardId": "card-6",
+      "poseSamples": 0,
+      "renderedFramesDelta": 1
+    },
+    "frozenScreenshot": {
+      "file": null,
+      "pose": {
+        "progress": 0.564,
+        "scaleX": 0.504,
+        "face": "front",
+        "faceUp": true
+      }
+    }
+  },
+  "tabs": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "defaultMode": "free",
+    "defaultTab": "game",
+    "tabs": [
+      {
+        "id": "tab-game",
+        "selected": "true",
+        "controls": "panel-game",
+        "tabIndex": 0
+      },
+      {
+        "id": "tab-details",
+        "selected": "false",
+        "controls": "panel-details",
+        "tabIndex": -1
+      },
+      {
+        "id": "tab-background",
+        "selected": "false",
+        "controls": "panel-background",
+        "tabIndex": -1
+      }
+    ],
+    "canvasRatio": 0.4620968830117393,
+    "detail": {
+      "domain": "pet-rig",
+      "ready": true,
+      "error": null,
+      "timeMs": 458.3000000000001,
+      "durationMs": 2400,
+      "playing": true,
+      "speed": 0.5,
+      "zoom": 1,
+      "pendingRaf": 1,
+      "phase": "idle",
+      "reducedMotion": false,
+      "serial": 7
+    },
+    "scenes": {
+      "ids": [
+        "floating-island",
+        "mint-forest",
+        "starry-camp"
+      ],
+      "signatures": [
+        {
+          "id": "floating-island",
+          "signature": 1176039
+        },
+        {
+          "id": "mint-forest",
+          "signature": 1149237
+        },
+        {
+          "id": "starry-camp",
+          "signature": 914550
+        }
+      ],
+      "ambientRaf": 3,
+      "hiddenRaf": 0,
+      "reducedMotionPixelsEqual": [
+        true,
+        true,
+        true
+      ],
+      "safeAreaToggle": true,
+      "stateRestored": true
+    },
+    "composite": {
+      "file": null,
+      "panels": [
+        "game",
+        "details",
+        "background"
+      ],
+      "auditedLive": true
+    }
+  },
+  "pc": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "defaultMode": "free",
+    "defaultTab": "game",
+    "tabs": [
+      {
+        "id": "tab-game",
+        "selected": "true",
+        "controls": "panel-game",
+        "tabIndex": 0
+      },
+      {
+        "id": "tab-details",
+        "selected": "false",
+        "controls": "panel-details",
+        "tabIndex": -1
+      },
+      {
+        "id": "tab-background",
+        "selected": "false",
+        "controls": "panel-background",
+        "tabIndex": -1
+      }
+    ],
+    "canvasRatio": 0.4620968830117393,
+    "detail": {
+      "domain": "pet-rig",
+      "ready": true,
+      "error": null,
+      "timeMs": 458.3000000000001,
+      "durationMs": 2400,
+      "playing": true,
+      "speed": 0.5,
+      "zoom": 1,
+      "pendingRaf": 1,
+      "phase": "idle",
+      "reducedMotion": false,
+      "serial": 7
+    },
+    "scenes": {
+      "ids": [
+        "floating-island",
+        "mint-forest",
+        "starry-camp"
+      ],
+      "signatures": [
+        {
+          "id": "floating-island",
+          "signature": 1176039
+        },
+        {
+          "id": "mint-forest",
+          "signature": 1149237
+        },
+        {
+          "id": "starry-camp",
+          "signature": 914550
+        }
+      ],
+      "ambientRaf": 3,
+      "hiddenRaf": 0,
+      "reducedMotionPixelsEqual": [
+        true,
+        true,
+        true
+      ],
+      "safeAreaToggle": true,
+      "stateRestored": true
+    },
+    "composite": {
+      "file": null,
+      "panels": [
+        "game",
+        "details",
+        "background"
+      ],
+      "auditedLive": true
+    }
+  },
+  "resonance": {
+    "cardId": "card-0",
+    "timeScale": 0.5,
+    "energyBeforeSkill": 1,
+    "energyAfterUse": 0,
+    "effectKind": "direction",
+    "phases": [
+      "casting",
+      "active",
+      "resolve"
+    ],
+    "activeScreenshot": null,
+    "resolveTimeScale": 0.5,
+    "resolveRigPhase": "resolve",
+    "resolveEffectRetained": "direction",
+    "flip": {
+      "samples": 64,
+      "wallDurationMs": 1038.2,
+      "scaledDurationMs": 518.8,
+      "earlyFace": "back",
+      "lateFace": "front",
+      "minScaleX": 0.009
+    },
+    "resolved": true
+  },
+  "replay": {
+    "recording": {
+      "schema": "memory-match.canvas-lab.replay.v1",
+      "seed": 20261121,
+      "level": 1,
+      "pet": null,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dpr": 2,
+      "timeScale": 1,
+      "events": [
+        {
+          "at": 2100,
+          "type": "tapCard",
+          "cardId": "card-0"
+        },
+        {
+          "at": 2200,
+          "type": "tapCard",
+          "cardId": "card-1"
+        },
+        {
+          "at": 3000,
+          "type": "tapCard",
+          "cardId": "card-3"
+        },
+        {
+          "at": 3100,
+          "type": "tapCard",
+          "cardId": "card-2"
+        }
+      ]
+    },
+    "source": "真实指针 L1 配对序列录制为 tapCard 意图；ReplayRunner 两次全新时钟/存档",
+    "seed": 20261121,
+    "events": 4,
+    "frames": 187,
+    "fingerprintRun1": "fnv1a32:c7234b58",
+    "fingerprintRun2": "fnv1a32:c7234b58",
+    "checkpoints": 4,
+    "identical": true,
+    "status": "won"
+  },
+  "assets": {
+    "summary": {
+      "schema": "memory-match.canvas-lab.asset-preview.v1",
+      "domains": [
+        "pet-rig",
+        "cards",
+        "hints",
+        "background"
+      ],
+      "assets": 36,
+      "reusedSources": 23,
+      "ids": 162,
+      "verifiedFiles": 90
+    },
+    "reducedSynchronized": true,
+    "detailTabs": [
+      "pet-rig",
+      "cards",
+      "hints"
+    ],
+    "sceneTab": "background"
+  },
+  "slowFlipDemo": {
+    "defaultMode": "free",
+    "gestureOnly": true,
+    "systemReducedRespected": true,
+    "cardId": "card-0",
+    "timeScale": 0.5,
+    "samples": 48,
+    "banner": {
+      "before": "动画已关闭（减少动态）",
+      "after": "动画已开启 · 520ms"
+    },
+    "early": {
+      "progress": 0,
+      "face": "back",
+      "scaleX": 1
+    },
+    "late": {
+      "progress": 0.529,
+      "face": "front",
+      "scaleX": 0.258
+    },
+    "isFlipped": true
+  },
+  "lifecycle": {
+    "backgroundCancelled": true,
+    "foregroundReconciled": true,
+    "restartNoOldRaf": true
+  },
+  "failures": {
+    "moves": {
+      "status": "lost",
+      "failureReason": "moves",
+      "moves": 6
+    },
+    "time": {
+      "status": "lost",
+      "failureReason": "time",
+      "virtualAdvanceMs": 31000
+    }
+  },
+  "responsive": {
+    "presets": [
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "dpr": 1,
+        "width": 390,
+        "height": 844,
+        "cardPreviewWidth": 920,
+        "cardPreviewDpr": 1
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "dpr": 2,
+        "width": 780,
+        "height": 1688,
+        "cardPreviewWidth": 1840,
+        "cardPreviewDpr": 2
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "dpr": 3,
+        "width": 1170,
+        "height": 2532,
+        "cardPreviewWidth": 2760,
+        "cardPreviewDpr": 3
+      },
+      {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "dpr": 2,
+        "horizontalOverflow": false
+      }
+    ],
+    "systemReducedMotion": true
+  },
+  "audio": {
+    "playback": {
+      "bgm-floating-morning": {
+        "id": "bgm-floating-morning",
+        "playCalls": 35,
+        "playRejected": 0,
+        "playInterrupted": 1,
+        "timeupdates": 471,
+        "ended": 0,
+        "errors": 0,
+        "maxCurrentTime": 8.986527,
+        "readyStateMax": 4,
+        "duration": 24,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "ui-tap": {
+        "id": "ui-tap",
+        "playCalls": 20,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 18,
+        "ended": 14,
+        "errors": 0,
+        "maxCurrentTime": 0.14,
+        "readyStateMax": 4,
+        "duration": 0.14,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "card-flip": {
+        "id": "card-flip",
+        "playCalls": 32,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 75,
+        "ended": 23,
+        "errors": 0,
+        "maxCurrentTime": 0.341723,
+        "readyStateMax": 4,
+        "duration": 0.341723,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "match": {
+        "id": "match",
+        "playCalls": 5,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 9,
+        "ended": 0,
+        "errors": 0,
+        "maxCurrentTime": 0.248265,
+        "readyStateMax": 4,
+        "duration": 0.78,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "mismatch": {
+        "id": "mismatch",
+        "playCalls": 8,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 29,
+        "ended": 7,
+        "errors": 0,
+        "maxCurrentTime": 0.58,
+        "readyStateMax": 4,
+        "duration": 0.58,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "win": {
+        "id": "win",
+        "playCalls": 2,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 5,
+        "ended": 0,
+        "errors": 0,
+        "maxCurrentTime": 0.24522,
+        "readyStateMax": 4,
+        "duration": 2.1,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "redeem": {
+        "id": "redeem",
+        "playCalls": 1,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 1,
+        "ended": 0,
+        "errors": 0,
+        "maxCurrentTime": 0.190086,
+        "readyStateMax": 4,
+        "duration": 2.450023,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "putong-cast": {
+        "id": "putong-cast",
+        "playCalls": 3,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 12,
+        "ended": 2,
+        "errors": 0,
+        "maxCurrentTime": 0.82,
+        "readyStateMax": 4,
+        "duration": 0.82,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "putong-active": {
+        "id": "putong-active",
+        "playCalls": 3,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 13,
+        "ended": 1,
+        "errors": 0,
+        "maxCurrentTime": 1.550023,
+        "readyStateMax": 4,
+        "duration": 1.550023,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "douhaowei-cast": {
+        "id": "douhaowei-cast",
+        "playCalls": 8,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 31,
+        "ended": 6,
+        "errors": 0,
+        "maxCurrentTime": 0.76,
+        "readyStateMax": 4,
+        "duration": 0.76,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "douhaowei-active": {
+        "id": "douhaowei-active",
+        "playCalls": 8,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 44,
+        "ended": 3,
+        "errors": 0,
+        "maxCurrentTime": 1.649977,
+        "readyStateMax": 4,
+        "duration": 1.649977,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "tuanyizai-cast": {
+        "id": "tuanyizai-cast",
+        "playCalls": 2,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 9,
+        "ended": 2,
+        "errors": 0,
+        "maxCurrentTime": 0.9,
+        "readyStateMax": 4,
+        "duration": 0.9,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      },
+      "tuanyizai-active": {
+        "id": "tuanyizai-active",
+        "playCalls": 2,
+        "playRejected": 0,
+        "playInterrupted": 0,
+        "timeupdates": 12,
+        "ended": 1,
+        "errors": 0,
+        "maxCurrentTime": 1.849977,
+        "readyStateMax": 4,
+        "duration": 1.849977,
+        "userGestureAtPlay": true,
+        "srcEmbedded": true
+      }
+    },
+    "decode": [
+      {
+        "id": "bgm-floating-morning",
+        "duration": 24,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 51.40000009536743
+      },
+      {
+        "id": "ui-tap",
+        "duration": 0.14,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 0.9000000953674316
+      },
+      {
+        "id": "card-flip",
+        "duration": 0.34170833333333334,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 1.100000023841858
+      },
+      {
+        "id": "match",
+        "duration": 0.78,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 2.600000023841858
+      },
+      {
+        "id": "mismatch",
+        "duration": 0.58,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 1.2999999523162842
+      },
+      {
+        "id": "win",
+        "duration": 2.1,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 4.299999952316284
+      },
+      {
+        "id": "redeem",
+        "duration": 2.4500208333333333,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 5.5
+      },
+      {
+        "id": "putong-cast",
+        "duration": 0.82,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 1.7999999523162842
+      },
+      {
+        "id": "putong-active",
+        "duration": 1.5500208333333334,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 3.899999976158142
+      },
+      {
+        "id": "douhaowei-cast",
+        "duration": 0.76,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 1.8000000715255737
+      },
+      {
+        "id": "douhaowei-active",
+        "duration": 1.6499583333333334,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 3.3000000715255737
+      },
+      {
+        "id": "tuanyizai-cast",
+        "duration": 0.9,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 2.5
+      },
+      {
+        "id": "tuanyizai-active",
+        "duration": 1.8499583333333334,
+        "channels": 1,
+        "sampleRate": 48000,
+        "decodeMs": 3.6999999284744263
+      }
+    ],
+    "claimScope": "证明 13 条生产 MP3 播放/前进/解码技术有效，不冒充人工听感验收"
+  },
+  "performance": {
+    "samples": 2227,
+    "p95Ms": 1,
+    "maxMs": 31.300000071525574,
+    "thresholds": {
+      "minimumSamples": 30,
+      "p95Ms": 16.7,
+      "maxMs": 50
+    }
+  },
+  "network": {
+    "external": 0,
+    "requests": 388,
+    "lifecycleDocumentAborts": 8
+  },
+  "resourceFailures": [],
+  "pageExceptions": [],
+  "lifecycleDocumentAborts": [
+    {
+      "requestId": "D8A017BEEB02767F6E2CE4D64E96B95C",
+      "timestamp": 543382.691639,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "4C64A531C31B5B7E43BF62EB0B2BFFC5",
+      "timestamp": 543408.3653,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "BE47F5480C0F7D5BF5A6AC1ADE5E336D",
+      "timestamp": 543408.56357,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "08FE8EC7F1BD41FFB3AD298384E2CCCD",
+      "timestamp": 543409.084456,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "C5C353FE19A223856EA511338E4E2C5D",
+      "timestamp": 543409.29603,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "7BE2E6914B8215DE1BE2DC6EA5428AC2",
+      "timestamp": 543409.999142,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "39A5DAE01FD057FD5AC48D1B8120AA5F",
+      "timestamp": 543410.272341,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    },
+    {
+      "requestId": "56E509B72134050CF949D4F25556784D",
+      "timestamp": 543411.291912,
+      "type": "Document",
+      "errorText": "net::ERR_ABORTED",
+      "canceled": true,
+      "url": null
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "canvas-lab-pet-rig-polish-1440x900.png",
+      "bytes": 1039700,
+      "sha256": "251aa98098d5947d147157b4e635569c6ef63b7af78cc79db58ebb624eba7b76",
+      "width": 1440,
+      "height": 4840,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "dou-hao-wei",
+        "tuan-yi-zai"
+      ],
+      "moments": [
+        "casting/active/resolve × early/mid/late",
+        "reduced static"
+      ],
+      "composition": "真实 Page.captureScreenshot 舞台 crop 多时刻经 Chrome Canvas 3列合成"
+    },
+    {
+      "file": "canvas-lab-card-choreography-1440x900.png",
+      "bytes": 1562717,
+      "sha256": "d84a1f55c794095b237c914e734d317a0865a44d4bc98a11c5b308b11d7b129e",
+      "width": 1440,
+      "height": 7248,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "pu-tong",
+        "dou-hao-wei",
+        "tuan-yi-zai"
+      ],
+      "moments": [
+        "casting/active/resolve × early/mid/late",
+        "reduced static"
+      ],
+      "composition": "真实 Page.captureScreenshot 舞台 crop 多时刻经 Chrome Canvas 3列合成"
+    },
+    {
+      "file": "canvas-lab-hint-choreography-1440x900.png",
+      "bytes": 1094328,
+      "sha256": "6156fb56a1eeadcf09cdf3aa99c8fefa5f3644ca37e48ab162b2da777eaba779",
+      "width": 1440,
+      "height": 9132,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "pu-tong",
+        "dou-hao-wei",
+        "tuan-yi-zai"
+      ],
+      "moments": [
+        "casting/active/resolve × early/mid/late",
+        "reduced static"
+      ],
+      "header": {
+        "label": "棋盘提示三宠联动大预览 · 默认布局 1440×900 · 默认滚动位置（大舞台 + 三宠切换工具栏 + 相位 + 适应窗口）",
+        "cssWidth": 1440,
+        "cssHeight": 900,
+        "rows": 2,
+        "composition": "首部 2 行为真实 Page.captureScreenshot 整面板 viewport（默认布局证据）"
+      },
+      "composition": "真实 Page.captureScreenshot 舞台 crop 多时刻经 Chrome Canvas 3列合成"
+    },
+    {
+      "file": "canvas-lab-direction-prototype-1440x900.png",
+      "bytes": 1426960,
+      "sha256": "f2924bf1aafe07be2077d6e86c639614cfba628674151c9bccfb45b67897c469",
+      "width": 1440,
+      "height": 4710,
+      "cssWidth": 1440,
+      "cssHeight": 900,
+      "dpr": 1,
+      "captureScale": 1,
+      "panels": [
+        "L6 真假足迹 · 罗盘蓄力（performing）· 三条路径待展开 · 计时不暂停",
+        "路径逐格展开 · 真实指针点中脚印格=追踪（逗号尾尾迹回应沿选中足迹）",
+        "演完揭示 · 真路径 fp-0 高亮（其余压暗）· 揭示后才可分辨真假",
+        "真实选择真路径 · 第二张卡=同伴 → 普通配对成功（额外能量/步数 0/0）",
+        "真实选择假路径 · 第二张卡=假路径终点 → 普通失配真实盖回（额外能量/步数 0/0）"
+      ],
+      "composition": "真假足迹原型：真实 Page.captureScreenshot 整面板 viewport 经 Chrome Canvas 纵向合成"
+    }
+  ],
+  "generatedAt": "2026-11-23T07:58:00.607Z"
+}

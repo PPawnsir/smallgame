@@ -1,0 +1,1912 @@
+{
+  "schema": "memory-match.lab-visual-review.baseline.v1",
+  "labOnly": true,
+  "productionWriteback": false,
+  "wechatAcceptance": {
+    "claimed": false,
+    "statement": "Chrome/CDP 证据仅为 Lab 参考，不代表微信开发者工具/Android/iOS 真机人工验收通过。"
+  },
+  "purpose": "第 5 张逐状态并排对拍的双尺寸 Canvas Lab 同状态视觉基准（带标签联系表）",
+  "seed": 20261121,
+  "run": {
+    "startedAt": "2026-11-24T04:32:19.085Z",
+    "finishedAt": "2026-11-24T04:34:49.481Z",
+    "chromeProduct": "Chrome/157.0.8103.51",
+    "httpServer": false,
+    "pointer": "Input.dispatchMouseEvent mousePressed/mouseReleased（真实指针）",
+    "screenshot": "Page.captureScreenshot（fromSurface）",
+    "pageExceptions": 0,
+    "nonFileRequests": 0
+  },
+  "source": {
+    "file": "../canvas-lab/index.html",
+    "bytes": 5621439,
+    "sha256": "9d34fc8bd96b81906c976735444a5b6e1377802694d19b810b44d915779413f0",
+    "matchesChromeAudit": true,
+    "chromeAuditSha256": "9d34fc8bd96b81906c976735444a5b6e1377802694d19b810b44d915779413f0",
+    "statement": "现有真实构建产物作为唯一基准源直接打开；本采集不重建、不写 design/canvas-lab。"
+  },
+  "reusedFrom": {
+    "build": "design/canvas-lab/index.html（现有真实构建产物，唯一基准源）",
+    "chrome": "design/canvas-lab/chrome-audit.mjs findChrome（真实 Chrome/CDP 同款启动纪律）",
+    "stateOperations": "Input.dispatchMouseEvent 真实指针 + 原生控件 change/click（同 chrome-audit 局面操作纪律）",
+    "composite": "Page.captureScreenshot + 页内 Chrome Canvas 纵向带标签合成（同 chrome-audit 合成纪律）",
+    "timeScale": "0.25×（set-time-scale）仅为 casting/active/resolve 相位截图留窗，采集后恢复 1×"
+  },
+  "referenceEvidence": {
+    "statement": "唯一基准：design/canvas-lab/index.html + 五组既有证据图（overview 组含双尺寸总览）",
+    "groups": [
+      {
+        "id": "overview",
+        "images": [
+          {
+            "file": "../canvas-lab/canvas-lab-390x844.png",
+            "bytes": 24201,
+            "sha256": "505db3bbbaf89f24d5bdc18e1f96c4a9e6fc2d8d15d52bb96a916f03d77b09a0",
+            "width": 390,
+            "height": 844
+          },
+          {
+            "file": "../canvas-lab/canvas-lab-320x568.png",
+            "bytes": 22404,
+            "sha256": "25535c1079577466afa0919e67cdd9650a2ed3e86635e630ff6fd8a62f4d253e",
+            "width": 320,
+            "height": 568
+          }
+        ]
+      },
+      {
+        "id": "flip",
+        "images": [
+          {
+            "file": "../canvas-lab/canvas-lab-flip-390x844.png",
+            "bytes": 29114,
+            "sha256": "c9358afdd213bd43aea0542fa33e3db24345a09c720e1c125b900082fedf4ab3",
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "id": "camp",
+        "images": [
+          {
+            "file": "../canvas-lab/canvas-lab-camp-390x844.png",
+            "bytes": 59841,
+            "sha256": "c6138c707faeeff4611f016a33e01f3022c69e5a6f824d688fce5c62a6f8c981",
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "id": "replay",
+        "images": [
+          {
+            "file": "../canvas-lab/canvas-lab-replay-390x844.png",
+            "bytes": 101342,
+            "sha256": "c07e8bd0fe3c02aa56e752ca18646b5469d7ef4809b037a8346b3833f1073ce3",
+            "width": 390,
+            "height": 844
+          }
+        ]
+      },
+      {
+        "id": "assets",
+        "images": [
+          {
+            "file": "../canvas-lab/canvas-lab-assets-390x844.png",
+            "bytes": 110029,
+            "sha256": "1a2440f5788a87d8a585ab854d3345726d2c24c4adcb02a207cc5a123ab322e3",
+            "width": 390,
+            "height": 844
+          }
+        ]
+      }
+    ]
+  },
+  "sheets": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 2
+      },
+      "file": "lab-baseline-390x844.png",
+      "bytes": 2498188,
+      "sha256": "eda46626cd7a98b87955324f9f0f009d8fc7a1dc9462a2314923a30b31a1a7a2",
+      "width": 390,
+      "height": 18670,
+      "composition": "本轮真实 Page.captureScreenshot 逐状态 viewport 经页内 Chrome Canvas 纵向带标签合成",
+      "rows": [
+        {
+          "id": "preview",
+          "label": "预览倒计时 · L1",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "preview",
+          "timestamp": "2026-11-24T04:32:22.623Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "preview",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 66310,
+            "sha256": "6b5f1aba811a75c3ce7314cbceac760459f2bb5f1de9553b5850ebcf2d9bec2a"
+          }
+        },
+        {
+          "id": "scene-l1-floating-island",
+          "label": "L1 · 浮岛晨光",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "scene",
+          "timestamp": "2026-11-24T04:32:24.671Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 50337,
+            "sha256": "34e422ccb0688e5452e8a0aa9fc8248075d8931532d040f0ac73021fafc5a430"
+          }
+        },
+        {
+          "id": "first-flip",
+          "label": "首翻一张 · L1",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "first-flip",
+          "cardId": "card-0",
+          "timestamp": "2026-11-24T04:32:25.519Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 52888,
+            "sha256": "244fad719f5d32cda4adfc8cc41a3df0307de4f4034dea07db3804178c0ec912"
+          }
+        },
+        {
+          "id": "scene-l4-mint-forest",
+          "label": "L4 · 薄荷林地",
+          "seed": 20261121,
+          "level": 4,
+          "pet": null,
+          "phase": "scene",
+          "timestamp": "2026-11-24T04:32:30.803Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 4,
+            "scene": "mint-forest",
+            "pet": "pu-tong",
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 67162,
+            "sha256": "bf903687490c5ccb696b9146832c779270b4b38688dded38155c89d6b81c6406"
+          }
+        },
+        {
+          "id": "scene-l7-starry-camp",
+          "label": "L7 · 星夜营地",
+          "seed": 20261121,
+          "level": 7,
+          "pet": null,
+          "phase": "scene",
+          "timestamp": "2026-11-24T04:32:36.410Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 7,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 58608,
+            "sha256": "d4cb388a5bf5a83fb14a8ec7adffbc65e6929c16a5da9e688345bb5a8d8f8aa6"
+          }
+        },
+        {
+          "id": "pu-tong-casting",
+          "label": "蒲瞳 casting",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "pu-tong",
+          "phase": "casting",
+          "timestamp": "2026-11-24T04:32:46.055Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "casting",
+            "petRigPhase": "casting",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 66147,
+            "sha256": "cdaa78f7f6b2b9cd09dc5767d36ae4ac24637afed8e399ab757c48dbba70cf76"
+          }
+        },
+        {
+          "id": "pu-tong-active",
+          "label": "蒲瞳 active",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "pu-tong",
+          "phase": "active",
+          "timestamp": "2026-11-24T04:32:48.445Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 68375,
+            "sha256": "4d8c8a91a057ccf4a351894e388c2ae4a3ab67f6d52472538726da424eef128b"
+          }
+        },
+        {
+          "id": "pu-tong-resolve",
+          "label": "蒲瞳 resolve",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "pu-tong",
+          "phase": "resolve",
+          "timestamp": "2026-11-24T04:32:52.129Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 68990,
+            "sha256": "4fdc469f1307bb72b2690c8fdc6bd0d862b2a99b3826219b83ff413556e44809"
+          }
+        },
+        {
+          "id": "dou-hao-wei-casting",
+          "label": "逗号尾 casting",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "casting",
+          "timestamp": "2026-11-24T04:33:01.542Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "casting",
+            "petRigPhase": "casting",
+            "directionLab": {
+              "active": true,
+              "revealed": false,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 69848,
+            "sha256": "f1b0c5c4eaaeac275a799cb749593d549d4b18aa8a902f9f13be6d293c441915"
+          }
+        },
+        {
+          "id": "dou-hao-wei-active",
+          "label": "逗号尾 active",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "active",
+          "timestamp": "2026-11-24T04:33:03.955Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": true,
+              "revealed": false,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 71967,
+            "sha256": "6621f3e93a3ebd5b72387599113f3aea8abe15f736289d0cf09332efefc34e6d"
+          }
+        },
+        {
+          "id": "footprints-before-reveal",
+          "label": "真假足迹 · 揭示前",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "performing",
+          "timestamp": "2026-11-24T04:33:04.338Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": true,
+              "revealed": false,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 72067,
+            "sha256": "cacb216a3c55bb7a79a8c1baa273f040f4578c34abeeec12af50ccf49343f60a"
+          }
+        },
+        {
+          "id": "dou-hao-wei-resolve",
+          "label": "逗号尾 resolve",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "resolve",
+          "timestamp": "2026-11-24T04:33:07.668Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": true,
+              "revealed": true,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 70038,
+            "sha256": "a4b85b68eda9c5960944c2e668b49dce71b42711d642c6e27498d0e9b1e278f9"
+          }
+        },
+        {
+          "id": "footprints-after-reveal",
+          "label": "真假足迹 · 揭示后",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "revealed",
+          "timestamp": "2026-11-24T04:33:07.996Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": true,
+              "revealed": true,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 69845,
+            "sha256": "eed6c866bf7936c2e32a3cecbb4c7a14c9b44bbcb0317c66a2fa3a6bfa36437d"
+          }
+        },
+        {
+          "id": "tuan-yi-zai-casting",
+          "label": "团翼仔 casting",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "tuan-yi-zai",
+          "phase": "casting",
+          "timestamp": "2026-11-24T04:33:17.444Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "tuan-yi-zai",
+            "skillPhase": "casting",
+            "petRigPhase": "casting",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 76785,
+            "sha256": "5b989d3da67f46902f233ba7ee1a221cc0350325dc370e236135135a96442d22"
+          }
+        },
+        {
+          "id": "tuan-yi-zai-active",
+          "label": "团翼仔 active",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "tuan-yi-zai",
+          "phase": "active",
+          "timestamp": "2026-11-24T04:33:19.883Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "tuan-yi-zai",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 77782,
+            "sha256": "d7c11fc7279fae1837534d7d975a426e5d3f9d47c6315fb2f48e20c3cd5b55ee"
+          }
+        },
+        {
+          "id": "tuan-yi-zai-resolve",
+          "label": "团翼仔 resolve",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "tuan-yi-zai",
+          "phase": "resolve",
+          "timestamp": "2026-11-24T04:33:23.485Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "tuan-yi-zai",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 73414,
+            "sha256": "ea092227e20f2fb178fc4e12a6f66007e9c50f29b24c09bea2842fd406d01c42"
+          }
+        },
+        {
+          "id": "collection",
+          "label": "宠物图鉴弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "collection",
+          "timestamp": "2026-11-24T04:33:26.305Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": true,
+            "petCollectionMode": "readonly",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 62998,
+            "sha256": "665d32ff92bbb233e6249c611737898b191dd8ab3f8becfb787edbb89624b1cd"
+          }
+        },
+        {
+          "id": "level-select",
+          "label": "选关弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "level-select",
+          "timestamp": "2026-11-24T04:33:26.729Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": true
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 52361,
+            "sha256": "f25c00744302cb401e21aedf7b4c09c74a8cccf3b83c216271e3f50079e9db5b"
+          }
+        },
+        {
+          "id": "win",
+          "label": "胜利结算弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "won",
+          "timestamp": "2026-11-24T04:33:27.768Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "won",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 4,
+            "moves": 2,
+            "showResult": true,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 59591,
+            "sha256": "0b36c203cca13a90da6fb40f8e7c1a4b1d6d7dc626ffb6937ffc64f3fd3a3236"
+          }
+        },
+        {
+          "id": "camp",
+          "label": "营地兑换弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "camp",
+          "timestamp": "2026-11-24T04:33:28.150Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "won",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 4,
+            "moves": 2,
+            "showResult": false,
+            "showPetCollection": true,
+            "petCollectionMode": "camp",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 65079,
+            "sha256": "e3fbe578a5ac042ac014e5181f2f57c87603f5aa95a6db5ecd81759591ceb002"
+          }
+        },
+        {
+          "id": "lose",
+          "label": "失败结算弹层 · moves",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "lost",
+          "timestamp": "2026-11-24T04:33:36.204Z",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "lost",
+            "failureReason": "moves",
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 2,
+            "matchedCount": 0,
+            "moves": 6,
+            "showResult": true,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 390,
+            "height": 844,
+            "bytes": 57965,
+            "sha256": "a28b8c975004c46b9be2ae1b85e7dd4d9885a4483845b93090067e4d515c4bf0"
+          }
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "dpr": 2
+      },
+      "file": "lab-baseline-320x568.png",
+      "bytes": 1545070,
+      "sha256": "7196492b502894f1c9f3c65c931149af9015c66b7ed19f161ce54bb2f1c139f8",
+      "width": 320,
+      "height": 12874,
+      "composition": "本轮真实 Page.captureScreenshot 逐状态 viewport 经页内 Chrome Canvas 纵向带标签合成",
+      "rows": [
+        {
+          "id": "preview",
+          "label": "预览倒计时 · L1",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "preview",
+          "timestamp": "2026-11-24T04:33:37.640Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "preview",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 46938,
+            "sha256": "989825df0c27cb25dde56bc1f71cd1a59fa5c5ed1d74e3a0ced204fad32afc73"
+          }
+        },
+        {
+          "id": "scene-l1-floating-island",
+          "label": "L1 · 浮岛晨光",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "scene",
+          "timestamp": "2026-11-24T04:33:39.660Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 44276,
+            "sha256": "c34c24bc10144842650246c745dc732e37ca597ffcbd8e745ee3be189999b98b"
+          }
+        },
+        {
+          "id": "first-flip",
+          "label": "首翻一张 · L1",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "first-flip",
+          "cardId": "card-0",
+          "timestamp": "2026-11-24T04:33:40.405Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 40387,
+            "sha256": "884266fbe486506ac16b7c138297b4f2ffbdb9ff4d1f58c6727f703e18112a96"
+          }
+        },
+        {
+          "id": "scene-l4-mint-forest",
+          "label": "L4 · 薄荷林地",
+          "seed": 20261121,
+          "level": 4,
+          "pet": null,
+          "phase": "scene",
+          "timestamp": "2026-11-24T04:33:45.516Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 4,
+            "scene": "mint-forest",
+            "pet": "pu-tong",
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 52065,
+            "sha256": "b165233ca7664c5af874af2d02543ad13fd5be80f5b8fffee3754f8c2c3eff44"
+          }
+        },
+        {
+          "id": "scene-l7-starry-camp",
+          "label": "L7 · 星夜营地",
+          "seed": 20261121,
+          "level": 7,
+          "pet": null,
+          "phase": "scene",
+          "timestamp": "2026-11-24T04:33:50.947Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 7,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 34927,
+            "sha256": "3420807592b82f15bf9f5d8f6e63f3822a6a32641ae38a790e71b253218fae0d"
+          }
+        },
+        {
+          "id": "pu-tong-casting",
+          "label": "蒲瞳 casting",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "pu-tong",
+          "phase": "casting",
+          "timestamp": "2026-11-24T04:34:00.276Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "casting",
+            "petRigPhase": "casting",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 36163,
+            "sha256": "c415815ca7d73e9392ce962ae3db06c6a8214f4b26690aa5c564d672d65136b7"
+          }
+        },
+        {
+          "id": "pu-tong-active",
+          "label": "蒲瞳 active",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "pu-tong",
+          "phase": "active",
+          "timestamp": "2026-11-24T04:34:02.702Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 37755,
+            "sha256": "8924721d0fa2e60d31257b213225d5f2878afab9794a4378d5e2d727116bd5c0"
+          }
+        },
+        {
+          "id": "pu-tong-resolve",
+          "label": "蒲瞳 resolve",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "pu-tong",
+          "phase": "resolve",
+          "timestamp": "2026-11-24T04:34:06.388Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "pu-tong",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 38127,
+            "sha256": "204bfa78f8f55e49eca588ec0a1672fb12b6273f929625e8da3872976d5f4db7"
+          }
+        },
+        {
+          "id": "dou-hao-wei-casting",
+          "label": "逗号尾 casting",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "casting",
+          "timestamp": "2026-11-24T04:34:15.596Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "casting",
+            "petRigPhase": "casting",
+            "directionLab": {
+              "active": true,
+              "revealed": false,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 38585,
+            "sha256": "94fbf8a535bb52d631467ff66fe01525b9256faa2a6a090c2e758adc46d14bcd"
+          }
+        },
+        {
+          "id": "dou-hao-wei-active",
+          "label": "逗号尾 active",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "active",
+          "timestamp": "2026-11-24T04:34:18.003Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": true,
+              "revealed": false,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 40238,
+            "sha256": "d8d96391d4e45ed2d616284df7ff2e1fe86da8c77532ec3fe657b92648364850"
+          }
+        },
+        {
+          "id": "footprints-before-reveal",
+          "label": "真假足迹 · 揭示前",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "performing",
+          "timestamp": "2026-11-24T04:34:18.288Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": true,
+              "revealed": false,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 40479,
+            "sha256": "0c12b6040a1fd50c8aa3f444ea01b7343d0b3f79d5586d317e64cf590542dbb8"
+          }
+        },
+        {
+          "id": "dou-hao-wei-resolve",
+          "label": "逗号尾 resolve",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "resolve",
+          "timestamp": "2026-11-24T04:34:21.677Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": true,
+              "revealed": true,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 40209,
+            "sha256": "c4814d2700259989574417768551ae56ca90556079664a9c4d8e54267c12ab37"
+          }
+        },
+        {
+          "id": "footprints-after-reveal",
+          "label": "真假足迹 · 揭示后",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "dou-hao-wei",
+          "phase": "revealed",
+          "timestamp": "2026-11-24T04:34:21.959Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "dou-hao-wei",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": true,
+              "revealed": true,
+              "pathCount": 3
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 40209,
+            "sha256": "c4814d2700259989574417768551ae56ca90556079664a9c4d8e54267c12ab37"
+          }
+        },
+        {
+          "id": "tuan-yi-zai-casting",
+          "label": "团翼仔 casting",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "tuan-yi-zai",
+          "phase": "casting",
+          "timestamp": "2026-11-24T04:34:31.143Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "tuan-yi-zai",
+            "skillPhase": "casting",
+            "petRigPhase": "casting",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 42849,
+            "sha256": "641122d547cc3ab5d17815182db3e3331e47a980cb82cd7fe60e8b0f2f19d58a"
+          }
+        },
+        {
+          "id": "tuan-yi-zai-active",
+          "label": "团翼仔 active",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "tuan-yi-zai",
+          "phase": "active",
+          "timestamp": "2026-11-24T04:34:33.528Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "tuan-yi-zai",
+            "skillPhase": "active",
+            "petRigPhase": "active",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 43327,
+            "sha256": "bc72f9cdb37a4e4347d9be73a6bb091c9c788a2d8e637f9ca96d379531270c78"
+          }
+        },
+        {
+          "id": "tuan-yi-zai-resolve",
+          "label": "团翼仔 resolve",
+          "seed": 20261121,
+          "level": 6,
+          "pet": "tuan-yi-zai",
+          "phase": "resolve",
+          "timestamp": "2026-11-24T04:34:37.223Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "free",
+            "status": "playing",
+            "failureReason": null,
+            "level": 6,
+            "scene": "starry-camp",
+            "pet": "tuan-yi-zai",
+            "skillPhase": "idle",
+            "petRigPhase": "resolve",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 1,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 41959,
+            "sha256": "8da75e056893556c1ebd28363fd1a7b8ecaad32af4f2f5c6d73407c8829d87dc"
+          }
+        },
+        {
+          "id": "collection",
+          "label": "宠物图鉴弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "collection",
+          "timestamp": "2026-11-24T04:34:39.893Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": true,
+            "petCollectionMode": "readonly",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 44716,
+            "sha256": "8f1a73ab361bde2f18ddc64a153b2f4d57d14a97eacd5f1c7e36b7a8a81c711c"
+          }
+        },
+        {
+          "id": "level-select",
+          "label": "选关弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "level-select",
+          "timestamp": "2026-11-24T04:34:40.332Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "playing",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 0,
+            "moves": 0,
+            "showResult": false,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": true
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 37130,
+            "sha256": "c8fe83464ed0bbbcf20ee3a277509a25517453c0833db292855d3e1008ad49d7"
+          }
+        },
+        {
+          "id": "win",
+          "label": "胜利结算弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "won",
+          "timestamp": "2026-11-24T04:34:41.174Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "won",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 4,
+            "moves": 2,
+            "showResult": true,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 38637,
+            "sha256": "dae5fb1d1642badfddd529be6b24c4e767c1abcb307abc810390074cc8e0ae29"
+          }
+        },
+        {
+          "id": "camp",
+          "label": "营地兑换弹层",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "camp",
+          "timestamp": "2026-11-24T04:34:41.482Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "won",
+            "failureReason": null,
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 0,
+            "matchedCount": 4,
+            "moves": 2,
+            "showResult": false,
+            "showPetCollection": true,
+            "petCollectionMode": "camp",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 46166,
+            "sha256": "84493623634bd1e8ca184901f52c6c32be76c1d7413d91325bebad46dfd91150"
+          }
+        },
+        {
+          "id": "lose",
+          "label": "失败结算弹层 · moves",
+          "seed": 20261121,
+          "level": 1,
+          "pet": null,
+          "phase": "lost",
+          "timestamp": "2026-11-24T04:34:48.724Z",
+          "viewport": {
+            "width": 320,
+            "height": 568,
+            "dpr": 2
+          },
+          "digest": {
+            "mode": "real",
+            "status": "lost",
+            "failureReason": "moves",
+            "level": 1,
+            "scene": "floating-island",
+            "pet": null,
+            "skillPhase": "idle",
+            "petRigPhase": "idle",
+            "directionLab": {
+              "active": false,
+              "revealed": false,
+              "pathCount": null
+            },
+            "selectedCount": 2,
+            "matchedCount": 0,
+            "moves": 6,
+            "showResult": true,
+            "showPetCollection": false,
+            "petCollectionMode": "atlas",
+            "showLevelSelect": false
+          },
+          "screenshot": {
+            "width": 320,
+            "height": 568,
+            "bytes": 37997,
+            "sha256": "a823600e651c27f13e563b1bd97544391e42569f071d561e2b86c69bbf5d4800"
+          }
+        }
+      ]
+    }
+  ],
+  "antiFraud": {
+    "historicalImageReuse": "none",
+    "statement": "联系表为本轮真实 Page.captureScreenshot 逐状态采集后 Chrome Canvas 合成；未复制任何历史证据图字节。",
+    "rowCaptures": 42,
+    "distinctRowCaptures": 41
+  }
+}

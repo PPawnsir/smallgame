@@ -1,0 +1,20 @@
+{
+  "name": "memory-match-miniprogram",
+  "version": "1.0.0",
+  "private": true,
+  "description": "纯前端微信记忆翻牌小游戏",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "miniprogram-api-typings": "^5.3.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

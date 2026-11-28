@@ -1,0 +1,40 @@
+{
+  "schema": "memory-match.lab-visual-review.user-review.v1",
+  "task": "task-mwu5d5td-5",
+  "batch": "wechat-capture-batch-1",
+  "status": "rejected",
+  "decidedBy": "user",
+  "decidedVia": "用户手动体验正式反馈，经主窗口高优干预转达（2026-11-24T06:02:57.673Z）",
+  "recordedBy": "worker-task-mwu5d5td-5（仅转写用户裁决，非代批）",
+  "reviewedAt": "2026-11-24T06:02:57.673Z",
+  "approved": false,
+  "approval": null,
+  "feedback": [
+    {
+      "id": 1,
+      "symptom": "字体僵硬且不统一"
+    },
+    {
+      "id": 2,
+      "symptom": "胜负与营地按钮风格不统一"
+    },
+    {
+      "id": 3,
+      "symptom": "宠物图片丢失且没有演出"
+    },
+    {
+      "id": 4,
+      "symptom": "翻卡僵硬"
+    }
+  ],
+  "bindingInstructions": [
+    "禁止本文件写 approved 或由 Worker/Verifier 代用户自批；功能测试全绿不能替代设计一致性。",
+    "保留现状证据用于对拍和诊断，不再推进视觉通过结论。",
+    "主窗口将另建修复卡；修复后需重新采集（重新执行 capture-wechat.cjs 与用户复核）。",
+    "用户视觉复核 approved 是硬门：只有用户本人（或主窗口转达的用户明确批准）才可将 status 改为 approved，并须填写 approval.source=user-direct 与真实时间戳。"
+  ],
+  "visualGate": {
+    "currentVerdict": "NOT-PASSED",
+    "statement": "本批微信视觉迁移验收未通过；证据链（wechat-performance.json / visual-review.md / docs/WECHAT_ACCEPTANCE.md）如实记录 rejected 现状。"
+  }
+}

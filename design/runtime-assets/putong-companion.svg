@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+  <title id="title">蒲瞳 · 浮岛陪伴正面形象</title>
+  <desc id="desc">从展叶款三视图母版的正面形象提取，保留豆形身体、叶片双耳、双芽双生纹、一圆一逗号眼部高光与短距漂浮姿态；仅将原分层置于透明方形画布。</desc>
+  <metadata>Source: design/ui-prototype/putong-companion.svg. Master paths and layers are preserved; only the square canvas transform is added.</metadata>
+  <defs>
+    <linearGradient id="companion-mint-body" x1=".18" y1="0" x2=".82" y2="1">
+      <stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/>
+    </linearGradient>
+    <linearGradient id="companion-leaf-purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/>
+    </linearGradient>
+    <radialGradient id="companion-ground-shadow">
+      <stop stop-color="#756A91" stop-opacity=".22"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+      .detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+      .ink{fill:#293D47}
+    </style>
+  </defs>
+  <g id="companion-front" data-view="front" transform="translate(90 10)">
+    <path id="companion-shadow" data-layer="floating-shadow" d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#companion-ground-shadow)"/>
+    <g id="companion-ears" data-layer="ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#companion-leaf-purple)" class="outline"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#companion-leaf-purple)" class="outline"/>
+      <path data-part="ear-left-inner" d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/>
+      <path data-part="ear-right-inner" d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/>
+      <path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="companion-tail" data-layer="tail">
+      <path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/>
+    </g>
+    <g id="companion-feet" data-layer="hover-feet">
+      <path data-part="foot-left" d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/>
+      <path data-part="foot-right" d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/>
+    </g>
+    <g id="companion-body" data-layer="body">
+      <path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#companion-mint-body)" class="outline"/>
+      <path data-part="body-shade" d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/>
+      <path data-part="belly-light" d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/>
+    </g>
+    <g id="companion-lighting" data-layer="lighting">
+      <path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFF" stroke-width="10" stroke-linecap="round" opacity=".58"/>
+      <path d="M83 286C84 293 85 299 87 305" fill="none" stroke="#FFF" stroke-width="6" stroke-linecap="round" opacity=".42"/>
+      <path d="M75 42C88 42 102 50 114 62M258 65C246 66 234 71 223 79" fill="none" stroke="#FFF" stroke-width="5" stroke-linecap="round" opacity=".44"/>
+    </g>
+    <g id="companion-face" data-layer="facial-features">
+      <g id="companion-brows" data-feature="brows"><path d="M94 215C102 209 113 208 121 212M179 211C188 207 199 209 205 215" class="detail" stroke="#58766F"/></g>
+      <g id="companion-eyes" data-feature="eyes" class="ink">
+        <path data-part="eye-left" d="M108 227C96 227 90 240 93 254C96 270 108 277 119 268C130 259 128 241 120 232C117 229 113 227 108 227Z"/>
+        <path data-part="eye-right" d="M190 226C178 226 172 239 174 253C176 269 188 277 200 269C212 261 211 242 203 232C200 228 195 226 190 226Z"/>
+      </g>
+      <g id="companion-eye-highlights" data-feature="round-comma-highlights" fill="#FFF">
+        <path data-highlight="round" d="M102 235C97 236 96 243 100 246C105 249 111 245 110 240C109 236 106 234 102 235Z"/>
+        <path data-highlight="comma" d="M115 249C120 247 124 251 122 256C121 260 117 263 113 262C116 259 117 256 115 254C112 253 112 250 115 249Z"/>
+        <path data-highlight="round" d="M184 234C179 235 178 242 182 245C187 248 193 244 192 239C191 235 188 233 184 234Z"/>
+        <path data-highlight="comma" d="M197 248C202 246 206 250 204 255C203 259 199 262 195 261C198 258 199 255 197 253C194 252 194 249 197 248Z"/>
+      </g>
+      <g id="companion-nose-mouth" data-feature="nose-mouth">
+        <path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/>
+        <path d="M153 285V290M153 290C148 298 139 296 137 291M153 290C158 298 168 297 171 291" class="detail" stroke="#344A52"/>
+      </g>
+      <path data-feature="cheeks" d="M78 282C85 278 92 279 97 283M207 282C214 278 222 279 227 283" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <g id="companion-twin-sprout" data-feature="twin-sprout" data-pair="two-buds">
+      <path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/>
+      <path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/>
+      <path d="M152 194C151 188 151 183 151 177" fill="none" stroke="#344A52" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <path id="companion-float-lines" data-layer="floating-pose" d="M72 437C66 443 64 450 65 456M235 438C241 444 242 451 240 457" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

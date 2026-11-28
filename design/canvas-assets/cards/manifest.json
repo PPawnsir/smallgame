@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "name": "cards",
+    "kind": "design/canvas-assets/cards",
+    "spec": "B · 卡片翻面程序时间轴与状态视觉规范",
+    "generator": "generate.mjs",
+    "generatorSha256": "857b57ff4e20f9a9f930f12a0553bdc189a99d839599bcb1aadb88159db332a4",
+    "motion": "motion.js",
+    "motionSha256": "934f4d0a9c76c9f90d79a3b4837c6696654e4f37daa014aa83f7c9bfc2f5b19b",
+    "productionWriteback": false,
+    "deterministic": true,
+    "sequenceFrames": false,
+    "note": "翻面由 motion.js 程序时间轴驱动；禁止制作整套翻牌序列帧。生产 manifest 与首页不受本卡影响。"
+  },
+  "geometry": {
+    "cardWidth": 264,
+    "cardHeight": 312,
+    "radius": 24,
+    "transparentMargin": 2,
+    "borderWidth": 4,
+    "innerLineInset": 7,
+    "fruitContentBox": 0.72,
+    "pngWidth": 268,
+    "pngHeight": 316,
+    "runtimeMaxCard": {
+      "width": 132,
+      "height": 156
+    }
+  },
+  "cardBack": {
+    "svg": {
+      "file": "card-back.svg",
+      "sha256": "28d29e8c6ae3c9e250c57e25dc4f7137484c03b7684d7e4f47165ebf79677a75"
+    },
+    "png": {
+      "file": "card-back.png",
+      "sha256": "1a323db470cfa5f08f38270b70dcbf336bf22afcaae25d7f2010bc80359830c7",
+      "width": 268,
+      "height": 316,
+      "colorType": 6,
+      "bitDepth": 8,
+      "filter": 0,
+      "transparentOutside": "圆角外 + 2px 透明外缘全透明，卡体不透明"
+    }
+  },
+  "cardFront": {
+    "background": "linear-gradient(145deg, #FFFCF3 0%, #FFF9EC 100%)",
+    "border": {
+      "color": "#D5C6A9",
+      "width": 4
+    },
+    "innerLine": {
+      "inset": 7,
+      "color": "rgba(199,179,139,.26)"
+    },
+    "fruitContentBox": 0.72,
+    "fruits": {
+      "count": 15,
+      "dir": "../../runtime-assets/fruits",
+      "files": [
+        "apple",
+        "pear",
+        "orange",
+        "lemon",
+        "banana",
+        "watermelon",
+        "grapes",
+        "strawberry",
+        "pineapple",
+        "kiwi",
+        "cherries",
+        "mango",
+        "peach",
+        "coconut",
+        "blueberry"
+      ],
+      "sha256": {
+        "apple": "31267470982fd32ae94f3987d1624cbbdd5741e78bdf23e7474485e927b4c75a",
+        "pear": "d2e5b27d23370de41c0f16153d8728442f798771e84311ca109be5214d872b73",
+        "orange": "40c6e3fa75d7b109e5a02d07fd7097261bdd2056889105e2123bb4edff50e419",
+        "lemon": "468f64b73d7f69e88afd1485f6d02f5a2766341eb2b8b70ce5a2bad66cf03cf7",
+        "banana": "cca07f160c80102f3f22ebde9c2c063bba914a42720b99ad3c41a1264de9c30b",
+        "watermelon": "b34d396dd4b7bba66c85d453a251f18715b6470f9a4bf6d9f98652477ebc6bcd",
+        "grapes": "49c12b60cbb69ffb9c1aa373de7c6d6bcaf6d550853fd74cd71a28cfb885dfc5",
+        "strawberry": "cd90e40e424119a22c924460a179e7fe80d12553528f4e036a10afba5126fc70",
+        "pineapple": "0d578f67d590cab9df093e73f27c4b243aec6c9029991b91dcc4e1a5c8d95b75",
+        "kiwi": "247236889ed25cfc70ddff12b66abc1bbce82fc4903fd1810a71ca7aa93d2a19",
+        "cherries": "27fae068e6c41053265301cf62c953350b8be690ba07df62b14fc566af8c4d6c",
+        "mango": "e9678c8d5cda60a21752f187c0b35fbb2b5eeee653e9006c259bde4a3e2f00a1",
+        "peach": "1fa0cb1557c266b9528fdc4f3725be36ed4d4b039fab23e58b12b69e6f33ca38",
+        "coconut": "a4d7b7af7ab445349e555d7877f2664b42b08acad38ee302fccb8b9ac8d4f301",
+        "blueberry": "b8b6c0a9ea79b039ea44bfdbc0ef82223b9eaafd6d00021baf4a1308cc07a868"
+      },
+      "reuseOnly": "复用固定 15 水果原图（无增删、未修改），禁止重新绘制水果"
+    }
+  },
+  "tokens": {
+    "source": "../../ui-prototype/design-tokens.json",
+    "color": {
+      "cardFront": "#FFF9EC",
+      "cardBackTop": "#527D88",
+      "cardBackBottom": "#345765",
+      "cardEdge": "#D5C6A9",
+      "selected": "#F2B85B",
+      "matched": "#57AA7C",
+      "mismatch": "#D88C7D"
+    }
+  },
+  "flip": {
+    "durationMs": 520,
+    "easing": "easeInOutCubic",
+    "midpointSwapFraction": 0.5,
+    "scaleX": "abs(cos(pi * ease(progress)))",
+    "scaleY": "1 - 0.08 * sin(pi * ease(progress))",
+    "brightness": "0.62 + 0.38 * abs(cos(pi * ease(progress)))",
+    "reducedMotion": {
+      "durationMs": 0,
+      "faceSwap": "immediate",
+      "scale": 1,
+      "brightness": 1
+    }
+  },
+  "states": {
+    "candidate": {
+      "sceneFrameField": "CardViewModel.candidate",
+      "label": "候选",
+      "glyph": "◎",
+      "colorToken": "cardFront",
+      "ringColor": "#FFF9EC",
+      "ringStyle": "corner-brackets-dashed",
+      "ringWidth": 3,
+      "facePolicy": "back",
+      "animation": {
+        "kind": "breath",
+        "periodMs": 2400
+      },
+      "note": "蒲瞳候选区域：保持背面，奶油色虚线角括域 + 双圈徽标呼吸光。"
+    },
+    "precise": {
+      "sceneFrameField": "CardViewModel.precise",
+      "label": "精准一对",
+      "glyph": "✥",
+      "colorToken": "selected",
+      "ringColor": "#F2B85B",
+      "ringStyle": "double-ring",
+      "ringWidth": 3,
+      "facePolicy": "front",
+      "animation": {
+        "kind": "pulse",
+        "periodMs": 1200
+      },
+      "note": "团翼仔精准揭示：金色双环脉冲 + 星芒符号。"
+    },
+    "matched": {
+      "sceneFrameField": "CardViewModel.matched",
+      "label": "已配对",
+      "glyph": "✓",
+      "colorToken": "matched",
+      "ringColor": "#57AA7C",
+      "ringStyle": "solid-ring-badge",
+      "ringWidth": 4,
+      "facePolicy": "front",
+      "animation": {
+        "kind": "pop",
+        "durationMs": 480
+      },
+      "note": "配对成功：薄荷实环 + 圆章勾选 + 弹性回落。"
+    },
+    "mismatch": {
+      "sceneFrameField": "CardViewModel.mismatch",
+      "label": "失配",
+      "glyph": "✕",
+      "colorToken": "mismatch",
+      "ringColor": "#D88C7D",
+      "ringStyle": "solid-ring-cross",
+      "ringWidth": 4,
+      "facePolicy": "front",
+      "animation": {
+        "kind": "shake",
+        "durationMs": 520
+      },
+      "note": "失配反馈：陶土实环 + 叉号 + 衰减横向抖动（不翻回，翻回由 flipPose 反向负责）。"
+    }
+  },
+  "sceneFrameMapping": {
+    "faceUp": "CardViewModel.faceUp",
+    "candidate": "CardViewModel.candidate",
+    "precise": "CardViewModel.precise",
+    "matched": "CardViewModel.matched",
+    "mismatch": "CardViewModel.mismatch"
+  },
+  "reducedMotion": {
+    "flip": "立即换面（durationMs=0，无横向缩放/整体缩放/明暗动画）",
+    "states": "静态终值（offsetX=0、scale=1、brightness=1、glow 固定 0.25），语义仍由形状+图形+文字传达",
+    "field": "SceneFrame.reducedMotion"
+  },
+  "preview": {
+    "entry": "preview.html",
+    "files": [
+      "preview.html",
+      "preview.js",
+      "preview-data.js",
+      "motion.js"
+    ],
+    "offline": true,
+    "capabilities": [
+      "播放/暂停",
+      "拖动时间轴",
+      "切换 15 水果",
+      "切换四类状态",
+      "中点换面对照",
+      "减少动态版"
+    ],
+    "data": {
+      "file": "preview-data.js",
+      "sha256": "81ce1c2dbd2fef8ae21a68b9400b67f31e456e2c8d5c36bf244d34fa071e7c87"
+    }
+  },
+  "proof": {
+    "file": "proof.svg",
+    "sha256": "b482b3f4c522062bdd0da7f5487466fb635ceb8f044f7d197a2e4d084eaff843"
+  },
+  "tests": {
+    "file": "cards.test.mjs",
+    "command": "node apps/memory-match/design/canvas-assets/cards/generate.mjs && node --test apps/memory-match/design/canvas-assets/cards/cards.test.mjs",
+    "asserts": [
+      "15 水果无增删",
+      "恰好中点换面一次",
+      "缩放不为负",
+      "状态视觉参数完整",
+      "SHA 一致",
+      "透明 PNG",
+      "离线预览有效"
+    ]
+  }
+}

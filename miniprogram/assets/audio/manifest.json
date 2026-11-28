@@ -1,0 +1,300 @@
+{
+  "schema": "memory-match.audio-runtime.v1",
+  "source_manifest": "design/skill-lab/audio/manifest.json",
+  "source_schema": "memory-match.audio-candidates.v1",
+  "source_generator_sha256": "583db5779c29cbf3fb31c0518de4d068579d30f61bb30e70714f718747422faa",
+  "status": {
+    "original_candidates": true,
+    "professional_master": false,
+    "final_score": false,
+    "human_listening_approved": false
+  },
+  "assets": [
+    {
+      "id": "bgm-floating-morning",
+      "file": "bgm-floating-morning.mp3",
+      "group": "bgm",
+      "name_zh": "浮岛晨息",
+      "style": "柔和木琴、暖色和声垫、晨间、可循环",
+      "codec": "mp3",
+      "duration_seconds": 24,
+      "decoded_frames": 529200,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": 80,
+      "loop": true,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -20.7,
+        "max_volume_db": -6.8,
+        "decoded_frames": 529200
+      },
+      "sha256": "61e9cccb892e8b99b1e5b4ea3de4322bbfe760b979dd4f23f9c061a2cd43b708"
+    },
+    {
+      "id": "ui-tap",
+      "file": "ui-tap.mp3",
+      "group": "sfx-basic",
+      "name_zh": "界面轻点",
+      "style": "短促柔和正弦敲击",
+      "codec": "mp3",
+      "duration_seconds": 0.14,
+      "decoded_frames": 3087,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -15.3,
+        "max_volume_db": -3.5,
+        "decoded_frames": 3087
+      },
+      "sha256": "6c7e0d3642eeeec30dc1ac622e7a7a8f1138310b7d0a4829536d3355316ecece"
+    },
+    {
+      "id": "card-flip",
+      "file": "card-flip.mp3",
+      "group": "sfx-basic",
+      "name_zh": "翻牌",
+      "style": "滤波噪声纸面滑动与轻触",
+      "codec": "mp3",
+      "duration_seconds": 0.3417233560090703,
+      "decoded_frames": 7535,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -16,
+        "max_volume_db": -3.9,
+        "decoded_frames": 7535
+      },
+      "sha256": "3c5248ca1f82f83c09c4bc38ad33769130a7492cfc1215c6c369a68f4b1e94fb"
+    },
+    {
+      "id": "match",
+      "file": "match.mp3",
+      "group": "sfx-basic",
+      "name_zh": "配对成功",
+      "style": "三音上行柔和木琴",
+      "codec": "mp3",
+      "duration_seconds": 0.78,
+      "decoded_frames": 17199,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -16.6,
+        "max_volume_db": -3.5,
+        "decoded_frames": 17199
+      },
+      "sha256": "64d8c0d9fa779a36e4a0cbbba0e4f51db4fd5afc5ae89fe23db94801391aa324"
+    },
+    {
+      "id": "mismatch",
+      "file": "mismatch.mp3",
+      "group": "sfx-basic",
+      "name_zh": "配对未中",
+      "style": "两音下行圆润低鸣",
+      "codec": "mp3",
+      "duration_seconds": 0.58,
+      "decoded_frames": 12789,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -16.1,
+        "max_volume_db": -3.5,
+        "decoded_frames": 12789
+      },
+      "sha256": "51f19b6e9e5b4d744848969d7b34f46ee50f7a84a338256734adf7a721544571"
+    },
+    {
+      "id": "win",
+      "file": "win.mp3",
+      "group": "sfx-basic",
+      "name_zh": "关卡胜利",
+      "style": "五音上行琶音与明亮收束",
+      "codec": "mp3",
+      "duration_seconds": 2.1,
+      "decoded_frames": 46305,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -17.8,
+        "max_volume_db": -3.7,
+        "decoded_frames": 46305
+      },
+      "sha256": "40421d1398c3f76bb4b111658044d34fdf0c90afb1b1f1148add5eb74548e3d2"
+    },
+    {
+      "id": "redeem",
+      "file": "redeem.mp3",
+      "group": "sfx-basic",
+      "name_zh": "宠物兑换",
+      "style": "玻璃铃分解和弦与星光尾音",
+      "codec": "mp3",
+      "duration_seconds": 2.4500226757369616,
+      "decoded_frames": 54023,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -17.3,
+        "max_volume_db": -3.5,
+        "decoded_frames": 54023
+      },
+      "sha256": "761ba264206dfde12162c44e37c51e69639b0940cf59957396b3055bf0882ad2"
+    },
+    {
+      "id": "putong-cast",
+      "file": "putong-cast.mp3",
+      "group": "sfx-pet",
+      "name_zh": "蒲瞳·施放",
+      "style": "柔和上行扫频与灵视脉冲",
+      "codec": "mp3",
+      "duration_seconds": 0.82,
+      "decoded_frames": 18081,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -14.7,
+        "max_volume_db": -3.5,
+        "decoded_frames": 18081
+      },
+      "sha256": "bfd40064666e5e735a4748bc9fd7784ed8db5b20eec56b6ee7caf3cf94105ebe"
+    },
+    {
+      "id": "putong-active",
+      "file": "putong-active.mp3",
+      "group": "sfx-pet",
+      "name_zh": "蒲瞳·生效",
+      "style": "候选星点三连铃与轻回响",
+      "codec": "mp3",
+      "duration_seconds": 1.5500226757369615,
+      "decoded_frames": 34178,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -17.5,
+        "max_volume_db": -3.5,
+        "decoded_frames": 34178
+      },
+      "sha256": "e545c30ecd224840e34e1308895301db6834f2c5b0ea210930c6e17439876837"
+    },
+    {
+      "id": "douhaowei-cast",
+      "file": "douhaowei-cast.mp3",
+      "group": "sfx-pet",
+      "name_zh": "逗号尾·施放",
+      "style": "轻快拨弦与方向滑行",
+      "codec": "mp3",
+      "duration_seconds": 0.76,
+      "decoded_frames": 16758,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -17,
+        "max_volume_db": -3.9,
+        "decoded_frames": 16758
+      },
+      "sha256": "92ba5fc07866c8cfc367276b8286c4c75465c982e94193035dab12af88b5a5b5"
+    },
+    {
+      "id": "douhaowei-active",
+      "file": "douhaowei-active.mp3",
+      "group": "sfx-pet",
+      "name_zh": "逗号尾·生效",
+      "style": "八向脚步式短音与定位轻响",
+      "codec": "mp3",
+      "duration_seconds": 1.6499773242630384,
+      "decoded_frames": 36382,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -16.9,
+        "max_volume_db": -3.5,
+        "decoded_frames": 36382
+      },
+      "sha256": "24b25d107e14ee4a6d4e9329cc2b7ddd1c634c714a0c237660f02002982deece"
+    },
+    {
+      "id": "tuanyizai-cast",
+      "file": "tuanyizai-cast.mp3",
+      "group": "sfx-pet",
+      "name_zh": "团翼仔·施放",
+      "style": "羽翼气流与上扬短音",
+      "codec": "mp3",
+      "duration_seconds": 0.9,
+      "decoded_frames": 19845,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -17.8,
+        "max_volume_db": -3.5,
+        "decoded_frames": 19845
+      },
+      "sha256": "6779ad4c91bbd319eea0d64e1d7c48ca0ed3258a32d610152e37264739900f2d"
+    },
+    {
+      "id": "tuanyizai-active",
+      "file": "tuanyizai-active.mp3",
+      "group": "sfx-pet",
+      "name_zh": "团翼仔·生效",
+      "style": "精准揭示双铃与温暖尾音",
+      "codec": "mp3",
+      "duration_seconds": 1.8499773242630386,
+      "decoded_frames": 40792,
+      "sample_rate": 22050,
+      "channels": 1,
+      "bpm": null,
+      "loop": false,
+      "ffmpeg": {
+        "tool": "ffmpeg",
+        "filter": "volumedetect",
+        "mean_volume_db": -17.2,
+        "max_volume_db": -3.5,
+        "decoded_frames": 40792
+      },
+      "sha256": "cbc7d250185b1edb0019b637f11c5d5c2e6fc211b82a29b223ff37ea4d0d9b25"
+    }
+  ]
+}

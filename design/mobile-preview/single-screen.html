@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>记忆翻牌 · 单屏布局离线预览</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 32px 36px;
+      background: #e8e9f2;
+      color: #302a52;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    .preview-header { max-width: 1160px; margin: 0 auto 22px; }
+    h1 { margin: 0; font-size: 25px; letter-spacing: 1px; }
+    .preview-header p { margin: 7px 0 0; color: #6f6984; font-size: 13px; }
+    .preview-grid { display: flex; max-width: 1160px; margin: 0 auto; gap: 28px; align-items: flex-start; }
+    .example { flex: 0 0 auto; }
+    .example-label { margin: 0 0 10px; font-size: 15px; font-weight: 750; }
+    .example-note { margin: -4px 0 10px; color: #777086; font-size: 11px; }
+    .phone {
+      position: relative;
+      width: var(--phone-width);
+      height: var(--phone-height);
+      border-radius: 28px;
+      outline: 7px solid #29263d;
+      background: linear-gradient(155deg, #f6f1ff 0%, #eeefff 48%, #eaf6ff 100%);
+      box-shadow: 0 16px 36px rgba(39, 34, 62, .2);
+      color: #29263d;
+    }
+    .scene-l1 { --phone-width: 390px; --phone-height: 844px; --offset: 183.24px; --pad-top: 12px; --content-left: 16px; --content-width: 358px; --hud-height: 48px; --hud-gap: 12px; --hud-primary: 17px; --hud-secondary: 13px; --board-top: 72px; --board-left: 57px; --board-width: 276px; --board-height: 323.52px; --card-width: 132px; --card-height: 155.76px; --gap-x: 12px; --gap-y: 12px; --card-font: 30px; --card-radius: 18px; --action-top: 409.52px; --action-left: 16px; --action-width: 358px; --action-height: 52px; --action-font: 17px; }
+    .scene-l10 { --phone-width: 320px; --phone-height: 568px; --offset: 7.08px; --pad-top: 12px; --content-left: 16px; --content-width: 288px; --hud-height: 48px; --hud-gap: 12px; --hud-primary: 17px; --hud-secondary: 13px; --board-top: 72px; --board-left: 16px; --board-width: 288px; --board-height: 399.84px; --card-width: 48px; --card-height: 56.64px; --gap-x: 12px; --gap-y: 12px; --card-font: 19.2px; --card-radius: 7.68px; --action-top: 485.84px; --action-left: 16px; --action-width: 288px; --action-height: 52px; --action-font: 17px; }
+    .background-orb { position: absolute; pointer-events: none; }
+    .background-orb--purple { top: 0; right: 0; width: 125px; height: 125px; border-radius: 0 0 0 100%; background: rgba(167,139,250,.16); }
+    .background-orb--blue { bottom: 0; left: 0; width: 110px; height: 110px; border-radius: 0 100% 0 0; background: rgba(96,165,250,.13); }
+    .shell { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    .game-layout { position: absolute; top: 0; left: 0; width: 100%; height: 100%; transform: translateY(var(--offset)); }
+    button { margin: 0; border: 0; font: inherit; }
+    .hud { position: absolute; top: var(--pad-top); left: var(--content-left); width: var(--content-width); height: var(--hud-height); display: flex; gap: var(--hud-gap); }
+    .level-trigger { display: flex; flex: 0 0 21%; min-width: 0; height: 100%; padding: 0 2px; flex-direction: column; align-items: center; justify-content: center; border: 1px solid rgba(124,108,214,.26); border-radius: 10px; background: linear-gradient(145deg,#8b7ce4,#6f91df); box-shadow: 0 3px 8px rgba(102,88,184,.2); color: #fff; line-height: 1.08; }
+    .level-trigger-value { font-size: var(--hud-primary); font-weight: 800; }
+    .level-trigger-label { margin-top: 2px; font-size: var(--hud-secondary); opacity: .88; }
+    .hud-stats { display: grid; min-width: 0; flex: 1; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 2px; }
+    .hud-stat { display: flex; min-width: 0; height: 100%; padding: 1px; flex-direction: column; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.92); border-radius: 8px; background: rgba(255,255,255,.8); box-shadow: 0 3px 7px rgba(74,61,130,.07); line-height: 1.08; text-align: center; }
+    .stat-label { color: #817a98; font-size: var(--hud-secondary); white-space: nowrap; }
+    .stat-value { display: block; max-width: 100%; margin-top: 2px; color: #393252; font-size: var(--hud-primary); font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .stat-value--time { color: #4e73bd; } .stat-value--score { color: #b77b22; } .stat-value--streak { color: #4386d4; }
+    .stat-value-row { display: flex; align-items: baseline; } .stat-unit { margin-left: 1px; color: #7f7896; font-size: var(--hud-secondary); }
+    .status-feedback { position: absolute; top: calc(var(--pad-top) + var(--hud-height)); left: var(--content-left); width: var(--content-width); height: calc(var(--board-top) - var(--pad-top) - var(--hud-height)); display: flex; align-items: center; justify-content: center; color: #7168a0; font-size: 10.4px; line-height: 1.1; text-align: center; }
+    .board-feedback { width: 100%; white-space: nowrap; }
+    .board-feedback--waiting { color: #7668ba; font-weight: 650; }
+    .board { position: absolute; top: var(--board-top); left: var(--board-left); width: var(--board-width); height: var(--board-height); display: flex; flex-wrap: wrap; align-content: flex-start; align-items: flex-start; justify-content: flex-start; gap: var(--gap-y) var(--gap-x); }
+    .card { position: relative; display: flex; flex: 0 0 var(--card-width); width: var(--card-width); height: var(--card-height); min-width: 0; min-height: 0; margin: 0; padding: 0; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.52); border-radius: var(--card-radius); background: linear-gradient(145deg,#9485e9 0%,#7d8fe5 55%,#71a5e7 100%); box-shadow: 0 3px 7px rgba(93,80,163,.18); color: #fff; font-size: var(--card-font); line-height: 1; text-align: center; }
+    .card--flipped { border-color: #ded9f4; background: #fff; box-shadow: 0 3px 7px rgba(71,61,112,.1); color: #453c6d; }
+    .card--matched { border-color: #8ed5a7; background: linear-gradient(145deg,#f2fcf5,#e3f7e9); color: #267a47; }
+    .card--waiting { opacity: .64; }
+    .card-symbol { font-size: 1em; font-weight: 750; }
+    .match-badge { position: absolute; top: 2px; right: 2px; display: flex; width: 11px; height: 11px; align-items: center; justify-content: center; border-radius: 50%; background: #46ae70; color: #fff; font-size: 8px; font-weight: 700; }
+    .action-row { position: absolute; top: var(--action-top); left: var(--action-left); width: var(--action-width); height: var(--action-height); display: flex; gap: var(--hud-gap); font-size: var(--action-font); }
+    .hint-button,.reset-button { display: flex; min-width: 0; height: 100%; padding: 0 5px; flex: 1; align-items: center; justify-content: center; border-radius: 11px; font-size: 1em; font-weight: 650; line-height: 1; white-space: nowrap; }
+    .hint-button { border: 1px solid rgba(124,108,214,.3); background: rgba(255,255,255,.88); color: #6d63b8; }
+    .reset-button { background: linear-gradient(100deg,#7968d3,#5f95dd); box-shadow: 0 4px 10px rgba(102,88,184,.24); color: #fff; }
+    .level-select-overlay { position: absolute; z-index: 20; inset: 0; width: 100%; background: rgba(42,35,70,.54); }
+    .level-select-panel { position: absolute; left: 24px; top: 57px; display: flex; width: 272px; height: 454px; padding: 20px; flex-direction: column; border: 1px solid rgba(255,255,255,.92); border-radius: 15px; background: #fff; box-shadow: 0 12px 35px rgba(30,23,61,.25); }
+    .level-selector-heading { display: flex; width: 100%; height: 52px; align-items: center; justify-content: space-between; font-size: 18px; }
+    .level-select-heading { display: flex; min-width: 0; flex: 1; flex-direction: column; justify-content: center; }
+    .level-selector-title { color: #4c416f; font-size: 1em; font-weight: 800; line-height: 1.15; }
+    .level-selector-progress { margin-top: 2px; color: #817a98; font-size: 11.7px; line-height: 1.15; }
+    .level-select-close { display: flex; width: 52px; height: 52px; flex: 0 0 auto; margin-left: 5px; padding: 0; align-items: center; justify-content: center; border: 1px solid rgba(124,108,214,.18); border-radius: 50%; background: #f3f0ff; color: #655a91; font-size: 21px; }
+    .level-grid { display: grid; width: 100%; margin-top: 12px; grid-template-columns: repeat(2, 110px); align-content: start; gap: 12px; }
+    .level-option { display: flex; flex: 0 0 110px; width: 110px; height: 52px; min-width: 0; margin: 0; padding: 3px 4px; flex-direction: column; align-items: stretch; justify-content: center; border: 1px solid rgba(124,108,214,.17); border-radius: 9px; background: #f9f8ff; color: #655d7c; font-size: 16px; line-height: 1.08; text-align: left; }
+    .level-option--active { border-color: rgba(139,124,228,.62); background: linear-gradient(145deg,#8b7ce4,#71a5e7); color: #fff; }
+    .level-option--locked { border-style: dashed; background: #f5f3fa; opacity: .64; }
+    .level-option-heading { display: flex; width: 100%; align-items: center; }
+    .level-label { color: #554a78; font-size: 1em; font-weight: 800; }
+    .level-lock { margin-left: 3px; font-size: .66em; }
+    .level-pairs { margin-left: auto; font-size: .66em; white-space: nowrap; }
+    .level-best,.level-record { display: block; width: 100%; margin-top: 2px; color: #827a99; font-size: .66em; line-height: 1.1; white-space: nowrap; }
+    .level-option--active .level-label,.level-option--active .level-best,.level-option--active .level-record { color: #fff; }
+    .level-select-footer { display: flex; height: 22px; margin-top: 20px; align-items: center; justify-content: center; color: #8a829e; font-size: 13px; line-height: 1; }
+    @media (max-width: 1100px) { .preview-grid { flex-wrap: wrap; } }
+
+  </style>
+</head>
+<body>
+  <header class="preview-header">
+    <h1>记忆翻牌 · 游戏化单屏视图</h1>
+    <p>完全离线布局视觉稿 · 390×844 L1 / 320×568 L10 / 320×568 选关 · 非微信模拟器 · 未接入宠物主题桌布</p>
+  </header>
+  <main class="preview-grid">
+    <section class="example">
+      <h2 class="example-label">390×844 · L1 正式局面</h2>
+      <p class="example-note">大卡居中，HUD 仅保留四项核心信息</p>
+      <div class="phone scene-l1" data-game="l1" aria-label="390×844 L1 正式游戏画面"></div>
+    </section>
+    <section class="example">
+      <h2 class="example-label">320×568 · L10 三十卡</h2>
+      <p class="example-note">6 行 × 5 列完整同屏，含失配反馈</p>
+      <div class="phone scene-l10" data-game="l10" aria-label="320×568 L10 三十卡游戏画面"></div>
+    </section>
+    <section class="example">
+      <h2 class="example-label">320×568 · 选关弹层</h2>
+      <p class="example-note">10 关、总积分、最高分与最佳成绩同屏</p>
+      <div class="phone scene-l10" data-game="dialog" aria-label="320×568 选关弹层画面">
+        <div class="level-select-overlay" role="dialog" aria-modal="true" aria-label="选择关卡，共 10 关，已解锁 6 关">
+          <div class="level-select-panel">
+            <div class="level-selector-heading">
+              <div class="level-select-heading">
+                <span class="level-selector-title">选择关卡</span>
+                <span class="level-selector-progress">已解锁 6 / 10 · 10 关总积分 1860</span>
+              </div>
+              <button class="level-select-close" aria-label="关闭选关弹层">×</button>
+            </div>
+            <div class="level-grid" role="radiogroup" aria-label="10 个挑战关卡" data-levels></div>
+            <div class="level-select-footer">总积分 = 各关最高分之和</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <template id="game-template">
+    <div class="background-orb background-orb--purple" aria-hidden="true"></div>
+    <div class="background-orb background-orb--blue" aria-hidden="true"></div>
+    <div class="shell">
+      <div class="game-layout">
+        <div class="hud" aria-label="当前关卡与本局核心状态">
+          <button class="level-trigger" aria-label="打开选关弹层"><span class="level-trigger-value" data-level></span><span class="level-trigger-label">选关</span></button>
+          <div class="hud-stats">
+            <div class="hud-stat"><span class="stat-label">时间</span><span class="stat-value stat-value--time" data-time></span></div>
+            <div class="hud-stat"><span class="stat-label">步数</span><span class="stat-value" data-moves></span></div>
+            <div class="hud-stat"><span class="stat-label">积分</span><span class="stat-value stat-value--score" data-score></span></div>
+            <div class="hud-stat"><span class="stat-label">连击</span><span class="stat-value-row"><span class="stat-value stat-value--streak" data-streak></span><span class="stat-unit">连</span></span></div>
+          </div>
+        </div>
+        <div class="status-feedback" aria-live="polite"><span class="board-feedback" data-feedback></span></div>
+        <div class="board" data-cards></div>
+        <div class="action-row"><button class="hint-button">💡 提示 −50</button><button class="reset-button">↻ 重开本关</button></div>
+      </div>
+    </div>
+  </template>
+
+  <script>
+    const symbols = ['🍓','🍓','🍋','🍋','🍇','🍇','🍑','🍑','🍐','🍐','🍊','🍊','🍉','🍉','🥝','🥝','🍒','🍒','🥭','🥭','🍎','🍎','🫐','🫐','🍍','🍍','🥥','🥥','🍈','🍈'];
+    const configs = {
+      l1: { level: 1, count: 4, time: '00:24', moves: '2 / 6', score: '100', streak: '1', matched: [0,1], flipped: [], waiting: false, feedback: '翻开两张卡片，配对相同图案' },
+      l10: { level: 10, count: 30, time: '01:42', moves: '8 / 34', score: '225', streak: '0', matched: [0,1,2,3], flipped: [4,6], waiting: true, feedback: '正在核对图案，请稍候' },
+      dialog: { level: 6, count: 20, time: '01:38', moves: '12 / 25', score: '450', streak: '2', matched: [0,1,2,3], flipped: [], waiting: false, feedback: '翻开两张卡片，配对相同图案' }
+    };
+    const template = document.getElementById('game-template');
+    for (const phone of document.querySelectorAll('[data-game]')) {
+      const config = configs[phone.dataset.game];
+      phone.prepend(template.content.cloneNode(true));
+      phone.querySelector('[data-level]').textContent = `L${config.level}`;
+      phone.querySelector('[data-time]').textContent = config.time;
+      phone.querySelector('[data-moves]').textContent = config.moves;
+      phone.querySelector('[data-score]').textContent = config.score;
+      phone.querySelector('[data-streak]').textContent = config.streak;
+      const feedback = phone.querySelector('[data-feedback]');
+      feedback.textContent = config.feedback;
+      feedback.classList.toggle('board-feedback--waiting', config.waiting);
+      const board = phone.querySelector('[data-cards]');
+      board.setAttribute('aria-label', `第 ${config.level} 关，${config.count} 张卡片`);
+      for (let index = 0; index < config.count; index += 1) {
+        const matched = config.matched.includes(index);
+        const flipped = matched || config.flipped.includes(index);
+        const card = document.createElement('button');
+        card.className = `card${flipped ? ' card--flipped' : ''}${matched ? ' card--matched' : ''}${config.waiting && !matched ? ' card--waiting' : ''}`;
+        card.setAttribute('aria-label', `第 ${index + 1} 张卡片，${matched ? '已匹配' : flipped ? '已翻开' : '未翻开'}`);
+        card.innerHTML = `<span class="card-symbol">${flipped ? symbols[index] : '?'}</span>${matched ? '<span class="match-badge">✓</span>' : ''}`;
+        board.appendChild(card);
+      }
+    }
+
+    const levels = [
+      [1,2,30,'320','4 步 · 00:18'], [2,3,40,'280','5 步 · 00:24'],
+      [3,4,50,'160','6 步 · 00:31'], [4,6,70,'240','9 步 · 00:46'],
+      [5,8,90,'300','12 步 · 01:02'], [6,10,110,'560','15 步 · 01:20'],
+      [7,10,100,'暂无','暂无'], [8,12,130,'暂无','暂无'],
+      [9,15,160,'暂无','暂无'], [10,15,145,'暂无','暂无']
+    ];
+    const grid = document.querySelector('[data-levels]');
+    levels.forEach(([level,pairs,seconds,bestScore,bestText], index) => {
+      const locked = level > 6;
+      const button = document.createElement('button');
+      button.className = `level-option${level === 6 ? ' level-option--active' : ''}${locked ? ' level-option--locked' : ''}`;
+      button.setAttribute('role', 'radio');
+      button.setAttribute('aria-checked', String(level === 6));
+      button.setAttribute('aria-disabled', String(locked));
+      button.setAttribute('aria-label', `第 ${level} 关，${locked ? '未解锁' : '已解锁'}，最高分 ${bestScore}，最佳 ${bestText}`);
+      button.innerHTML = `<span class="level-option-heading"><span class="level-label">L${level}</span><span class="level-lock">${locked ? '🔒' : '●'}</span><span class="level-pairs">${pairs} 对</span></span><span class="level-best">最高 ${bestScore} · ${seconds} 秒</span><span class="level-record">最佳 ${bestText}</span>`;
+      grid.appendChild(button);
+    });
+  </script>
+</body>
+</html>

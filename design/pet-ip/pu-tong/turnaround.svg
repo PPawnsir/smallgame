@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">蒲瞳选定款正侧背三视图</title>
+  <desc id="desc">展叶款的手工分层矢量三视图，统一豆形身体、叶片耳、漂浮脚、双芽双生纹和眼部双高光。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8F4FF"/><stop offset=".52" stop-color="#F2F5FF"/><stop offset="1" stop-color="#ECF8F4"/></linearGradient>
+    <linearGradient id="mint-body" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="mint-side" x1="0" y1=".2" x2="1" y2=".8"><stop stop-color="#91CDB8"/><stop offset=".55" stop-color="#C8EFDC"/><stop offset="1" stop-color="#A2DCC5"/></linearGradient>
+    <linearGradient id="leaf-purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <radialGradient id="ground-shadow"><stop stop-color="#756A91" stop-opacity=".22"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.small{font-size:15px;letter-spacing:2px}.view-name{font-size:24px;font-weight:700}.guide{fill:none;stroke:#B9B1C9;stroke-width:1.5;stroke-dasharray:5 8}
+    </style>
+  </defs>
+  <g id="background"><path d="M0 0H1600V900H0Z" fill="url(#paper)"/></g>
+  <g id="heading" class="label"><text x="56" y="54" font-size="16" letter-spacing="5">PU TONG / MASTER TURNAROUND</text><text x="56" y="96" font-size="34" font-weight="700">蒲瞳 · 展叶款三视图</text><text x="1544" y="88" text-anchor="end" font-size="16" fill="#756E86">造型锁定 02 / 统一线宽 4.5 / 薄荷绿 + 雾紫</text></g>
+  <g id="view-guides"><path class="guide" d="M55 711H505M555 711H1005M1055 711H1505"/><path class="guide" d="M55 318H505M555 318H1005M1055 318H1505"/></g>
+  <g id="view-front" data-view="front" transform="translate(150 185) scale(1.05)">
+    <path id="front-shadow" data-layer="floating-shadow" d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#ground-shadow)"/>
+    <g id="front-ears" data-layer="ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#leaf-purple)" class="outline"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#leaf-purple)" class="outline"/>
+      <path data-part="ear-left-inner" d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/>
+      <path data-part="ear-right-inner" d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/>
+      <path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="front-tail" data-layer="tail"><path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/></g>
+    <g id="front-feet" data-layer="hover-feet"><path data-part="foot-left" d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/><path data-part="foot-right" d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g>
+    <g id="front-body" data-layer="body">
+      <path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#mint-body)" class="outline"/>
+      <path data-part="body-shade" d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/>
+      <path data-part="belly-light" d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/>
+    </g>
+    <g id="front-lighting" data-layer="lighting"><path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".58"/><path d="M83 286C84 293 85 299 87 305" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".42"/></g>
+    <g id="front-ear-rims" data-layer="ear-light"><path d="M75 42C88 42 102 50 114 62" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".48"/><path d="M258 65C246 66 234 71 223 79" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".42"/></g>
+    <g id="front-face" data-layer="facial-features">
+      <g id="front-brows" data-feature="brows"><path d="M94 215C102 209 113 208 121 212M179 211C188 207 199 209 205 215" class="detail" stroke="#58766F"/></g>
+      <g id="front-eyes" data-feature="eyes" class="ink">
+        <path data-part="eye-left" d="M108 227C96 227 90 240 93 254C96 270 108 277 119 268C130 259 128 241 120 232C117 229 113 227 108 227Z"/>
+        <path data-part="eye-right" d="M190 226C178 226 172 239 174 253C176 269 188 277 200 269C212 261 211 242 203 232C200 228 195 226 190 226Z"/>
+      </g>
+      <g id="front-eye-highlights" data-feature="round-comma-highlights" fill="#FFFFFF">
+        <path data-highlight="round" d="M102 235C97 236 96 243 100 246C105 249 111 245 110 240C109 236 106 234 102 235Z"/>
+        <path data-highlight="comma" d="M115 249C120 247 124 251 122 256C121 260 117 263 113 262C116 259 117 256 115 254C112 253 112 250 115 249Z"/>
+        <path data-highlight="round" d="M184 234C179 235 178 242 182 245C187 248 193 244 192 239C191 235 188 233 184 234Z"/>
+        <path data-highlight="comma" d="M197 248C202 246 206 250 204 255C203 259 199 262 195 261C198 258 199 255 197 253C194 252 194 249 197 248Z"/>
+      </g>
+      <g id="front-nose-mouth" data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path d="M153 285V290M153 290C148 298 139 296 137 291M153 290C158 298 168 297 171 291" fill="none" class="detail" stroke="#344A52"/></g>
+      <g id="front-cheeks" data-feature="cheeks"><path d="M78 282C85 278 92 279 97 283M207 282C214 278 222 279 227 283" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".55"/></g>
+    </g>
+    <g id="front-twin-sprout" data-feature="twin-sprout" data-pair="two-buds">
+      <path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/>
+      <path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/>
+      <path d="M152 194C151 188 151 183 151 177" fill="none" stroke="#344A52" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="front-float-lines" data-layer="floating-pose"><path d="M72 437C66 443 64 450 65 456M235 438C241 444 242 451 240 457" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/></g>
+  </g>
+  <g id="view-side" data-view="side" transform="translate(650 185) scale(1.05)">
+    <path id="side-shadow" data-layer="floating-shadow" d="M50 477C86 458 207 458 244 477C211 498 85 499 50 477Z" fill="url(#ground-shadow)"/>
+    <g id="side-ears" data-layer="ears">
+      <path data-part="ear-rear" d="M133 146C99 123 73 75 84 34C124 44 153 88 153 134C148 143 141 148 133 146Z" fill="#9D8DB9" class="outline"/>
+      <path data-part="ear-front" d="M158 139C175 84 222 48 260 59C267 104 233 148 184 163C171 158 162 150 158 139Z" fill="url(#leaf-purple)" class="outline"/>
+      <path d="M179 139C194 103 224 76 247 68C243 100 220 130 190 148Z" fill="#E6DDF2" opacity=".75"/>
+      <path class="detail" d="M92 51C111 78 130 103 144 132M243 72C219 93 198 118 183 146"/>
+    </g>
+    <g id="side-tail" data-layer="tail"><path d="M78 313C45 295 26 313 38 336C47 354 69 353 72 339C74 330 62 326 68 320Z" fill="#A393C2" class="outline"/></g>
+    <g id="side-feet" data-layer="hover-feet"><path data-part="foot-rear" d="M108 394C94 413 97 438 116 444C136 446 146 423 137 403Z" fill="#80BCA8" class="outline"/><path data-part="foot-front" d="M178 404C176 429 191 447 209 437C222 422 208 401 196 394Z" fill="#9BD5BE" class="outline"/></g>
+    <g id="side-body" data-layer="body">
+      <path data-part="body-shell" d="M132 133C88 146 70 207 74 282C78 359 108 410 164 414C216 418 243 380 240 325C238 283 228 253 214 224C211 177 177 121 132 133Z" fill="url(#mint-side)" class="outline"/>
+      <path data-part="muzzle" d="M207 226C231 230 245 244 243 260C241 274 229 282 216 278" fill="#C8EFDC" class="outline"/>
+      <path data-part="body-shade" d="M92 176C76 221 79 303 99 350C114 386 136 405 165 414C108 410 78 359 74 282C70 207 88 146 132 133Z" fill="#6CAB99" opacity=".22"/>
+      <path data-part="belly-light" d="M157 354C181 374 211 362 232 338C225 383 202 408 169 405C143 402 124 385 113 362C128 370 144 367 157 354Z" fill="#E7FAF0" opacity=".32"/>
+    </g>
+    <g id="side-lighting" data-layer="lighting"><path d="M105 172C94 195 91 222 93 246" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".48"/></g>
+    <g id="side-face" data-layer="facial-features">
+      <path data-feature="brow" d="M172 212C181 207 191 208 198 213" class="detail" stroke="#58766F"/>
+      <path id="side-eye" data-feature="eye" d="M185 226C174 226 169 239 172 253C175 268 187 274 197 266C207 257 205 241 198 232C195 228 190 226 185 226Z" class="ink"/>
+      <g id="side-eye-highlights" data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M180 234C175 235 174 242 178 245C183 248 189 244 188 239C187 235 184 233 180 234Z"/><path data-highlight="comma" d="M193 248C198 246 202 250 200 255C199 259 195 262 191 261C194 258 195 255 193 253C190 252 190 249 193 248Z"/></g>
+      <g id="side-nose-mouth" data-feature="nose-mouth"><path d="M237 246C244 244 249 249 246 255C241 258 236 254 237 246Z" fill="#81739F"/><path d="M226 272C231 277 237 276 240 271" fill="none" class="detail" stroke="#344A52"/></g>
+      <path data-feature="cheek" d="M199 282C205 279 211 279 216 282" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <g id="side-twin-sprout" data-feature="twin-sprout" data-pair="two-buds">
+      <path data-bud="rear" d="M151 187C139 182 133 169 138 156C150 160 157 171 156 184Z" fill="#55B698" class="outline" stroke-width="3"/>
+      <path data-bud="front" d="M157 184C160 168 171 158 184 159C184 174 174 186 158 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/>
+      <path d="M155 194L155 179" fill="none" stroke="#344A52" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="side-float-lines" data-layer="floating-pose"><path d="M83 439C78 445 77 451 79 457M222 435C228 441 230 448 228 454" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/></g>
+  </g>
+  <g id="view-back" data-view="back" transform="translate(1150 185) scale(1.05)">
+    <path id="back-shadow" data-layer="floating-shadow" d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#ground-shadow)"/>
+    <g id="back-ears" data-layer="ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="#AA9AC5" class="outline"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="#AA9AC5" class="outline"/>
+      <path d="M126 124C102 103 82 73 76 48C103 59 126 88 138 119Z" fill="#C9BCDD" opacity=".7"/>
+      <path d="M192 137C207 102 235 76 259 67C255 98 232 128 202 147Z" fill="#C9BCDD" opacity=".7"/>
+      <path class="detail" d="M79 49C99 77 119 102 139 128M257 69C232 90 210 116 193 145"/>
+    </g>
+    <g id="back-tail" data-layer="tail"><path d="M62 318C31 301 12 316 23 338C31 356 53 357 56 343C58 334 47 329 52 324Z" fill="#A393C2" class="outline"/></g>
+    <g id="back-feet" data-layer="hover-feet"><path data-part="foot-left" d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#86C2AD" class="outline"/><path data-part="foot-right" d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#86C2AD" class="outline"/></g>
+    <g id="back-body" data-layer="body">
+      <path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#mint-body)" class="outline"/>
+      <path data-part="body-shade" d="M211 170C239 219 248 286 238 338C227 390 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".25"/>
+      <path data-part="back-light" d="M102 177C85 220 85 282 100 327C114 367 137 388 165 393C127 393 97 365 84 321C68 268 74 211 92 174Z" fill="#E9FAF2" opacity=".32"/>
+    </g>
+    <g id="back-lighting" data-layer="lighting"><path d="M90 191C78 218 75 245 77 267" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".5"/></g>
+    <g id="back-ear-rims" data-layer="ear-light"><path d="M76 43C89 44 102 51 113 62M257 66C245 67 234 72 224 79" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".38"/></g>
+    <g id="back-float-lines" data-layer="floating-pose"><path d="M72 437C66 443 64 450 65 456M235 438C241 444 242 451 240 457" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/></g>
+  </g>
+  <g id="captions" class="label"><text x="80" y="772" class="small">01 / FRONT</text><text x="80" y="808" class="view-name">正面 · 双叶展开</text><text x="580" y="772" class="small">02 / SIDE</text><text x="580" y="808" class="view-name">侧面 · 豆身前倾</text><text x="1080" y="772" class="small">03 / BACK</text><text x="1080" y="808" class="view-name">背面 · 尾芽镜像</text><text x="800" y="860" text-anchor="middle" font-size="15" fill="#756E86">头顶、眼高、腹底与漂浮基线使用同一坐标；侧视不额外添加配饰。</text></g>
+</svg>

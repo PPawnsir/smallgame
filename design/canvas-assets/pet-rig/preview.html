@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三宠 PetRig · 四相位离线实验室</title>
+<style>
+:root{color-scheme:light;--ink:#293d47;--muted:#657a73;--line:#d7e5df;--mint:#55b698;--paper:#f4f8f6;--purple:#81739f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 "Microsoft YaHei",system-ui,sans-serif}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:28px 32px 20px;border-bottom:1px solid var(--line);background:#fff}
+h1{font-size:25px;line-height:1.2;margin:0 0 8px}header p{margin:0;color:var(--muted)}.badge{flex:none;border:1px solid #b9d9cd;border-radius:99px;padding:6px 12px;color:#387965;font-size:12px;font-weight:700}
+main{max-width:1440px;margin:auto;padding:24px 32px 40px}.controls{display:grid;grid-template-columns:180px 1fr auto;gap:16px;align-items:end;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:20px}
+label.field{display:grid;gap:6px;color:var(--muted);font-size:12px}select,button,input{font:inherit}select{width:100%;padding:9px 10px;border:1px solid #b9cdc5;border-radius:9px;background:#fff;color:var(--ink)}
+.phase-tabs{display:flex;gap:7px;flex-wrap:wrap}.phase-tabs button{min-width:92px}button{cursor:pointer;border:1px solid #b9cdc5;border-radius:9px;background:#fff;color:var(--ink);padding:9px 14px;font-weight:650}button:hover{border-color:var(--mint)}button.active{background:#dff4e9;border-color:var(--mint);color:#246852}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #81739f;outline-offset:2px}
+.play-controls{display:flex;gap:10px;align-items:center}.icon-button{min-width:82px}.scrub{display:grid;grid-template-columns:1fr 92px;gap:12px;align-items:center;grid-column:1/-1}input[type=range]{width:100%;accent-color:var(--mint)}output{font:12px ui-monospace,monospace;text-align:right;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(440px,1.3fr) minmax(320px,.7fr);gap:20px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}.card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border-bottom:1px solid var(--line)}.card-head h2{font-size:16px;margin:0}.card-head small{color:var(--muted)}
+.stage-wrap{padding:22px;background-color:#eef5f1;background-image:linear-gradient(45deg,#e2ece7 25%,transparent 25%),linear-gradient(-45deg,#e2ece7 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e2ece7 75%),linear-gradient(-45deg,transparent 75%,#e2ece7 75%);background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0}
+canvas{display:block;width:min(100%,512px);height:auto;margin:auto;border:1px solid #c9dad3;border-radius:14px;background:rgba(255,255,255,.45)}
+.toggles{display:flex;gap:18px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--line)}.toggles label{display:flex;align-items:center;gap:7px;cursor:pointer}.toggles input{accent-color:var(--purple)}
+.side{display:grid;gap:20px;align-content:start}.phase-copy{padding:16px 18px}.phase-copy strong{display:block;font-size:18px;margin-bottom:5px}.phase-copy p{margin:0;color:var(--muted)}
+.parts{max-height:352px;overflow:auto}.part-row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:10px 16px;border-bottom:1px solid #edf2ef}.part-row:last-child{border:0}.part-id{font:12px ui-monospace,monospace;font-weight:700}.part-meta{font:11px ui-monospace,monospace;color:var(--muted);grid-column:1/-1}.z{font:11px ui-monospace,monospace;color:var(--purple)}.key{color:#c6535a}
+.atlas{margin:20px 0 0}.atlas img{display:block;width:100%;max-height:190px;object-fit:contain;object-position:left top;padding:12px;background:#263a3a}.links{display:flex;justify-content:space-between;gap:12px;padding:13px 18px;color:var(--muted);font-size:12px}a{color:#397d70}code{font-family:ui-monospace,monospace}
+.proof{margin:20px 0 0}.proof-grid{padding:16px 18px;display:grid;gap:16px}.proof-pet{font:700 16px "Microsoft YaHei",sans-serif;color:var(--ink);margin:2px 0 0}.proof-row{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fbfdfc}.proof-label{font:12px ui-monospace,monospace;font-weight:700;color:var(--purple)}.proof-tiles{display:grid;grid-template-columns:repeat(6,minmax(86px,1fr));gap:10px}.proof-tile{margin:0;background:#eef5f1;border:1px solid var(--line);border-radius:10px;padding:6px}.proof-tile canvas{display:block;width:100%;height:auto;border-radius:6px;background:rgba(255,255,255,.55)}.proof-tile figcaption{font:10px ui-monospace,monospace;color:var(--muted);text-align:center;padding-top:4px}.proof-note{margin:0;padding:0 18px 16px;color:var(--muted);font-size:12px}
+@media(max-width:900px){.proof-row{grid-template-columns:1fr}.proof-tiles{grid-template-columns:repeat(3,1fr)}}
+footer{max-width:1440px;margin:auto;padding:0 32px 28px;color:var(--muted);font-size:12px}.status{color:#397d70;font-weight:700}
+@media(max-width:900px){header{align-items:flex-start;flex-direction:column;padding:22px 18px}main{padding:18px}.controls{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.stage-wrap{padding:12px}.badge{align-self:flex-start}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div><h1>三宠 PetRig <span aria-hidden="true">/</span> 四相位实验室</h1><p>真实曲线部件 × Canvas 插值 · 统一 512² 源坐标 · 零网络、零 GIF、零整套序列帧</p></div><span class="badge">LAB ONLY · 不改母版</span></header>
+<main>
+<section class="controls" aria-label="演出控制">
+<label class="field" for="pet-select">选择宠物<select id="pet-select"><option value="pu-tong">蒲瞳 · 叶耳漂浮</option><option value="dou-hao-wei">逗号尾 · 侧身追踪</option><option value="tuan-yi-zai">团翼仔 · 双翼合环</option></select></label>
+<div class="phase-tabs" role="group" aria-label="选择相位"><button data-phase="idle" class="active">idle</button><button data-phase="casting">casting</button><button data-phase="active">active</button><button data-phase="resolve">resolve</button></div>
+<div class="play-controls"><button id="play" class="icon-button" aria-label="暂停演出">暂停</button><button id="terminal" title="跳到当前相位终态">终态</button></div>
+<div class="scrub"><input id="time" type="range" min="0" max="2400" step="1" value="0" aria-label="拖动相位时间"><output id="time-output">0 / 2400 ms</output></div>
+</section>
+<div class="layout">
+<section class="card"><div class="card-head"><h2 id="stage-title">蒲瞳 · idle</h2><small id="stage-status" class="status">PLAYING</small></div><div class="stage-wrap"><canvas id="stage" width="512" height="512" aria-label="三宠 PetRig 动态预览"></canvas></div><div class="toggles"><label><input id="anchors" type="checkbox">锚点 / pivot</label><label><input id="layers" type="checkbox">层级 / bounds</label><label><input id="reduced" type="checkbox">reducedMotion 静态终态</label></div></section>
+<aside class="side"><section class="card"><div class="card-head"><h2>相位契约</h2><small id="easing">sineInOut</small></div><div class="phase-copy"><strong id="phase-name">idle · 呼吸漂浮</strong><p id="phase-description"></p></div></section>
+<section class="card"><div class="card-head"><h2>部件层级</h2><small id="part-count"></small></div><div id="parts" class="parts"></div></section></aside>
+</div>
+<section class="card atlas"><div class="card-head"><h2>当前透明 RGBA atlas</h2><small id="atlas-meta"></small></div><img id="atlas-image" alt="当前宠物透明部件图集"><div class="links"><span>单元间距只用于打包；组装位置由 source bounds + pivot 决定。</span><a href="proof.svg">打开三宠爆炸图 proof.svg</a></div></section>
+<section class="card proof" id="proof-strip-card"><div class="card-head"><h2>多时刻证明 · motion.js 六时刻采样</h2><small>casting / active / resolve × 0/20/40/60/80/100%</small></div><div id="proof-strip" class="proof-grid" aria-label="多时刻动作证明"></div><p class="proof-note">逗号尾与团翼仔连续动作：每格由 <code>motion.sampleMotion</code> 纯函数在对应进度直接采样、按 manifest pivot 契约 Canvas 逐部件绘制；reducedMotion 终态即各相位 100% 帧。直接双击本文件即可离线查看。</p></section>
+</main>
+<footer>生成器 <code>generate.mjs</code> 只读 <code>runtime-assets/pets</code> 与 <code>pet-ip</code>；预览仅加载同目录 classic scripts 和 data URI，可直接双击 file:// 打开。</footer>
+<script src="preview-data.js"></script><script src="motion.js"></script><script src="preview.js"></script>
+<script>
+/* 多时刻 proof：逗号尾/团翼仔 casting/active/resolve 六时刻静态采样，一次性渲染，零动画零网络。 */
+(function () {
+  'use strict';
+  var data = window.PET_RIG_DATA;
+  var motion = window.PetRigMotion;
+  var strip = document.getElementById('proof-strip');
+  if (!data || !motion || !strip) return;
+  var manifest = data.manifest;
+  var MOMENTS = [0, 0.2, 0.4, 0.6, 0.8, 1];
+  var PHASES = ['casting', 'active', 'resolve'];
+  var SUBJECTS = [
+    { petId: 'dou-hao-wei' },
+    { petId: 'tuan-yi-zai' },
+  ];
+  function drawPart(ctx, image, part, state) {
+    if (!image || state.opacity <= 0.002) return;
+    var r = part.sourceRect;
+    ctx.save();
+    ctx.translate(part.pivot.x + state.translate.x, part.pivot.y + state.translate.y);
+    ctx.rotate(state.rotate * Math.PI / 180);
+    ctx.scale(state.scale.x, state.scale.y);
+    ctx.translate(-part.pivot.x, -part.pivot.y);
+    ctx.globalAlpha = state.opacity;
+    ctx.drawImage(image, r.x, r.y, r.width, r.height, part.localOrigin.x, part.localOrigin.y, r.width, r.height);
+    ctx.restore();
+  }
+  function buildStrip(images) {
+    for (var s = 0; s < SUBJECTS.length; s += 1) {
+      var petId = SUBJECTS[s].petId;
+      var pet = manifest.pets[petId];
+      var parts = pet.parts.slice().sort(function (a, b) { return a.zIndex - b.zIndex || (a.id < b.id ? -1 : 1); });
+      var petHead = document.createElement('h3');
+      petHead.className = 'proof-pet';
+      petHead.textContent = pet.name + ' · ' + petId + '（' + parts.length + ' units）';
+      strip.appendChild(petHead);
+      for (var ph = 0; ph < PHASES.length; ph += 1) {
+        var phase = PHASES[ph];
+        var duration = motion.PHASES[phase].durationMs;
+        var row = document.createElement('div');
+        row.className = 'proof-row';
+        var label = document.createElement('div');
+        label.className = 'proof-label';
+        label.textContent = phase + ' · ' + duration + 'ms';
+        var tiles = document.createElement('div');
+        tiles.className = 'proof-tiles';
+        for (var mi = 0; mi < MOMENTS.length; mi += 1) {
+          var progress = MOMENTS[mi];
+          var tile = document.createElement('figure');
+          tile.className = 'proof-tile';
+          var canvas = document.createElement('canvas');
+          canvas.width = 192; canvas.height = 192;
+          var ctx = canvas.getContext('2d');
+          ctx.scale(192 / 512, 192 / 512);
+          var sample = motion.sampleMotion(manifest, petId, phase, Math.round(progress * duration));
+          for (var pi = 0; pi < parts.length; pi += 1) drawPart(ctx, images[petId], parts[pi], sample.parts[parts[pi].id]);
+          var caption = document.createElement('figcaption');
+          caption.textContent = Math.round(progress * 100) + '% · ' + Math.round(sample.timeMs) + 'ms';
+          tile.appendChild(canvas);
+          tile.appendChild(caption);
+          tiles.appendChild(tile);
+        }
+        row.appendChild(label);
+        row.appendChild(tiles);
+        strip.appendChild(row);
+      }
+    }
+  }
+  var images = {};
+  var pending = SUBJECTS.length;
+  SUBJECTS.forEach(function (subject) {
+    var image = new Image();
+    var done = function () { if (--pending === 0) buildStrip(images); };
+    image.onload = done;
+    image.onerror = done;
+    image.src = data.atlases[subject.petId];
+    images[subject.petId] = image;
+  });
+}());
+</script>
+</body></html>

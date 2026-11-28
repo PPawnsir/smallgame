@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
+  <title id="title">蒲瞳六款原创纯黑剪影探索</title>
+  <desc id="desc">六款由独立有机曲线路径构成的豆形漂浮精灵草案，选定第二款展叶深化。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBFAFF"/><stop offset="1" stop-color="#EEF8F4"/>
+    </linearGradient>
+    <style>
+      .panel{fill:#FFFFFF;stroke:#DDD8E8;stroke-width:2}.panel-selected{fill:#F7FCF9;stroke:#65B99E;stroke-width:4}
+      .silhouette{fill:#111318;stroke:none}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.micro{font-size:16px;letter-spacing:2px}.name{font-size:25px;font-weight:700}.note{font-size:16px;fill:#756E86}
+    </style>
+  </defs>
+  <g id="background"><path d="M0 0H1440V1120H0Z" fill="url(#paper)"/></g>
+  <g id="heading" class="label">
+    <text x="64" y="62" font-size="18" letter-spacing="5">PU TONG / SILHOUETTE STUDIES</text>
+    <text x="64" y="108" font-size="34" font-weight="700">蒲瞳 · 六款剪影探索</text>
+    <text x="1376" y="94" text-anchor="end" class="note">豆形身体 / 叶片双耳 / 短距漂浮</text>
+  </g>
+  <g id="panels">
+    <path class="panel" d="M64 146Q64 132 78 132H442Q456 132 456 146V510Q456 524 442 524H78Q64 524 64 510Z"/>
+    <path class="panel-selected" d="M494 146Q494 132 508 132H872Q886 132 886 146V510Q886 524 872 524H508Q494 524 494 510Z"/>
+    <path class="panel" d="M924 146Q924 132 938 132H1302Q1316 132 1316 146V510Q1316 524 1302 524H938Q924 524 924 510Z"/>
+    <path class="panel" d="M64 626Q64 612 78 612H442Q456 612 456 626V990Q456 1004 442 1004H78Q64 1004 64 990Z"/>
+    <path class="panel" d="M494 626Q494 612 508 612H872Q886 612 886 626V990Q886 1004 872 1004H508Q494 1004 494 990Z"/>
+    <path class="panel" d="M924 626Q924 612 938 612H1302Q1316 612 1316 626V990Q1316 1004 1302 1004H938Q924 1004 924 990Z"/>
+  </g>
+  <g id="silhouette-01" class="silhouette" data-name="垂叶" data-body="long-pear" data-ears="low-droop" transform="translate(104 179) scale(.64)">
+    <g id="silhouette-01-ears" data-part="ears">
+      <path data-part="ear-left" d="M119 151C82 148 39 180 29 230C66 242 113 210 139 163C137 155 130 152 119 151Z"/>
+      <path data-part="ear-right" d="M181 145C222 143 263 174 278 221C240 235 198 208 164 163C165 153 171 148 181 145Z"/>
+    </g>
+    <path id="silhouette-01-body" data-part="body" d="M150 120C105 115 73 153 66 218C58 290 74 370 128 407C176 438 230 412 241 345C252 275 231 196 198 151C185 133 169 122 150 120Z"/>
+    <g id="silhouette-01-feet" data-part="hover-feet">
+      <path d="M105 393C88 410 89 435 106 443C126 449 140 425 132 402Z"/>
+      <path d="M184 402C179 424 191 442 208 438C226 429 217 406 202 394Z"/>
+    </g>
+  </g>
+  <g id="silhouette-02" class="silhouette" data-name="展叶" data-body="tilted-bean" data-ears="open-cotyledon" data-selected="true" transform="translate(534 185) scale(.64)">
+    <g id="silhouette-02-ears" data-part="ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z"/>
+    </g>
+    <path id="silhouette-02-body" data-part="body" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z"/>
+    <g id="silhouette-02-feet" data-part="hover-feet">
+      <path d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z"/>
+      <path d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z"/>
+    </g>
+    <path id="silhouette-02-tail" data-part="tail" d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z"/>
+  </g>
+  <g id="silhouette-03" class="silhouette" data-name="立叶" data-body="upright-bean" data-ears="parallel-spears" transform="translate(964 190) scale(.64)">
+    <g id="silhouette-03-ears" data-part="ears">
+      <path data-part="ear-left" d="M125 144C91 103 89 48 116 10C153 42 163 96 149 139C142 146 134 148 125 144Z"/>
+      <path data-part="ear-right" d="M166 140C163 88 187 38 226 18C241 65 222 116 190 151C180 153 171 149 166 140Z"/>
+    </g>
+    <path id="silhouette-03-body" data-part="body" d="M153 126C105 126 70 165 67 238C64 311 75 377 116 410C153 440 214 424 239 376C265 325 255 243 229 187C211 147 185 126 153 126Z"/>
+    <g id="silhouette-03-feet" data-part="hover-feet">
+      <path d="M116 399C97 415 96 443 119 450C140 452 149 430 143 408Z"/>
+      <path d="M179 410C174 432 187 451 207 447C224 435 214 411 201 401Z"/>
+    </g>
+  </g>
+  <g id="silhouette-04" class="silhouette" data-name="回澜" data-body="horizontal-bean" data-ears="swept-back" transform="translate(94 654) scale(.64)">
+    <g id="silhouette-04-ears" data-part="ears">
+      <path data-part="ear-left" d="M176 178C135 157 82 111 76 58C126 61 178 99 207 154C202 170 192 179 176 178Z"/>
+      <path data-part="ear-right" d="M218 160C190 115 190 60 215 25C254 61 266 115 244 169C234 173 225 170 218 160Z"/>
+    </g>
+    <path id="silhouette-04-body" data-part="body" d="M91 175C130 132 214 132 264 177C314 222 302 292 246 332C188 374 102 353 62 302C23 253 47 207 91 175Z"/>
+    <g id="silhouette-04-feet" data-part="hover-feet">
+      <path d="M130 333C116 353 124 376 146 377C166 371 169 350 156 335Z"/>
+      <path d="M221 326C221 350 239 362 256 349C265 331 247 317 232 314Z"/>
+    </g>
+    <path id="silhouette-04-tail" data-part="tail" d="M276 204C316 174 352 182 365 210C338 235 306 239 278 226Z"/>
+  </g>
+  <g id="silhouette-05" class="silhouette" data-name="抱叶" data-body="wide-squat" data-ears="face-framing" transform="translate(534 652) scale(.64)">
+    <g id="silhouette-05-ears" data-part="ears">
+      <path data-part="ear-left" d="M121 132C75 115 34 139 24 185C31 232 66 263 98 250C121 224 135 176 121 132Z"/>
+      <path data-part="ear-right" d="M189 129C234 110 277 136 286 180C282 226 250 258 217 247C192 220 177 173 189 129Z"/>
+    </g>
+    <path id="silhouette-05-body" data-part="body" d="M151 119C98 117 58 154 51 222C42 296 69 355 124 377C177 399 238 376 258 323C282 260 258 184 213 145C195 129 174 120 151 119Z"/>
+    <g id="silhouette-05-feet" data-part="hover-feet">
+      <path d="M83 355C68 374 75 400 101 404C126 406 139 385 128 366Z"/>
+      <path d="M183 369C176 392 194 409 219 401C239 389 231 365 211 354Z"/>
+    </g>
+  </g>
+  <g id="silhouette-06" class="silhouette" data-name="倾听" data-body="s-curve" data-ears="one-up-one-folded" transform="translate(964 670) scale(.64)">
+    <g id="silhouette-06-ears" data-part="ears">
+      <path data-part="ear-left" d="M123 145C84 113 66 63 82 20C125 38 153 88 148 135C142 145 133 149 123 145Z"/>
+      <path data-part="ear-right" d="M171 138C207 113 251 122 273 153C253 187 211 192 176 167C167 158 166 148 171 138Z"/>
+    </g>
+    <path id="silhouette-06-body" data-part="body" d="M151 127C110 119 77 150 75 207C73 263 101 287 91 334C80 385 107 425 155 430C205 435 239 402 232 353C224 300 205 278 218 229C231 180 196 136 151 127Z"/>
+    <g id="silhouette-06-feet" data-part="hover-feet">
+      <path d="M118 409C101 429 110 453 133 453C153 444 153 422 141 409Z"/>
+      <path d="M190 410C183 430 196 445 213 437C226 423 213 405 200 399Z"/>
+    </g>
+    <path id="silhouette-06-tail" data-part="tail" d="M225 327C267 303 289 329 271 354C256 375 228 365 235 348C240 337 252 341 250 330Z"/>
+  </g>
+  <g id="captions" class="label">
+    <text x="88" y="174" class="micro">01 / LOW LEAF</text><text x="88" y="494" class="name">垂叶 · 长豆</text><text x="88" y="518" class="note">低耳重心 / 温和但轮廓偏沉</text>
+    <text x="518" y="174" class="micro">02 / OPEN LEAF · SELECTED</text><text x="518" y="494" class="name">展叶 · 斜豆</text><text x="518" y="518" class="note">双叶展开 / 重心清楚 / 深化选定</text>
+    <text x="948" y="174" class="micro">03 / SPEAR LEAF</text><text x="948" y="494" class="name">立叶 · 直豆</text><text x="948" y="518" class="note">纵向修长 / 警惕感强于安静感</text>
+    <text x="88" y="654" class="micro">04 / BACK SWEEP</text><text x="88" y="974" class="name">回澜 · 横豆</text><text x="88" y="998" class="note">后掠动势 / 横向比例偏离主设定</text>
+    <text x="518" y="654" class="micro">05 / HUG LEAF</text><text x="518" y="974" class="name">抱叶 · 宽豆</text><text x="518" y="998" class="note">低耳抱脸 / 宽厚但耳身易粘连</text>
+    <text x="948" y="654" class="micro">06 / LISTENING LEAF</text><text x="948" y="974" class="name">倾听 · 曲豆</text><text x="948" y="998" class="note">一立一折 / S 曲线削弱豆形稳定</text>
+  </g>
+  <g id="footer" class="label"><text x="64" y="1064" class="note">全部草案保留 · 黑色仅用于轮廓判断 · 深化款：02 展叶</text><text x="1376" y="1064" text-anchor="end" class="micro">ORIGINAL PATH STUDY / 2026-11-19</text></g>
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="582" viewBox="0 0 568 582" role="img" aria-labelledby="title desc">
+<title id="title">蒲瞳 PetRig 部件图集</title><desc id="desc">全部曲线来自指定正面与动作母版；每单元统一 512 源坐标、8px 透明边距及独立 pivot/zIndex。</desc>
+<defs>
+    <linearGradient id="pu-tong-mint-body" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="pu-tong-leaf-purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <radialGradient id="pu-tong-ground-shadow"><stop stop-color="#756A91" stop-opacity=".22"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}
+    </style>
+  
+<g id="pu-tong-figure" data-view="front" transform="translate(88 6)">
+    <path id="pu-tong-shadow" data-layer="floating-shadow" d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#pu-tong-ground-shadow)"/>
+    <g id="pu-tong-ears" data-layer="ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#pu-tong-leaf-purple)" class="outline"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#pu-tong-leaf-purple)" class="outline"/>
+      <path data-part="ear-left-inner" d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/>
+      <path data-part="ear-right-inner" d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/>
+      <path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="pu-tong-tail" data-layer="tail"><path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/></g>
+    <g id="pu-tong-feet" data-layer="hover-feet"><path data-part="foot-left" d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/><path data-part="foot-right" d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g>
+    <g id="pu-tong-body" data-layer="body">
+      <path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#pu-tong-mint-body)" class="outline"/>
+      <path data-part="body-shade" d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/>
+      <path data-part="belly-light" d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/>
+    </g>
+    <g id="pu-tong-lighting" data-layer="lighting"><path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".58"/><path d="M83 286C84 293 85 299 87 305" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".42"/></g>
+    <g id="pu-tong-ear-rims" data-layer="ear-light"><path d="M75 42C88 42 102 50 114 62" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".48"/><path d="M258 65C246 66 234 71 223 79" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".42"/></g>
+    <g id="pu-tong-face" data-layer="facial-features">
+      <g id="pu-tong-brows" data-feature="brows"><path d="M94 215C102 209 113 208 121 212M179 211C188 207 199 209 205 215" class="detail" stroke="#58766F"/></g>
+      <g id="pu-tong-eyes" data-feature="eyes" class="ink">
+        <path data-part="eye-left" d="M108 227C96 227 90 240 93 254C96 270 108 277 119 268C130 259 128 241 120 232C117 229 113 227 108 227Z"/>
+        <path data-part="eye-right" d="M190 226C178 226 172 239 174 253C176 269 188 277 200 269C212 261 211 242 203 232C200 228 195 226 190 226Z"/>
+      </g>
+      <g id="pu-tong-eye-highlights" data-feature="round-comma-highlights" fill="#FFFFFF">
+        <path data-highlight="round" d="M102 235C97 236 96 243 100 246C105 249 111 245 110 240C109 236 106 234 102 235Z"/>
+        <path data-highlight="comma" d="M115 249C120 247 124 251 122 256C121 260 117 263 113 262C116 259 117 256 115 254C112 253 112 250 115 249Z"/>
+        <path data-highlight="round" d="M184 234C179 235 178 242 182 245C187 248 193 244 192 239C191 235 188 233 184 234Z"/>
+        <path data-highlight="comma" d="M197 248C202 246 206 250 204 255C203 259 199 262 195 261C198 258 199 255 197 253C194 252 194 249 197 248Z"/>
+      </g>
+      <g id="pu-tong-nose-mouth" data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path d="M153 285V290M153 290C148 298 139 296 137 291M153 290C158 298 168 297 171 291" fill="none" class="detail" stroke="#344A52"/></g>
+      <g id="pu-tong-cheeks" data-feature="cheeks"><path d="M78 282C85 278 92 279 97 283M207 282C214 278 222 279 227 283" fill="none" stroke="#B28FB7" stroke-width="5" stroke-linecap="round" opacity=".55"/></g>
+    </g>
+    <g id="pu-tong-twin-sprout" data-feature="twin-sprout" data-pair="two-buds">
+      <path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/>
+      <path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/>
+      <path d="M152 194C151 188 151 183 151 177" fill="none" stroke="#344A52" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="pu-tong-float-lines" data-layer="floating-pose"><path d="M72 437C66 443 64 450 65 456M235 438C241 444 242 451 240 457" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/></g>
+  </g>
+
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF7FF"/><stop offset=".55" stop-color="#F0F5FF"/><stop offset="1" stop-color="#ECF8F3"/></linearGradient>
+    <linearGradient id="mint-body" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="leaf-purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <radialGradient id="ground-shadow"><stop stop-color="#756A91" stop-opacity=".2"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.name{font-size:24px;font-weight:700}.note{font-size:15px;fill:#756E86}.tag{font-size:13px;fill:#55756D;letter-spacing:1px}.panel{fill:#FFFFFF;stroke:#DED8E9;stroke-width:2}.motion{fill:none;stroke:#9B8EB6;stroke-width:3;stroke-linecap:round;stroke-dasharray:5 8}.sight{fill:none;stroke:#55B698;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:3 8;opacity:.65}
+    </style>
+    <g id="action-master-ears">
+      <path d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#leaf-purple)" class="outline"/><path d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#leaf-purple)" class="outline"/>
+      <path d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/><path d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/><path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="action-master-body">
+      <path d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#ground-shadow)"/><path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/>
+      <g data-layer="hover-feet"><path d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/><path d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g>
+      <g data-layer="body-shell"><path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#mint-body)" class="outline"/><path d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/><path d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/></g>
+      <g data-layer="lighting"><path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".58"/></g>
+    </g>
+    <g id="action-twin-sprout" data-pair="two-buds"><path data-bud="left" d="M149 187C134 185 124 173 127 157C141 158 151 169 152 183Z" fill="#55B698" class="outline" stroke-width="3"/><path data-bud="right" d="M154 184C155 168 165 156 179 155C181 170 172 184 156 189Z" fill="#8D7AAF" class="outline" stroke-width="3"/><path d="M152 194C151 188 151 183 151 177" class="detail"/></g>
+    <g id="action-face-idle">
+      <path data-feature="brows" d="M94 215C102 209 113 208 121 212M179 211C188 207 199 209 205 215" class="detail" stroke="#58766F"/>
+      <g data-feature="eyes" class="ink"><path d="M108 227C96 227 90 240 93 254C96 270 108 277 119 268C130 259 128 241 120 232C117 229 113 227 108 227Z"/><path d="M190 226C178 226 172 239 174 253C176 269 188 277 200 269C212 261 211 242 203 232C200 228 195 226 190 226Z"/></g>
+      <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M102 235C97 236 96 243 100 246C105 249 111 245 110 240C109 236 106 234 102 235Z"/><path data-highlight="comma" d="M115 249C120 247 124 251 122 256C121 260 117 263 113 262C116 259 117 256 115 254C112 253 112 250 115 249Z"/><path data-highlight="round" d="M184 234C179 235 178 242 182 245C187 248 193 244 192 239C191 235 188 233 184 234Z"/><path data-highlight="comma" d="M197 248C202 246 206 250 204 255C203 259 199 262 195 261C198 258 199 255 197 253C194 252 194 249 197 248Z"/></g>
+      <path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-feature="nose-mouth" d="M153 285V290M153 290C148 298 139 296 137 291M153 290C158 298 168 297 171 291" class="detail" stroke="#344A52"/>
+    </g>
+    <g id="action-face-gaze">
+      <path data-feature="brows" d="M96 213C105 208 115 208 123 212M181 210C190 206 200 208 207 213" class="detail" stroke="#58766F"/>
+      <g data-feature="eyes" class="ink"><path d="M113 227C101 227 95 240 98 254C101 270 113 277 124 268C135 259 133 241 125 232C122 229 118 227 113 227Z"/><path d="M195 226C183 226 177 239 179 253C181 269 193 277 205 269C217 261 216 242 208 232C205 228 200 226 195 226Z"/></g>
+      <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M107 235C102 236 101 243 105 246C110 249 116 245 115 240C114 236 111 234 107 235Z"/><path data-highlight="comma" d="M120 249C125 247 129 251 127 256C126 260 122 263 118 262C121 259 122 256 120 254C117 253 117 250 120 249Z"/><path data-highlight="round" d="M189 234C184 235 183 242 187 245C192 248 198 244 197 239C196 235 193 233 189 234Z"/><path data-highlight="comma" d="M202 248C207 246 211 250 209 255C208 259 204 262 200 261C203 258 204 255 202 253C199 252 199 249 202 248Z"/></g>
+      <path d="M153 278C157 274 163 275 166 279C164 285 157 287 153 282Z" fill="#81739F"/><path data-feature="nose-mouth" d="M159 285V290M159 290C154 297 147 296 144 292M159 290C164 297 172 296 175 291" class="detail" stroke="#344A52"/>
+    </g>
+    <g id="memory-seed"><path d="M0-20C17-18 24-3 15 12C8 25-10 24-17 11C-25-4-15-19 0-20Z" fill="#DDF7EA" stroke="#344A52" stroke-width="3"/><path d="M-7-6C0-12 10-7 9 2C8 9 1 13-5 9" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="gaze-range-symbol"><path d="M-20-40C-50-29-57 18-26 42M20-40C50-29 57 18 26 42" fill="none" stroke="#81739F" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 7"/><path data-bud="left" d="M-2-40C-15-41-23-51-20-62C-8-60-1-52 0-43Z" fill="#55B698" stroke="#344A52" stroke-width="2.5"/><path data-bud="right" d="M3-42C5-54 14-62 25-60C25-49 16-41 4-38Z" fill="#8D7AAF" stroke="#344A52" stroke-width="2.5"/><path d="M-19 49C-6 55 7 55 20 49" fill="none" stroke="#55B698" stroke-width="3" stroke-linecap="round"/></g>
+    <!-- ACTION_CORE -->
+  
+
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FAF7FF"/><stop offset=".55" stop-color="#F1F5FF"/><stop offset="1" stop-color="#ECF8F3"/></linearGradient>
+    <linearGradient id="mint-body" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="leaf-purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <radialGradient id="ground-shadow"><stop stop-color="#756A91" stop-opacity=".2"/><stop offset="1" stop-color="#756A91" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.name{font-size:25px;font-weight:700}.note{font-size:15px;fill:#756E86}.tag{font-size:13px;fill:#55756D;letter-spacing:1px}.panel{fill:#FFFFFF;stroke:#DED8E9;stroke-width:2}
+    </style>
+    <g id="expression-master-ears">
+      <path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#leaf-purple)" class="outline"/>
+      <path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#leaf-purple)" class="outline"/>
+      <path d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/>
+      <path d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/>
+      <path class="detail" d="M80 50C99 77 119 100 139 128M257 69C230 91 210 114 193 145"/>
+    </g>
+    <g id="expression-master-body">
+      <path data-layer="floating-shadow" d="M55 477C89 458 212 458 247 477C213 499 89 499 55 477Z" fill="url(#ground-shadow)"/>
+      <g data-layer="tail"><path d="M238 318C269 301 288 316 277 338C269 356 247 357 244 343C242 334 253 329 248 324Z" fill="#A393C2" class="outline"/></g>
+      <g data-layer="hover-feet"><path d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/><path d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g>
+      <g data-layer="body-shell">
+        <path data-part="body-shell" d="M150 126C99 118 62 163 57 239C51 319 81 393 145 414C207 435 253 391 250 315C248 251 231 177 191 143C178 132 164 127 150 126Z" fill="url(#mint-body)" class="outline"/>
+        <path d="M212 170C239 218 249 286 238 338C228 389 194 417 151 413C204 435 253 391 250 315C248 251 231 177 191 143Z" fill="#6FAE9D" opacity=".22"/>
+        <path d="M100 303C112 350 137 378 172 382C199 385 217 372 226 351C211 397 179 414 145 402C105 387 83 349 79 306Z" fill="#E7FAF0" opacity=".36"/>
+      </g>
+      <g data-layer="lighting"><path d="M89 191C76 216 73 246 76 269" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".58"/><path d="M83 286C84 293 85 299 87 305" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".42"/></g>
+      <g data-layer="floating-pose"><path d="M72 437C66 443 64 450 65 456M235 438C241 444 242 451 240 457" fill="none" stroke="#9B8EB6" stroke-width="3" stroke-linecap="round"/></g>
+    </g>
+  
+<g id="pu-tong-joy-face">
+        <g data-feature="brows"><path d="M90 211C101 201 116 201 127 209M174 208C186 199 201 201 211 211" class="detail" stroke="#58766F"/></g>
+        <g data-feature="eyes" class="ink"><path data-part="eye-left" d="M90 252C98 224 121 222 132 248C120 239 104 240 90 252Z"/><path data-part="eye-right" d="M171 248C182 222 205 224 213 252C199 240 183 239 171 248Z"/></g>
+        <g data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M102 232C98 233 98 238 101 240C105 241 109 238 108 235C107 232 105 231 102 232Z"/><path data-highlight="comma" d="M116 233C121 231 125 234 123 238C122 241 119 243 115 242C118 240 119 237 116 236C114 236 114 234 116 233Z"/><path data-highlight="round" d="M187 232C183 233 183 238 186 240C190 241 194 238 193 235C192 232 190 231 187 232Z"/><path data-highlight="comma" d="M201 233C206 231 210 234 208 238C207 241 204 243 200 242C203 240 204 237 201 236C199 236 199 234 201 233Z"/></g>
+        <g data-feature="nose-mouth"><path d="M147 278C151 274 157 275 160 279C158 285 151 287 147 282Z" fill="#81739F"/><path data-part="mouth" d="M128 289C141 301 165 301 179 289C177 316 163 328 152 328C140 327 130 313 128 289Z" fill="#344A52"/><path d="M139 314C147 306 161 306 169 314C160 325 148 326 139 314Z" fill="#D99FB4"/></g>
+        <path data-feature="cheeks" d="M73 282C83 274 96 275 103 282M202 281C212 274 225 275 233 283" fill="none" stroke="#B28FB7" stroke-width="7" stroke-linecap="round" opacity=".62"/>
+      </g><style>.catalog-cell rect{fill:#f7faf9;stroke:#cadbd5}.catalog-cell text{font:10px monospace;fill:#344a52}.catalog-title{font:700 20px sans-serif;fill:#344a52}.catalog-note{font:11px sans-serif;fill:#657a73}</style></defs>
+<text class="catalog-title" x="24" y="34">蒲瞳 · PetRig parts</text><text class="catalog-note" x="24" y="58">source frame 512² · pivot metadata in manifest.json · verbatim curved paths</text>
+<symbol id="part-shadow" viewBox="0 0 512 512"><g transform="translate(88 6)"><use href="#pu-tong-shadow"/></g></symbol>
+<symbol id="part-tail" viewBox="0 0 512 512"><g transform="translate(88 6)"><use href="#pu-tong-tail"/></g></symbol>
+<symbol id="part-ear-left" viewBox="0 0 512 512"><g transform="translate(88 6)"><path data-part="ear-left" d="M128 145C91 127 54 76 67 28C112 32 148 78 150 133C145 142 138 146 128 145Z" fill="url(#pu-tong-leaf-purple)" class="outline"/><path data-part="ear-left-inner" d="M127 125C103 105 79 70 75 45C103 55 130 88 139 121Z" fill="#EDE6F7" opacity=".72"/><path class="detail" d="M80 50C99 77 119 100 139 128"/><path d="M75 42C88 42 102 50 114 62" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".48"/></g></symbol>
+<symbol id="part-ear-right" viewBox="0 0 512 512"><g transform="translate(88 6)"><path data-part="ear-right" d="M171 137C184 82 235 43 275 56C282 101 247 148 192 164C180 158 173 149 171 137Z" fill="url(#pu-tong-leaf-purple)" class="outline"/><path data-part="ear-right-inner" d="M190 137C205 99 237 72 261 65C258 96 233 129 201 147Z" fill="#DCD2EC" opacity=".8"/><path class="detail" d="M257 69C230 91 210 114 193 145"/><path d="M258 65C246 66 234 71 223 79" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".42"/></g></symbol>
+<symbol id="part-foot-left" viewBox="0 0 512 512"><g transform="translate(88 6)"><path data-part="foot-left" d="M101 393C86 411 85 439 104 446C126 451 140 424 133 403Z" fill="#91CDB7" class="outline"/></g></symbol>
+<symbol id="part-foot-right" viewBox="0 0 512 512"><g transform="translate(88 6)"><path data-part="foot-right" d="M186 405C181 430 195 449 214 440C228 426 215 403 204 396Z" fill="#91CDB7" class="outline"/></g></symbol>
+<symbol id="part-body" viewBox="0 0 512 512"><g transform="translate(88 6)"><use href="#pu-tong-body"/><use href="#pu-tong-lighting"/></g></symbol>
+<symbol id="part-head" viewBox="0 0 512 512"><g transform="translate(88 6)"><use href="#pu-tong-face"/><use href="#pu-tong-twin-sprout"/></g></symbol>
+<symbol id="part-expression-joy" viewBox="0 0 512 512"><g transform="translate(88 6)"><use href="#pu-tong-joy-face"/><use href="#pu-tong-twin-sprout"/></g></symbol>
+<g class="catalog-cell"><rect x="24" y="96" width="124" height="134" rx="10"/><use href="#part-shadow" x="30" y="98" width="112" height="112"/><text x="86" y="223" text-anchor="middle">shadow · z0</text></g>
+<g class="catalog-cell"><rect x="160" y="96" width="124" height="134" rx="10"/><use href="#part-tail" x="166" y="98" width="112" height="112"/><text x="222" y="223" text-anchor="middle">tail · z10</text></g>
+<g class="catalog-cell"><rect x="296" y="96" width="124" height="134" rx="10"/><use href="#part-ear-left" x="302" y="98" width="112" height="112"/><text x="358" y="223" text-anchor="middle">ear-left · z20</text></g>
+<g class="catalog-cell"><rect x="432" y="96" width="124" height="134" rx="10"/><use href="#part-ear-right" x="438" y="98" width="112" height="112"/><text x="494" y="223" text-anchor="middle">ear-right · z20</text></g>
+<g class="catalog-cell"><rect x="24" y="250" width="124" height="134" rx="10"/><use href="#part-foot-left" x="30" y="252" width="112" height="112"/><text x="86" y="377" text-anchor="middle">foot-left · z30</text></g>
+<g class="catalog-cell"><rect x="160" y="250" width="124" height="134" rx="10"/><use href="#part-foot-right" x="166" y="252" width="112" height="112"/><text x="222" y="377" text-anchor="middle">foot-right · z30</text></g>
+<g class="catalog-cell"><rect x="296" y="250" width="124" height="134" rx="10"/><use href="#part-body" x="302" y="252" width="112" height="112"/><text x="358" y="377" text-anchor="middle">body · z40</text></g>
+<g class="catalog-cell"><rect x="432" y="250" width="124" height="134" rx="10"/><use href="#part-head" x="438" y="252" width="112" height="112"/><text x="494" y="377" text-anchor="middle">head · z50</text></g>
+<g class="catalog-cell"><rect x="24" y="404" width="124" height="134" rx="10"/><use href="#part-expression-joy" x="30" y="406" width="112" height="112"/><text x="86" y="531" text-anchor="middle">expression-joy · z51</text></g>
+</svg>
+

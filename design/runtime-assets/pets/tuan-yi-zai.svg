@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">团翼仔 · 运行时正面形象</title>
+  <desc id="desc">从 design/pet-ip/tuan-yi-zai/turnaround.svg 团绒括翼款正面视图逐字提取：圆滚珊瑚橙身体、晴空蓝括号双翼、翼根成对菱滴双生纹、悬浮圆瓣与眼部双高光，置于透明 512 方形画布；母版不改。</desc>
+  <metadata>Source: design/pet-ip/tuan-yi-zai/turnaround.svg #view-front. Path data and layers are preserved verbatim; only the square canvas transform translate(38 -93) scale(1.4) is added.</metadata>
+  <defs>
+    <linearGradient id="tyz-coral-body" x1=".15" y1="0" x2=".85" y2="1"><stop stop-color="#FFC1A6"/><stop offset=".48" stop-color="#F47F67"/><stop offset="1" stop-color="#D95F55"/></linearGradient>
+    <linearGradient id="tyz-sky-wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DDF5FC"/><stop offset=".5" stop-color="#79CDE8"/><stop offset="1" stop-color="#3FA9D0"/></linearGradient>
+    <radialGradient id="tyz-ground-shadow"><stop stop-color="#47798B" stop-opacity=".22"/><stop offset="1" stop-color="#47798B" stop-opacity="0"/></radialGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#526C78;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ink{fill:#293D47}
+    </style>
+  </defs>
+  <g id="tuan-yi-zai-figure" data-view="front" transform="translate(38 -93) scale(1.4)">
+    <path id="tyz-shadow" data-layer="floating-shadow" d="M24 395C66 375 234 375 276 395C236 419 66 419 24 395Z" fill="url(#tyz-ground-shadow)"/>
+    <g id="tyz-wings" data-layer="bracket-wings">
+      <path data-part="wing-left" d="M87 130C57 101 25 111 13 147C-3 191 12 250 58 282C74 293 91 286 96 270C68 244 56 211 61 179C64 157 76 146 94 151Z" fill="url(#tyz-sky-wing)" class="outline"/>
+      <path data-part="wing-right" d="M213 130C243 101 275 111 287 147C303 191 288 250 242 282C226 293 209 286 204 270C232 244 244 211 239 179C236 157 224 146 206 151Z" fill="url(#tyz-sky-wing)" class="outline"/>
+      <path data-part="wing-left-light" d="M29 145C18 181 28 222 51 248" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+      <path data-part="wing-right-light" d="M271 145C282 181 272 222 249 248" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".42"/>
+      <path class="detail" d="M76 154C63 184 68 224 88 252M224 154C237 184 232 224 212 252" stroke="#367F9F"/>
+    </g>
+    <g id="tyz-lobes" data-layer="hover-lobes"><path data-lobe="left" d="M112 309C96 327 100 352 119 357C139 357 148 335 138 316Z" fill="#E97561" class="outline"/><path data-lobe="right" d="M174 319C166 340 179 359 198 353C215 344 208 322 194 309Z" fill="#F58C71" class="outline"/></g>
+    <g id="tyz-body" data-layer="body"><path data-part="body-shell" d="M150 82C105 80 76 115 72 173C67 237 87 303 137 326C184 348 229 316 237 254C245 195 226 128 190 96C178 86 164 82 150 82Z" fill="url(#tyz-coral-body)" class="outline"/><path data-part="body-shade" d="M190 97C225 133 241 195 232 251C224 306 188 337 143 326C184 348 229 316 237 254C245 195 226 128 190 96Z" fill="#B94E4B" opacity=".2"/><path data-part="belly-light" d="M96 244C108 287 136 313 168 313C194 313 213 299 225 278C215 320 182 340 146 325C111 311 91 281 96 244Z" fill="#FFD4BC" opacity=".34"/></g>
+    <g id="tyz-lighting" data-layer="lighting"><path d="M101 125C86 153 82 183 85 208" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".55"/><path d="M88 226C90 234 92 241 95 247" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".38"/></g>
+    <g id="tyz-twin-drops" data-feature="twin-drops" data-pair="wing-drops" data-location="wing-roots"><path data-mark="left" d="M48 174C36 184 34 199 45 210C58 205 64 192 58 180C55 176 52 174 48 174Z" fill="#F47F67" stroke="#344A52" stroke-width="3"/><path data-mark="right" d="M252 174C264 184 266 199 255 210C242 205 236 192 242 180C245 176 248 174 252 174Z" fill="#2E91BA" stroke="#344A52" stroke-width="3"/><path d="M45 184C42 189 42 194 44 198M255 184C258 189 258 194 256 198" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".6"/></g>
+    <g id="tyz-face" data-layer="facial-features">
+      <g data-feature="brows"><path d="M94 174C103 167 115 167 124 172M176 172C185 167 197 167 206 174" class="detail"/></g>
+      <g id="tyz-eyes" data-feature="eyes" class="ink"><path data-part="eye-left" d="M111 187C98 187 91 200 94 216C97 232 110 239 122 230C134 221 132 203 124 193C120 189 116 187 111 187Z"/><path data-part="eye-right" d="M189 187C176 187 169 200 172 216C175 232 188 239 200 230C212 221 210 203 202 193C198 189 194 187 189 187Z"/></g>
+      <g id="tyz-eye-highlights" data-feature="round-comma-highlights" fill="#FFFFFF"><path data-highlight="round" d="M104 195C99 196 98 203 102 206C107 209 113 205 112 200C111 196 108 194 104 195Z"/><path data-highlight="comma" d="M117 211C122 209 126 213 124 218C122 223 118 225 114 224C117 221 119 217 116 215C113 214 114 212 117 211Z"/><path data-highlight="round" d="M182 195C177 196 176 203 180 206C185 209 191 205 190 200C189 196 186 194 182 195Z"/><path data-highlight="comma" d="M195 211C200 209 204 213 202 218C200 223 196 225 192 224C195 221 197 217 194 215C191 214 192 212 195 211Z"/></g>
+      <g data-feature="mouth"><path d="M143 246C147 242 153 242 157 246C155 252 147 253 143 248Z" fill="#2E91BA"/><path d="M150 252V257M150 257C144 264 136 262 133 257M150 257C156 264 164 262 167 257" class="detail" stroke="#344A52"/></g>
+      <path data-feature="cheeks" d="M91 249C98 245 106 246 111 250M189 250C195 246 203 245 210 249" fill="none" stroke="#C6535A" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+    </g>
+    <g id="tyz-flight-lines" data-layer="floating-pose"><path d="M83 365C77 371 76 378 78 384M218 365C224 371 225 378 223 384" fill="none" stroke="#63B9D8" stroke-width="3" stroke-linecap="round"/></g>
+  </g>
+</svg>

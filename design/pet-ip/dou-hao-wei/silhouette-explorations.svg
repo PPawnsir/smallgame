@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" role="img" aria-labelledby="title desc">
+  <title id="title">逗号尾四款原创纯黑剪影探索</title>
+  <desc id="desc">四款低重心四足拾忆灵，以不同体长、磁感鳍、步态和逗号大尾形成独立轮廓，选定02稳足回针。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF9EF"/><stop offset=".55" stop-color="#F7F4ED"/><stop offset="1" stop-color="#EDF5F3"/></linearGradient>
+    <style>
+      .panel{fill:#FFFFFF;stroke:#E7DCCB;stroke-width:2}.panel-selected{fill:#FFFCF4;stroke:#D5A24F;stroke-width:4}
+      .silhouette{fill:#111318;stroke:none}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.micro{font-size:14px;letter-spacing:2px}.name{font-size:24px;font-weight:700}.note{font-size:14px;fill:#796B5E}
+    </style>
+  </defs>
+  <g id="background"><path d="M0 0H1600V820H0Z" fill="url(#paper)"/></g>
+  <g id="heading" class="label"><text x="56" y="50" font-size="15" letter-spacing="5">DOU HAO WEI / SILHOUETTE STUDIES</text><text x="56" y="94" font-size="34" font-weight="700">逗号尾 · 四款低伏剪影</text><text x="1544" y="84" text-anchor="end" class="note">四足着地 / 磁感鳍 / 回勾大尾 / 不靠配饰</text></g>
+  <g id="panels">
+    <path class="panel" d="M66 140H394Q410 140 410 156V724Q410 740 394 740H66Q50 740 50 724V156Q50 140 66 140Z"/>
+    <path class="panel-selected" d="M456 140H784Q800 140 800 156V724Q800 740 784 740H456Q440 740 440 724V156Q440 140 456 140Z"/>
+    <path class="panel" d="M846 140H1174Q1190 140 1190 156V724Q1190 740 1174 740H846Q830 740 830 724V156Q830 140 846 140Z"/>
+    <path class="panel" d="M1236 140H1564Q1580 140 1580 156V724Q1580 740 1564 740H1236Q1220 740 1220 724V156Q1220 140 1236 140Z"/>
+  </g>
+  <g id="silhouette-01" class="silhouette" data-name="伏地满弓" data-body="long-low" data-tail="high-arch" transform="translate(54 238) scale(.84)">
+    <path data-part="body" d="M70 205C110 160 190 150 250 165C280 135 330 128 360 150C390 172 392 210 370 236C350 258 320 265 292 264C260 300 190 318 125 300C70 286 40 250 70 205Z"/>
+    <path data-part="comma-tail" d="M90 250C45 250 15 225 12 185C8 135 38 85 82 62C120 42 155 52 164 80C172 105 150 125 128 117C112 111 110 96 118 85C85 95 66 128 73 157C80 186 105 194 126 205C135 228 119 246 90 250Z"/>
+    <g data-part="sensor-fins"><path data-part="fin-rear" d="M265 157C245 139 239 113 253 98C277 100 295 119 298 143C289 154 278 159 265 157Z"/><path data-part="fin-front" d="M326 139C330 111 350 94 374 98C384 120 372 143 348 154C337 152 330 147 326 139Z"/></g>
+    <g data-part="quadruped-feet"><path data-foot="rear-far" d="M91 266C75 288 74 329 88 346C104 356 130 351 137 337C139 316 128 286 113 269Z"/><path data-foot="front-far" d="M260 254C248 278 251 320 266 339C282 349 307 342 312 327C312 305 298 275 283 257Z"/><path data-foot="rear-near" d="M139 285C124 310 128 351 145 368C164 378 188 368 191 351C189 329 174 301 158 286Z"/><path data-foot="front-near" d="M300 252C290 281 298 326 316 348C334 359 359 348 361 331C356 304 340 274 323 255Z"/></g>
+  </g>
+  <g id="silhouette-02" class="silhouette" data-name="稳足回针" data-body="compact-stride" data-tail="return-hook" data-selected="true" transform="translate(444 230) scale(.86)">
+    <path data-part="body" d="M93 170C128 139 184 132 226 145C248 119 285 106 318 120C351 134 365 165 356 199C350 224 333 241 310 250C297 278 273 300 238 310C194 323 137 314 102 291C72 272 60 238 67 208C71 191 80 179 93 170Z"/>
+    <path data-part="comma-tail" d="M92 246C54 250 26 228 18 195C8 154 24 109 56 82C80 61 111 59 127 76C143 94 135 118 117 124C99 130 85 118 88 103C67 119 63 148 77 168C90 186 111 187 126 194C137 216 122 239 92 246Z"/>
+    <g data-part="sensor-fins"><path data-part="fin-rear" d="M254 132C232 118 224 91 237 73C262 73 283 91 288 117C280 130 268 135 254 132Z"/><path data-part="fin-front" d="M309 119C311 90 332 69 357 72C369 95 358 122 334 136C322 134 314 128 309 119Z"/></g>
+    <g data-part="quadruped-feet"><path data-foot="rear-far" d="M94 270C83 291 82 330 91 348C101 360 124 358 131 346C136 326 130 297 119 278Z"/><path data-foot="front-far" d="M232 280C222 302 224 338 234 354C247 364 267 358 272 345C275 324 266 297 255 282Z"/><path data-foot="rear-near" d="M132 292C118 315 118 353 130 372C143 386 169 381 176 365C179 343 169 312 155 294Z"/><path data-foot="front-near" d="M270 274C259 303 263 345 278 367C293 380 320 373 325 355C325 331 311 296 297 278Z"/></g>
+  </g>
+  <g id="silhouette-03" class="silhouette" data-name="探头问号" data-body="raised-head" data-tail="upright-question" transform="translate(834 215) scale(.86)">
+    <path data-part="body" d="M86 207C125 174 184 169 229 184C239 151 250 112 280 88C309 65 347 73 363 102C381 134 366 170 337 188C320 199 307 215 302 238C293 282 254 309 202 314C151 319 102 302 77 270C60 248 64 225 86 207Z"/>
+    <path data-part="comma-tail" d="M97 256C65 258 40 241 34 214C26 177 39 137 65 107C84 85 104 63 104 39C104 17 122 4 141 12C162 21 166 47 151 62C139 74 122 70 117 57C101 79 98 107 110 128C122 150 143 161 145 188C148 224 128 251 97 256Z"/>
+    <g data-part="sensor-fins"><path data-part="fin-rear" d="M262 100C241 83 238 57 254 42C278 47 293 67 291 91C282 101 272 104 262 100Z"/><path data-part="fin-front" d="M322 79C330 51 353 38 375 47C380 72 365 92 341 99C331 94 325 88 322 79Z"/></g>
+    <g data-part="quadruped-feet"><path data-foot="rear-far" d="M91 275C82 298 86 337 100 353C114 362 134 354 138 340C136 318 125 291 112 277Z"/><path data-foot="front-far" d="M239 271C230 298 237 337 253 353C269 360 287 349 288 334C283 311 270 285 256 272Z"/><path data-foot="rear-near" d="M137 294C124 321 131 361 149 378C166 386 188 374 189 357C184 333 170 306 154 293Z"/><path data-foot="front-near" d="M278 237C268 272 275 323 294 351C310 365 335 355 339 337C337 305 320 263 301 239Z"/></g>
+  </g>
+  <g id="silhouette-04" class="silhouette" data-name="阔步摆锤" data-body="wide-squat" data-tail="side-swing" transform="translate(1224 248) scale(.84)">
+    <path data-part="body" d="M76 186C117 145 190 137 249 153C281 129 326 128 355 151C385 175 389 215 365 243C344 267 313 273 282 268C248 305 183 325 120 311C66 299 36 264 46 226C51 209 61 196 76 186Z"/>
+    <path data-part="comma-tail" d="M88 251C52 264 22 254 7 228C-12 195-2 154 28 127C52 105 83 98 103 114C122 129 119 154 101 165C84 175 66 166 65 151C46 169 49 195 68 205C89 216 116 202 137 211C151 230 128 247 88 251Z"/>
+    <g data-part="sensor-fins"><path data-part="fin-rear" d="M250 153C222 146 205 124 211 103C237 95 264 108 277 132C272 145 263 152 250 153Z"/><path data-part="fin-front" d="M318 139C323 110 346 92 372 98C383 121 370 147 344 158C332 155 323 149 318 139Z"/></g>
+    <g data-part="quadruped-feet"><path data-foot="rear-far" d="M67 270C48 292 43 332 55 352C69 365 96 361 106 347C113 326 105 294 91 274Z"/><path data-foot="front-far" d="M249 261C237 286 241 326 258 344C275 353 298 343 301 327C297 304 282 278 267 263Z"/><path data-foot="rear-near" d="M116 296C96 322 94 363 110 382C128 395 157 385 164 367C166 343 151 312 135 297Z"/><path data-foot="front-near" d="M295 251C283 282 291 331 313 359C332 374 362 361 365 341C360 309 339 272 318 253Z"/></g>
+  </g>
+  <g id="captions" class="label">
+    <text x="74" y="176" class="micro">01 / LOW ARCH</text><text x="74" y="652" class="name">伏地 · 满弓</text><text x="74" y="680" class="note">体长最伸展，尾弓饱满</text><text x="74" y="704" class="note">取舍：后半身略显沉重</text>
+    <text x="464" y="176" class="micro">02 / RETURN HOOK · SELECTED</text><text x="464" y="652" class="name">稳足 · 回针</text><text x="464" y="680" class="note">四足落点清楚，逗号负形完整</text><text x="464" y="704" class="note">选定：比例与追踪动势最均衡</text>
+    <text x="854" y="176" class="micro">03 / QUESTION NECK</text><text x="854" y="652" class="name">探头 · 问号</text><text x="854" y="680" class="note">抬头与竖尾形成双问号</text><text x="854" y="704" class="note">取舍：重心偏高，削弱低伏识别</text>
+    <text x="1244" y="176" class="micro">04 / WIDE SWING</text><text x="1244" y="652" class="name">阔步 · 摆锤</text><text x="1244" y="680" class="note">横摆尾与宽步态最有力量</text><text x="1244" y="704" class="note">取舍：逗号弯钩在缩小时偏扁</text>
+  </g>
+  <g id="footer" class="label"><text x="56" y="790" class="note">全部草案保留 · 纯黑仅判断外轮廓 · 深化款：02 稳足回针</text><text x="1544" y="790" text-anchor="end" class="micro">ORIGINAL QUADRUPED PATH STUDY / 2026-11-19</text></g>
+</svg>

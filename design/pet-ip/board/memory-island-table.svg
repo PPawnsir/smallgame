@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1840" viewBox="0 0 900 1840" role="img" aria-labelledby="mTitle mDesc">
+  <title id="mTitle">记忆浮岛共鸣桌 · 桌布母版</title>
+  <desc id="mDesc">拾忆灵记忆浮岛主题的闯关棋盘环境母版：浮岛、云纹与成对双生纹构成边缘装饰，中央安全区低对比低细节，分层分组可编辑。</desc>
+  <defs>
+    <linearGradient id="table-base" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FAF7FF"/><stop offset=".5" stop-color="#F1F5FF"/><stop offset="1" stop-color="#ECF8F3"/></linearGradient>
+    <linearGradient id="island-top" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#DDF7EA"/><stop offset=".48" stop-color="#B9E9D2"/><stop offset="1" stop-color="#8BCBB5"/></linearGradient>
+    <linearGradient id="island-rock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DCF2"/><stop offset=".55" stop-color="#B8A9D6"/><stop offset="1" stop-color="#9181AE"/></linearGradient>
+    <style>
+      .outline{stroke:#344A52;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.detail{fill:none;stroke:#6E6388;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.guide{fill:none;stroke:#81739F;stroke-width:2;stroke-dasharray:5 7;stroke-linecap:round}.label{font-family:Arial,'Microsoft YaHei',sans-serif;fill:#344A52}.name{font-size:24px;font-weight:700}.note{font-size:13px;fill:#756E86}.tag{font-size:11px;fill:#55756D;letter-spacing:1px}.hexlabel{font-size:10px;fill:#756E86}
+    </style>
+    <g id="sym-twin" data-pair="two-buds">
+      <path data-bud="left" d="M-6 24C-28 20 -44 0 -36 -24C-16 -20 -2 -2 -4 22Z" fill="#55B698" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path data-bud="right" d="M8 20C10 -6 24 -24 46 -26C50 -4 32 20 12 26Z" fill="#8D7AAF" stroke="#344A52" stroke-width="3" stroke-linejoin="round"/>
+      <path data-part="shared-stem" d="M1 34C0 22 0 12 1 0" fill="none" stroke="#344A52" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="sym-cloud">
+      <path d="M-80 22C-100 18 -102 -2 -84 -8C-70 -13 -58 -6 -54 4C-50 -12 -28 -22 -10 -14C2 -9 6 2 8 10C22 8 34 14 32 22C30 26 -70 26 -80 22Z" fill="#FFFFFF"/>
+    </g>
+    <g id="sym-cloud-small">
+      <path d="M-30 10C-44 8 -46 -4 -34 -8C-24 -11 -16 -4 -14 4C-4 2 4 6 2 10C0 12 -26 12 -30 10Z" fill="#FFFFFF"/>
+    </g>
+    <g id="sym-pebble">
+      <path d="M-10 0C-10 -7 -4 -11 3 -10C10 -9 13 -3 10 4C7 10 -1 11 -6 7C-10 4 -10 2 -10 0Z" fill="#B8A9D6" opacity=".85"/>
+    </g>
+    <g id="sym-island">
+      <path data-part="island-rock" d="M-44 26C-30 48 -14 62 0 78C14 62 30 48 44 26C26 36 12 38 0 38C-12 38 -26 36 -44 26Z" fill="url(#island-rock)" class="outline"/>
+      <path data-part="island-dome" d="M-84 8C-84 -32 -44 -60 0 -60C44 -60 84 -32 84 8C60 22 24 30 0 30C-24 30 -60 22 -84 8Z" fill="url(#island-top)" class="outline"/>
+      <path data-layer="shadow" d="M52 -22C70 -10 78 4 70 14C58 24 34 29 12 30C40 24 60 14 62 2C63 -8 58 -16 52 -22Z" fill="#6FAE9D" opacity=".2"/>
+      <path data-layer="lighting" d="M-54 -28C-60 -10 -60 10 -52 24" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+      <path class="detail" d="M-30 -52C-34 -60 -40 -64 -46 -64M-26 -50C-24 -58 -20 -64 -14 -66M28 -52C30 -60 36 -64 42 -62"/>
+    </g>
+  </defs>
+  <g id="sheet-background" data-layer="sheet-background">
+    <path d="M0 0H900V1840H0Z" fill="#FFFFFF"/>
+  </g>
+  <g id="palette-reference" data-layer="palette-reference" class="label">
+    <text x="30" y="56" class="name">记忆浮岛共鸣桌 · 母版</text>
+    <text x="30" y="84" class="tag">MEMORY ISLAND RESONANCE TABLE / 拾忆灵闯关棋盘环境 · 可编辑分层源稿</text>
+    <g data-swatch="paper-light" transform="translate(30 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#FAF7FF" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#FAF7FF 纸光</text></g>
+    <g data-swatch="table-main" transform="translate(116 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#F1F5FF" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#F1F5FF 桌底</text></g>
+    <g data-swatch="table-end" transform="translate(202 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#ECF8F3" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#ECF8F3 桌底端</text></g>
+    <g data-swatch="mint-light" transform="translate(288 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#DDF7EA" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#DDF7EA 岛面光</text></g>
+    <g data-swatch="mint-main" transform="translate(374 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#B9E9D2" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#B9E9D2 岛面</text></g>
+    <g data-swatch="mint-deep" transform="translate(460 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#55B698" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#55B698 左芽强调</text></g>
+    <g data-swatch="mint-shade" transform="translate(546 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#8BCBB5" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#8BCBB5 岛暗面</text></g>
+    <g data-swatch="mist-main" transform="translate(632 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#B8A9D6" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#B8A9D6 雾紫岩</text></g>
+    <g data-swatch="mist-deep" transform="translate(718 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#81739F" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#81739F 雾紫深</text></g>
+    <g data-swatch="ink" transform="translate(804 118)"><path d="M0 0H64Q72 0 72 8V28Q72 36 64 36H0Q-8 36 -8 28V8Q-8 0 0 0Z" fill="#344A52" stroke="#DED8E9" stroke-width="2"/><text x="0" y="52" class="hexlabel">#344A52 主描边</text></g>
+  </g>
+  <g id="cloth" data-cloth-rect="0 200 900 1600">
+    <g id="base-layer" data-layer="base">
+      <path data-part="table-cloth" d="M0 200H900V1800H0Z" fill="url(#table-base)"/>
+    </g>
+    <g id="center-safe-area" data-layer="center-safe-area" data-safe-rect="70 490 760 1030">
+      <path data-part="safe-wash" d="M84 490H816Q830 490 830 504V1506Q830 1520 816 1520H84Q70 1520 70 1506V504Q70 490 84 490Z" fill="#F7FAFF" opacity=".7"/>
+      <use href="#sym-cloud" data-part="safe-cloud-far" transform="translate(250 800) scale(1.4)" opacity=".16"/>
+      <use href="#sym-cloud" data-part="safe-cloud-near" transform="translate(620 1200) scale(1.2)" opacity=".14"/>
+    </g>
+    <g id="edge-decor" data-layer="edge-decor" data-max-bands="top270 bottom260 side66">
+      <g id="zone-top" data-zone="top" data-zone-rect="0 200 900 270">
+        <use href="#sym-cloud" data-part="cloud-l1" transform="translate(310 250)" opacity=".9"/>
+        <use href="#sym-cloud" data-part="cloud-l2" transform="translate(520 320) scale(.72)" opacity=".8"/>
+        <use href="#sym-cloud" data-part="cloud-l3" transform="translate(660 236) scale(.5)" opacity=".75"/>
+        <use href="#sym-cloud-small" data-part="cloud-small-l" transform="translate(215 378) scale(.9)" opacity=".8"/>
+        <use href="#sym-cloud-small" data-part="cloud-small-r" transform="translate(560 180) scale(.7)" opacity=".7"/>
+        <use href="#sym-island" data-part="island-top-left" transform="translate(140 330) scale(.95)"/>
+        <use href="#sym-island" data-part="island-top-right" transform="translate(760 300) scale(.6)"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-top-left" transform="translate(252 240) scale(.55)"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-top-right" transform="translate(648 240) scale(-.55 .55)"/>
+        <use href="#sym-pebble" data-part="pebble-t1" transform="translate(410 320)"/>
+        <use href="#sym-pebble" data-part="pebble-t2" transform="translate(430 395) scale(.7)"/>
+        <use href="#sym-pebble" data-part="pebble-t3" transform="translate(350 210) scale(.8)"/>
+      </g>
+      <g id="zone-bottom" data-zone="bottom" data-zone-rect="0 1540 900 260">
+        <path data-part="cloud-bank-back" d="M0 1700C80 1670 160 1660 240 1676C320 1692 400 1700 480 1684C560 1668 640 1656 720 1672C800 1688 860 1682 900 1666V1800H0Z" fill="#FFFFFF" opacity=".55"/>
+        <path data-part="cloud-bank-front" d="M0 1726C70 1700 150 1692 230 1706C320 1722 420 1728 500 1712C590 1696 680 1686 760 1702C820 1714 870 1710 900 1698V1800H0Z" fill="#FFFFFF" opacity=".95"/>
+        <use href="#sym-island" data-part="island-bottom-right" transform="translate(720 1610) scale(.8)"/>
+        <use href="#sym-island" data-part="island-bottom-left" transform="translate(180 1660) scale(.5)"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-bottom-left" transform="translate(170 1580) scale(.5)"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-bottom-right" transform="translate(730 1580) scale(-.5 .5)"/>
+        <use href="#sym-cloud" data-part="cloud-b1" transform="translate(420 1590) scale(.85)" opacity=".85"/>
+        <use href="#sym-cloud-small" data-part="cloud-b2" transform="translate(540 1755) scale(.8)" opacity=".8"/>
+        <use href="#sym-pebble" data-part="pebble-b1" transform="translate(450 1565)"/>
+        <use href="#sym-pebble" data-part="pebble-b2" transform="translate(320 1730) scale(.8)"/>
+        <use href="#sym-pebble" data-part="pebble-b3" transform="translate(600 1560) scale(.6)"/>
+      </g>
+      <g id="zone-left" data-zone="left" data-zone-rect="0 200 66 1600">
+        <path data-part="side-wisp-left" d="M20 700C34 760 16 830 30 900C44 970 24 1040 34 1100" fill="none" stroke="#B8A9D6" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+        <use href="#sym-cloud-small" data-part="cloud-side-left" transform="translate(6 1250) scale(.42)" opacity=".7"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-side-left" transform="translate(30 620) scale(.38)"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-side-left-2" transform="translate(30 1420) scale(-.38 .38)"/>
+      </g>
+      <g id="zone-right" data-zone="right" data-zone-rect="834 200 66 1600">
+        <path data-part="side-wisp-right" d="M880 700C866 760 884 830 870 900C856 970 876 1040 866 1100" fill="none" stroke="#B8A9D6" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+        <use href="#sym-cloud-small" data-part="cloud-side-right" transform="translate(894 1250) scale(.42)" opacity=".7"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-side-right" transform="translate(870 620) scale(.38)"/>
+        <use href="#sym-twin" data-pair="two-buds" data-part="twin-side-right-2" transform="translate(870 1420) scale(-.38 .38)"/>
+      </g>
+    </g>
+    <g id="layout-guide" data-layer="layout-guide" data-guide-only="true" class="label">
+      <path data-guide="safe-outline" d="M84 490H816Q830 490 830 504V1506Q830 1520 816 1520H84Q70 1520 70 1506V504Q70 490 84 490Z" class="guide"/>
+      <g data-guide="hud-slots" data-hud-rect="200 260 500 180">
+        <path d="M250 300H350Q362 300 362 312V348Q362 360 350 360H250Q238 360 238 348V312Q238 300 250 300Z" class="guide"/>
+        <text x="300" y="338" text-anchor="middle" class="tag">关卡</text>
+        <path data-guide="countdown-ring" d="M404 330C404 304 424 284 450 284C476 284 496 304 496 330C496 356 476 376 450 376C424 376 404 356 404 330Z" class="guide"/>
+        <text x="450" y="338" text-anchor="middle" class="tag">倒计时</text>
+        <path d="M550 300H650Q662 300 662 312V348Q662 360 650 360H550Q538 360 538 348V312Q538 300 550 300Z" class="guide"/>
+        <text x="600" y="338" text-anchor="middle" class="tag">积分</text>
+        <path data-guide="state-note-slot" d="M250 376H650Q662 376 662 388V404Q662 416 650 416H250Q238 416 238 404V388Q238 376 250 376Z" class="guide"/>
+        <text x="450" y="402" text-anchor="middle" class="tag">状态副文案（白底衬板前景层）</text>
+        <text x="300" y="286" text-anchor="middle" class="tag">HUD 前景层（接入时为真实组件）</text>
+      </g>
+      <g data-guide="grid-max" data-columns="5" data-card-count="30">
+        <path d="M222 490V1520M374 490V1520M526 490V1520M678 490V1520" class="guide" opacity=".6"/>
+        <path d="M70 661H830M70 833H830M70 1005H830M70 1177H830M70 1348H830" class="guide" opacity=".6"/>
+        <text x="450" y="462" text-anchor="middle" class="tag">最大密度：5列 × 6行 = 30卡</text>
+      </g>
+      <g data-guide="grid-narrow" data-columns="2">
+        <path d="M450 490V1520" class="guide" stroke-width="3"/>
+        <text x="450" y="1536" text-anchor="middle" class="tag">窄屏 2列重排</text>
+      </g>
+      <text x="30" y="1580" class="tag">装饰带：上270 / 下260 / 左右66 · 安全区 760×1030（母版坐标）· 装饰不侵占安全区</text>
+      <text x="30" y="1602" class="tag">中央低对比低细节；关卡/倒计时/积分/状态副文案/卡片均为前景层，副文案须带白底衬板，不只画在背景里</text>
+    </g>
+  </g>
+  <g id="footer" class="label">
+    <text x="450" y="1830" text-anchor="middle" class="note">本母版仅为视觉资产，不接入 miniprogram；线宽与配色沿用拾忆灵共用规范（主轮廓4.5 / 双芽3 / 细线2.5）。</text>
+  </g>
+</svg>

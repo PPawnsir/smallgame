@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>记忆翻牌 · Canvas 动效资产总预览（LAB ONLY）</title>
+<style>
+:root{color-scheme:light;--ink:#2c3e44;--muted:#71807b;--line:#d9e3dd;--paper:#f3f7f5;--mint:#3f9c7f;--mintdark:#1d6a50}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:20px 28px 16px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.badge{font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px;border:1px solid}
+.badge.lab{color:#8a4b16;border-color:#e3b98a;background:#fdf3e5}
+.badge.nowrite{color:#7c3a2e;border-color:#dda69a;background:#fbeeea}
+h1{font-size:22px;margin:0 0 6px}
+header p{margin:0;color:var(--muted);font-size:12.5px}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 28px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav button{font:inherit;font-size:13.5px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+nav button.on{background:var(--mint);border-color:var(--mint);color:#fff;font-weight:700}
+main{max-width:1280px;margin:0 auto;padding:20px 24px 48px}
+section.tab{display:none}
+section.tab.on{display:block}
+h2{font-size:18px;margin:6px 0 10px}
+.sub{color:var(--muted);font-size:12.5px}
+.dom-head{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:baseline;margin:8px 0 14px}
+.dom-head h2{margin:0}
+.dom-head .sub{flex:1 1 340px}
+.open-link{font-size:13px;font-weight:700;color:var(--mintdark);text-decoration:none;border:1px solid #b9dcc9;background:#eaf6f0;border-radius:8px;padding:6px 12px;white-space:nowrap}
+.frame-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
+.frame-wrap iframe{display:block;width:100%;height:860px;border:0;border-radius:8px;background:#fff}
+ul.caps{margin:10px 0 0;padding:0;list-style:none;color:var(--muted);font-size:12.5px}
+ul.caps li{display:inline-block;margin:2px 12px 2px 0}
+ul.caps li::before{content:"·";margin-right:5px;color:var(--mint)}
+.gate{margin-top:22px;background:#fff;border:1px solid #e3d5b0;border-left:5px solid #d9b64f;border-radius:12px;padding:14px 18px}
+.gate h3{margin:0 0 6px;font-size:14.5px}
+.gate p{margin:0;font-size:12.5px;color:var(--muted)}
+footer{padding:18px 28px 26px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);background:#fff}
+footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="badges">
+    <span class="badge lab">LAB ONLY · 设计实验室（非生产资产）</span>
+    <span class="badge nowrite">productionWriteback:false · 不回写生产</span>
+  </div>
+  <h1>记忆翻牌 · 四类 Canvas 动效资产总预览</h1>
+  <p>pet-rig / cards / hints / background 四域聚合（build.mjs 确定性生成根 manifest.json 与 preview-data.js）· 本页 file:// 直接打开 · 每个分页嵌入该域真实交互 preview 并提供直接打开入口</p>
+</header>
+<nav id="nav">
+  <button data-tab="overview" on>总览</button>
+  <button data-tab="pet-rig">① PetRig 三宠</button>
+  <button data-tab="cards">② 卡片翻面</button>
+  <button data-tab="hints">③ 棋盘提示</button>
+  <button data-tab="background">④ 动态背景</button>
+</nav>
+<main>
+  <section id="tab-overview" class="tab on">
+    <h2>四域统一清单 · 总览</h2>
+    <p class="sub">下表由 preview.js 从 preview-data.js（build.mjs 聚合产物）渲染；每域资产/复用源/ID 的 SHA 闭环由 audit.test.mjs 独立复核。本页零网络请求、零 GIF。</p>
+    <div id="stats">（预览数据未加载：请先运行 node build.mjs 生成 preview-data.js）</div>
+    <div class="gate">
+      <h3>验收与生产门禁</h3>
+      <p>LAB ONLY：本目录资产仅供设计侧看图验收，不得复制进 miniprogram 生产包。主窗口须实际查看各分页嵌入交互与 proof.svg；单测通过不代表动态表现验收通过。<strong>看图选定后另开生产卡</strong>接入生产（包体预算、微信 Canvas 能力与真机验收均由生产卡承接）；本卡与四域卡一律 productionWriteback:false。</p>
+    </div>
+  </section>
+  <section id="tab-pet-rig" class="tab">
+    <div class="dom-head">
+      <h2>① PetRig 三宠 · 三宠 PetRig · 部件图集与四相位时间轴</h2>
+      <span class="sub">三宠（蒲瞳/逗号尾/团翼仔）独立部件图集 + idle/casting/active/resolve 四相位程序时间轴；看图验收枢轴旋转、表情交叠、逗号尾侧身与团翼仔合环。</span>
+      <a class="open-link" href="pet-rig/preview.html" target="_blank" rel="noopener">直接打开 pet-rig 交互预览 ↗</a>
+    </div>
+    <div class="frame-wrap"><iframe src="pet-rig/preview.html" title="pet-rig 真实交互预览（嵌入 pet-rig/preview.html）"></iframe></div>
+    <ul class="caps"><li>选择三宠 × idle/casting/active/resolve 四相位</li><li>播放/暂停 · 跳到终态 · 拖动毫秒时间轴</li><li>pivot/anchor 与 bounds/zIndex 可视化</li><li>reducedMotion 静态终态（响应系统减少动态设置）</li><li>查看当前 atlas 与逐部件 role/pivot/zIndex</li></ul>
+  </section>
+  <section id="tab-cards" class="tab">
+    <div class="dom-head">
+      <h2>② 卡片翻面 · 卡片翻面程序时间轴与四状态视觉</h2>
+      <span class="sub">520ms easeInOutCubic 程序翻面（|cos| 横缩 + 中点恰一次换面）+ candidate/precise/matched/mismatch 四状态语义覆盖层；不制作整套翻牌序列帧。</span>
+      <a class="open-link" href="cards/preview.html" target="_blank" rel="noopener">直接打开 cards 交互预览 ↗</a>
+    </div>
+    <div class="frame-wrap"><iframe src="cards/preview.html" title="cards 真实交互预览（嵌入 cards/preview.html）"></iframe></div>
+    <ul class="caps"><li>播放/暂停 · 复位 · 中点前一帧/换面帧</li><li>拖动 0–520ms 时间轴</li><li>切换 15 水果（复用原图）</li><li>切换 candidate/precise/matched/mismatch 四状态</li><li>翻面方向 back↔front 对照</li><li>减少动态 reducedMotion 版</li></ul>
+  </section>
+  <section id="tab-hints" class="tab">
+    <div class="dom-head">
+      <h2>③ 棋盘提示 · 棋盘提示 · 路径/粒子时间轴与语义图集</h2>
+      <span class="sub">casting 260ms → active 800ms → resolve 140ms 程序时间轴（藤蔓 reveal、沿线粒子、八向箭头与脚印、精准双环）；图集只承载静态语义帧，卡心留空。</span>
+      <a class="open-link" href="hints/preview.html" target="_blank" rel="noopener">直接打开 hints 交互预览 ↗</a>
+    </div>
+    <div class="frame-wrap"><iframe src="hints/preview.html" title="hints 真实交互预览（嵌入 hints/preview.html）"></iframe></div>
+    <ul class="caps"><li>三类提示场景（候选藤蔓/方向脚印/精准双环）</li><li>播放/暂停 · 拖动 0–1200ms 时间轴</li><li>显式输入参数（candidateIds/方向+脚印数/revealedIds）</li><li>卡心留空与静态语义帧对照</li><li>减少动态 reducedMotion 终态</li></ul>
+  </section>
+  <section id="tab-background" class="tab">
+    <div class="dom-head">
+      <h2>④ 动态背景 · 浮岛动态背景 · 分层图集与环境纯计算</h2>
+      <span class="sub">8 层透明图集 + 云雾/光斑/漂浮叶固定种子纯计算运动（同 seed 同 timeMs 逐字段一致）；安全区纪律 + reducedMotion 静态合成；无整张 GIF。</span>
+      <a class="open-link" href="background/preview.html" target="_blank" rel="noopener">直接打开 background 交互预览 ↗</a>
+    </div>
+    <div class="frame-wrap"><iframe src="background/preview.html" title="background 真实交互预览（嵌入 background/preview.html）"></iframe></div>
+    <ul class="caps"><li>play/pause · speed · time 拖动</li><li>safe-zone-overlay 安全区叠加</li><li>reducedMotion 静态合成</li><li>dynamic-vs-static 动静对照</li><li>390×844 / 320×568 双视口</li></ul>
+  </section>
+</main>
+<footer>
+  <p>LAB ONLY · productionWriteback:false —— 本页与四域 preview 全部离线可开（file://，零网络、零 GIF、零生产写回）。</p>
+  <p>生成：node apps/memory-match/design/canvas-assets/build.mjs（确定性：同输入逐字节一致）· 审计：node --test apps/memory-match/design/canvas-assets/audit.test.mjs</p>
+</footer>
+<script src="preview-data.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

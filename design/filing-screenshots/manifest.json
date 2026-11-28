@@ -1,0 +1,123 @@
+{
+  "packName": "拾忆浮岛 · 备案高清截图包",
+  "gameName": "拾忆浮岛",
+  "appId": "wx1fffb68bc94665b0",
+  "purpose": "微信小游戏备案第2步材料（游戏名称与截图质量整改重拍）",
+  "createdAt": "2026-11-24",
+  "status": "awaiting-human-export",
+  "channel": "automator-unavailable → manual-export（见 channel-status.md）",
+  "requirements": {
+    "minCount": 9,
+    "sizeBytesMin": 61440,
+    "sizeBytesMax": 5242880,
+    "minWidthPx": 1080,
+    "format": "png",
+    "brandConsistency": "每张含 HUD 的画面，关卡/岛屿 chip 上行必须显示『拾忆浮岛』，与提审游戏名一致"
+  },
+  "coverage": {
+    "scenes": ["dawn", "forest", "night"],
+    "gameplay": ["flip-match", "footprint-deduction", "pet-skill"],
+    "systems": ["level-select", "win-result", "camp"]
+  },
+  "shots": [
+    {
+      "id": "01",
+      "file": "filing-01-home-main.png",
+      "title": "主界面 · L1 开局",
+      "category": "system",
+      "scene": "dawn",
+      "mustShow": ["HUD 顶行 chip 双行：上行『拾忆浮岛』、下行『L1 初芽岛 ›』", "四张水果牌与候选区域操作区", "五项统计格"],
+      "reach": "打开项目默认进入 L1（浮岛晨光），预览倒计时或开局计时中截图"
+    },
+    {
+      "id": "02",
+      "file": "filing-02-card-flip.png",
+      "title": "玩法 · 翻卡配对中局",
+      "category": "gameplay",
+      "scene": "dawn",
+      "mustShow": ["至少一张翻开的牌", "HUD 品牌行『拾忆浮岛』"],
+      "reach": "L1 首翻任意一张牌后截图（翻面动画停帧亦可）"
+    },
+    {
+      "id": "03",
+      "file": "filing-03-scene-dawn.png",
+      "title": "场景一 · 浮岛晨光",
+      "category": "scene",
+      "scene": "dawn",
+      "mustShow": ["浮岛晨光场景背景", "HUD 品牌行"],
+      "reach": "L1–L3 任一关进行中截图"
+    },
+    {
+      "id": "04",
+      "file": "filing-04-scene-forest.png",
+      "title": "场景二 · 薄荷林地",
+      "category": "scene",
+      "scene": "forest",
+      "mustShow": ["薄荷林地场景背景", "HUD 品牌行"],
+      "reach": "解锁后选关进入 L4–L6 任一关截图"
+    },
+    {
+      "id": "05",
+      "file": "filing-05-scene-night.png",
+      "title": "场景三 · 星夜营地",
+      "category": "scene",
+      "scene": "night",
+      "mustShow": ["星夜营地场景背景", "HUD 品牌行"],
+      "reach": "解锁后选关进入 L7–L10 任一关截图"
+    },
+    {
+      "id": "06",
+      "file": "filing-06-level-select.png",
+      "title": "系统 · 选关弹层",
+      "category": "system",
+      "scene": "dawn",
+      "mustShow": ["选择浮岛弹层与 10 关列表", "锁关/解锁状态"],
+      "reach": "点击 HUD『Lx 岛屿 ›』chip 或『‹ 返回浮岛』打开选关弹层"
+    },
+    {
+      "id": "07",
+      "file": "filing-07-win-result.png",
+      "title": "系统 · 胜利结算",
+      "category": "system",
+      "scene": "dawn",
+      "mustShow": ["浮岛共鸣胜利弹层", "积分/步数战绩", "下一关/去营地按钮"],
+      "reach": "完成 L1 全部配对，胜利弹层弹出时截图"
+    },
+    {
+      "id": "08",
+      "file": "filing-08-camp.png",
+      "title": "系统 · 营地与宠物兑换",
+      "category": "system",
+      "scene": "dawn",
+      "mustShow": ["营地弹层与碎片奖励/宠物列表", "兑换/携带按钮"],
+      "reach": "胜利弹层点『去营地』（或图鉴入口）进入营地后截图"
+    },
+    {
+      "id": "09",
+      "file": "filing-09-pet-skill.png",
+      "title": "玩法 · 宠物技能演出",
+      "category": "gameplay",
+      "scene": "any",
+      "mustShow": ["宠物技能 active 演出（候选区域/方向罗盘/精准双环任一）", "HUD 品牌行"],
+      "reach": "携带任一宠物，首翻恰好一张后施放技能，演出进行中截图"
+    },
+    {
+      "id": "10",
+      "file": "filing-10-footprints.png",
+      "title": "玩法 · 真假足迹推理",
+      "category": "gameplay",
+      "scene": "any",
+      "mustShow": ["方向足迹标记（一真一假或一真两假）", "足迹按钮的追踪/排除状态"],
+      "reach": "携带逗号尾，首翻一张后施放方向技能；点足迹按钮切到追踪或排除态后截图"
+    },
+    {
+      "id": "11",
+      "file": "filing-11-audio-settings.png",
+      "title": "系统 · 声音设置（补充）",
+      "category": "system",
+      "scene": "dawn",
+      "mustShow": ["声音设置弹层", "音乐/音效独立开关与滑杆"],
+      "reach": "点击 HUD『♫ 声音』chip 打开声音设置后截图"
+    }
+  ]
+}
